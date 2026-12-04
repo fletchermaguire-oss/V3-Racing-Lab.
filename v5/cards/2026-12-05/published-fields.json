@@ -1,0 +1,43 @@
+{
+  "schema": "racing-lab-v5-published-fields-snapshot/v1",
+  "date": "2026-12-05",
+  "captured_at": "2026-12-05T05:28:00+10:00",
+  "scope": [
+    "ASCOT",
+    "BALLARAT",
+    "ROSEHILL",
+    "DOOMBEN"
+  ],
+  "status": "PUBLISHED_FIELDS_ONLY_NOT_FINAL_STARTERS",
+  "source": "Racing and Sports race-field pages; snapshots archived alongside this file. This is not a complete historical form dossier and must not be scored as if it were.",
+  "meetings": [
+    {
+      "meeting": "ASCOT",
+      "source_url": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ascot/2026-12-05/race-fields",
+      "race_count": 0,
+      "runner_count": 0,
+      "races": []
+    },
+    {
+      "meeting": "BALLARAT",
+      "source_url": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ballarat/2026-12-05/race-fields",
+      "race_count": 0,
+      "runner_count": 0,
+      "races": []
+    },
+    {
+      "meeting": "ROSEHILL",
+      "source_url": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/rosehill/2026-12-05/race-fields",
+      "race_count": 0,
+      "runner_count": 0,
+      "races": []
+    },
+    {
+      "meeting": "DOOMBEN",
+      "source_url": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/doomben/2026-12-05/race-fields",
+      "race_count": 0,
+      "runner_count": 0,
+      "races": []
+    }
+  ]
+}
