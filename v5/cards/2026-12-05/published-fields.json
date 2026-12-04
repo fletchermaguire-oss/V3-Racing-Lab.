@@ -15866,7 +15866,7 @@
             },
             {
               "tab": 16,
-              "form": "5/11/2026 FLEMINGTON 1700m (S), BM70: 15/16, PDF margin 14.9L\n21/10/2026 GEELONG 1700m (G), BM70: 5/12, PDF margin 2L\n25/9/2026 CRANBOURNE 1400m (G), BM70: 10/12, PDF margin 3.8L\n25/4/2026 MORPHETTVILLE 2000m (G), OPEN Group G1: 8/16, PDF margin 6.9L\n11/4/2026 MORPHETTVILLE 1800m (S), OPEN Group G3: 14/16, PDF margin 11L\n21/11/2026 CRANBOURNE 1600m (S), BM74: 4/8, PDF margin 7.3L\n7/11/2026 GEELONG 1518m (S), BM78: 4/13, PDF margin 2.2L\n21/10/2026 GEELONG 1300m (G), BM70: 7/8, PDF margin 6.1L\n23/5/2026 MURRAY BDGE 1600m (S), BM76: 2/9, PDF margin 0.2L\n26/4/2026 SEYMOUR 1600m (S), BM78: 1/10, PDF margin 0.5L\n27/11/2026 PAKENHAM 1600m (S), BM66: 1/6, PDF margin 0.5L\n11/11/2026 BALLARAT 1400m (G), BM66: 2/10, PDF margin 0.3L\n21/10/2026 GEELONG 1500m (G), BM78: 6/11, PDF margin 5.1L\n4/10/2026 BENDIGO 1600m (S), BM66: 3/12, PDF margin 1.4L\n20/9/2026 BENDIGO 1400m (G), BM66: 3/10, PDF margin 2.5L\n21/11/2026 CRANBOURNE 1400m (S), CL3: 3/8, PDF margin 2.3L\n5/11/2026 FLEMINGTON 1400m (S), BM90: 3/14, PDF margin 3.5L\n23/10/2026 CRANBOURNE 1200m (G), BM70: 7/9, PDF margin 7L\n13/6/2026 SANDOWN-HILLSIDE 1400m (H), BM74: 12/12, PDF margin 20.8L\n5/7/2025 FLEMINGTON 1600m (S), Qlty: 9/9, PDF margin 20.8L\n27/11/2026 MT GAMBIER 1800m (G), BM66: 5/7, PDF margin 3.6L\n15/11/2026 DONALD 1620m (G), OPEN: 7/7, PDF margin 7.2L\n28/10/2026 BENDIGO 1400m (G), BM78: 13/14, PDF margin 10.1L\n22/5/2026 MT GAMBIER 2050m (S), OPEN: 6/8, PDF margin 17.6L\n5/5/2026 WARRNAMBOOL 1700m (H), OPEN: 2/12, PDF margin 0.8L",
+              "form": "5/11/2026 FLEMINGTON 1700m (S), BM70: 15/16, PDF margin 14.9L\n21/10/2026 GEELONG 1700m (G), BM70: 5/12, PDF margin 2L\n25/9/2026 CRANBOURNE 1400m (G), BM70: 10/12, PDF margin 3.8L\n25/4/2026 MORPHETTVILLE 2000m (G), OPEN Group G1: 8/16, PDF margin 6.9L\n11/4/2026 MORPHETTVILLE 1800m (S), OPEN Group G3: 14/16, PDF margin 11L\n21/11/2026 CRANBOURNE 1600m (S), BM74: 4/8, PDF margin 7.3L\n7/11/2026 GEELONG 1518m (S), BM78: 4/13, PDF margin 2.2L\n21/10/2026 GEELONG 1300m (G), BM70: 7/8, PDF margin 6.1L\n23/5/2026 MURRAY BDGE 1600m (S), BM76: 2/9, PDF margin 0.2L\n26/4/2026 SEYMOUR 1600m (S), BM78: 1/10, PDF margin 0.5L",
               "horse": "STUNG",
               "barrier": 1,
               "trainer": "B, W & JD HAYES",
@@ -15880,7 +15880,7 @@
                 "jockey_rating": 2.2
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 25,
+              "form_start_count": 10,
               "recent_performances": [
                 {
                   "date": "5/11/2026",
@@ -15973,7 +15973,7 @@
                 "Crs": "-",
                 "Dist": "1-0-2"
               },
-              "historical_map": "Settled 4th 800m (21/10/2026); Settled 9th 800m (11/11/2026); Settled 7th 800m (21/10/2026); Settled 7th 800m (21/11/2026); Settled 8th 800m (5/11/2026); Settled 9th 800m (23/10/2026); Settled 10th 800m (28/10/2026)"
+              "historical_map": "Settled 4th 800m (21/10/2026)"
             },
             {
               "tab": 17,
@@ -16157,11 +16157,12 @@
                 "Crs": "0-1-1",
                 "Dist": "1-1-2"
               },
-              "historical_map": "Settled 9th 800m (11/11/2026); Settled 7th 800m (21/10/2026)"
+              "historical_map": "Settled 9th 800m (11/11/2026); Settled 7th 800m (21/10/2026)",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 19,
-              "form": "21/11/2026 CRANBOURNE 1400m (S), CL3: 3/8, PDF margin 2.3L\n5/11/2026 FLEMINGTON 1400m (S), BM90: 3/14, PDF margin 3.5L\n23/10/2026 CRANBOURNE 1200m (G), BM70: 7/9, PDF margin 7L\n13/6/2026 SANDOWN-HILLSIDE 1400m (H), BM74: 12/12, PDF margin 20.8L\n5/7/2025 FLEMINGTON 1600m (S), Qlty: 9/9, PDF margin 20.8L",
+              "form": "21/11/2026 CRANBOURNE 1400m (S), CL3: 3/8, PDF margin 2.3L\n5/11/2026 FLEMINGTON 1400m (S), BM90: 3/14, PDF margin 3.5L\n23/10/2026 CRANBOURNE 1200m (G), BM70: 7/9, PDF margin 7L\n13/6/2026 SANDOWN-HILLSIDE 1400m (H), BM74: 12/12, PDF margin 20.8L\n5/7/2025 FLEMINGTON 1600m (S), Qlty: 9/9, PDF margin 20.8L\n27/11/2026 MT GAMBIER 1800m (G), BM66: 5/7, PDF margin 3.6L\n15/11/2026 DONALD 1620m (G), OPEN: 7/7, PDF margin 7.2L\n28/10/2026 BENDIGO 1400m (G), BM78: 13/14, PDF margin 10.1L\n22/5/2026 MT GAMBIER 2050m (S), OPEN: 6/8, PDF margin 17.6L\n5/5/2026 WARRNAMBOOL 1700m (H), OPEN: 2/12, PDF margin 0.8L",
               "horse": "SANTA ANA MOON",
               "barrier": 12,
               "trainer": "L & T CORSTENS & W LARKIN",
@@ -16175,7 +16176,7 @@
                 "jockey_rating": 2.2
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 5,
+              "form_start_count": 10,
               "recent_performances": [
                 {
                   "date": "21/11/2026",
@@ -16246,6 +16247,20 @@
                   "turn_position": 5,
                   "sectional_600_seconds": 35.54,
                   "sectional_600_adjustment": 1.04
+                },
+                {
+                  "date": "27/11/2026",
+                  "venue": "MT GAMBIER",
+                  "distance_m": 1800,
+                  "surface": "G",
+                  "class": "BM66",
+                  "position": 5,
+                  "field_size": 7,
+                  "margin_lengths": 3.6,
+                  "settled_800_position": null,
+                  "turn_position": 2,
+                  "sectional_600_seconds": 0,
+                  "sectional_600_adjustment": null
                 }
               ],
               "statistics": "Career 2-3-10; Distance 0-0-1",
@@ -16254,7 +16269,8 @@
                 "Crs": "-",
                 "Dist": "0-0-1"
               },
-              "historical_map": "Settled 7th 800m (21/11/2026); Settled 8th 800m (5/11/2026); Settled 9th 800m (23/10/2026)"
+              "historical_map": "Settled 7th 800m (21/11/2026); Settled 8th 800m (5/11/2026); Settled 9th 800m (23/10/2026); Settled 10th 800m (28/10/2026)",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 20,
@@ -19740,7 +19756,7 @@
             },
             {
               "tab": 16,
-              "form": "21/11/2026 CRANBOURNE 1600m (S), BM74: 1/8, PDF margin 2.5L\n31/10/2026 FLEMINGTON 1600m (G), OPEN Group G1: 8/11, PDF margin 9.2L\n19/9/2026 CAULFIELD 1800m (G), BM74: 2/13, PDF margin 0.5L\n29/8/2026 CAULFIELD 1800m (S), BM78: 2/14, PDF margin 1L\n8/8/2026 CAULFIELD HEATH 1600m (S), BM74: 2/11, PDF margin 0.1L\n14/11/2026 SANDOWN-HILLSIDE 1800m (H), BM74: 4/10, PDF margin 1.1L\n28/10/2026 BENDIGO 1600m (G), BM70: 6/12, PDF margin 3.3L\n16/5/2026 FLEMINGTON 1800m (G), BM84: 10/10, PDF margin 6.5L\n2/5/2026 BENDIGO 1600m (G), BM74: 10/14, PDF margin 5.5L\n18/4/2026 MORNINGTON 1600m (G), BM84: 8/9, PDF margin 3.2L\n10/10/2026 HAMILTON 1600m (S), BM70: 5/13, PDF margin 3.3L\n9/9/2026 SANDOWN-HILLSIDE 1600m (S), BM84: 9/13, PDF margin 4.9L\n19/8/2026 SANDOWN-LAKESIDE 1400m (S), BM66: 14/14, PDF margin 9.4L\n5/11/2025 KYNETON 2006m (H), OPEN: 2/8, PDF margin 0.3L\n14/11/2026 SANDOWN-HILLSIDE 1800m (H), BM74: 8/10, PDF margin 3.9L\n23/9/2026 GEELONG 2440m (G), BM78: 2/7, PDF margin 0.8L\n8/8/2026 CAULFIELD HEATH 1800m (S), BM74: 8/12, PDF margin 7.9L\n8/7/2026 SANDOWN-LAKESIDE 2125m (H), BM70: 2/15, PDF margin 0.1L\n15/11/2026 MOE 2050m (S), OPEN: 6/8, PDF margin 2.3L\n5/11/2026 FLEMINGTON 1800m (G), BM90: 5/13, PDF margin 5.3L\n11/10/2026 SEYMOUR 1600m (S), OPEN Group LR: 5/13, PDF margin 2.1L\n19/9/2026 CAULFIELD 1800m (G), BM74: 12/13, PDF margin 8.4L\n29/8/2026 CAULFIELD 1400m (S), BM84: 8/16, PDF margin 5.3L",
+              "form": "21/11/2026 CRANBOURNE 1600m (S), BM74: 1/8, PDF margin 2.5L\n31/10/2026 FLEMINGTON 1600m (G), OPEN Group G1: 8/11, PDF margin 9.2L\n19/9/2026 CAULFIELD 1800m (G), BM74: 2/13, PDF margin 0.5L\n29/8/2026 CAULFIELD 1800m (S), BM78: 2/14, PDF margin 1L\n8/8/2026 CAULFIELD HEATH 1600m (S), BM74: 2/11, PDF margin 0.1L\n14/11/2026 SANDOWN-HILLSIDE 1800m (H), BM74: 4/10, PDF margin 1.1L\n28/10/2026 BENDIGO 1600m (G), BM70: 6/12, PDF margin 3.3L\n16/5/2026 FLEMINGTON 1800m (G), BM84: 10/10, PDF margin 6.5L\n2/5/2026 BENDIGO 1600m (G), BM74: 10/14, PDF margin 5.5L\n18/4/2026 MORNINGTON 1600m (G), BM84: 8/9, PDF margin 3.2L",
               "horse": "JENNI MULTABELLA",
               "barrier": 8,
               "trainer": "C MAHER",
@@ -19754,7 +19770,7 @@
                 "jockey_rating": 3.9
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 23,
+              "form_start_count": 10,
               "recent_performances": [
                 {
                   "date": "21/11/2026",
@@ -19847,7 +19863,7 @@
                 "Crs": "0-1-1",
                 "Dist": "-"
               },
-              "historical_map": "Settled 9th 800m (19/8/2026)"
+              "historical_map": ""
             },
             {
               "tab": 17,
@@ -20027,11 +20043,12 @@
                 "Crs": "-",
                 "Dist": "2-1-6"
               },
-              "historical_map": "Settled 9th 800m (19/8/2026)"
+              "historical_map": "Settled 9th 800m (19/8/2026)",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 19,
-              "form": "14/11/2026 SANDOWN-HILLSIDE 1800m (H), BM74: 8/10, PDF margin 3.9L\n23/9/2026 GEELONG 2440m (G), BM78: 2/7, PDF margin 0.8L\n8/8/2026 CAULFIELD HEATH 1800m (S), BM74: 8/12, PDF margin 7.9L\n8/7/2026 SANDOWN-LAKESIDE 2125m (H), BM70: 2/15, PDF margin 0.1L",
+              "form": "14/11/2026 SANDOWN-HILLSIDE 1800m (H), BM74: 8/10, PDF margin 3.9L\n23/9/2026 GEELONG 2440m (G), BM78: 2/7, PDF margin 0.8L\n8/8/2026 CAULFIELD HEATH 1800m (S), BM74: 8/12, PDF margin 7.9L\n8/7/2026 SANDOWN-LAKESIDE 2125m (H), BM70: 2/15, PDF margin 0.1L\n15/11/2026 MOE 2050m (S), OPEN: 6/8, PDF margin 2.3L\n5/11/2026 FLEMINGTON 1800m (G), BM90: 5/13, PDF margin 5.3L\n11/10/2026 SEYMOUR 1600m (S), OPEN Group LR: 5/13, PDF margin 2.1L\n19/9/2026 CAULFIELD 1800m (G), BM74: 12/13, PDF margin 8.4L\n29/8/2026 CAULFIELD 1400m (S), BM84: 8/16, PDF margin 5.3L",
               "horse": "DRAGOON",
               "barrier": 7,
               "trainer": "G EURELL",
@@ -20045,7 +20062,7 @@
                 "jockey_rating": 0
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 4,
+              "form_start_count": 9,
               "statistics": "Career 5-8-27; Distance 0-1-1",
               "performance_stats": {
                 "Car": "5-8-27",
@@ -20108,9 +20125,38 @@
                   "turn_position": 1,
                   "sectional_600_seconds": 37.32,
                   "sectional_600_adjustment": 0.32
+                },
+                {
+                  "date": "15/11/2026",
+                  "venue": "MOE",
+                  "distance_m": 2050,
+                  "surface": "S",
+                  "class": "OPEN",
+                  "position": 6,
+                  "field_size": 8,
+                  "margin_lengths": 2.3,
+                  "settled_800_position": null,
+                  "turn_position": 8,
+                  "sectional_600_seconds": 37.2,
+                  "sectional_600_adjustment": null
+                },
+                {
+                  "date": "5/11/2026",
+                  "venue": "FLEMINGTON",
+                  "distance_m": 1800,
+                  "surface": "G",
+                  "class": "BM90",
+                  "position": 5,
+                  "field_size": 13,
+                  "margin_lengths": 5.3,
+                  "settled_800_position": null,
+                  "turn_position": 9,
+                  "sectional_600_seconds": 36.11,
+                  "sectional_600_adjustment": 1.29
                 }
               ],
-              "historical_map": ""
+              "historical_map": "",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 20,
@@ -21639,7 +21685,7 @@
             },
             {
               "tab": 16,
-              "form": "3/11/2026 FLEMINGTON 2800m (S), BM96: 13/18, PDF margin 8L\n17/10/2026 RANDWICK 2600m (S), OPEN Group G3: 2/10, PDF margin 0.9L\n22/8/2026 SANDOWN-HILLSIDE 2400m (H), OPEN: 3/10, PDF margin 3.3L\n1/8/2026 FLEMINGTON 2520m (G), BM84: 6/7, PDF margin 6L\n18/7/2026 FLEMINGTON 2800m (S), OPEN: 3/10, PDF margin 0.3L\n22/11/2026 KILMORE 2000m (S), OPEN Group LR: 11/12, PDF margin 9.1L\n4/11/2026 KYNETON 2006m (H), OPEN: 1/8, PDF margin 3L\n25/9/2026 COLERAINE 1800m (G), OPEN: 3/11, PDF margin 0.9L\n29/8/2026 CAULFIELD 1800m (S), BM78: 5/14, PDF margin 2.8L\n18/7/2026 FLEMINGTON 2800m (S), OPEN: 10/10, PDF margin 8.2L\n21/11/2026 PENSHURST 2000m (S), BM78: 1/10, PDF margin 1.3L\n8/11/2026 ARARAT 2200m (G), OPEN: 4/12, PDF margin 0.6L\n31/10/2026 MORTLAKE 2000m (S), BM78: 1/9, PDF margin 4.8L\n24/10/2026 ST ARNAUD 2000m (G), OPEN: 1/8, PDF margin 2.3L\n18/10/2026 HORSHAM 2100m (G), OPEN: 2/9, PDF margin 1.3L\n15/11/2026 MOE 2050m (S), OPEN: 6/8, PDF margin 2.3L\n5/11/2026 FLEMINGTON 1800m (G), BM90: 5/13, PDF margin 5.3L\n11/10/2026 SEYMOUR 1600m (S), OPEN Group LR: 5/13, PDF margin 2.1L\n19/9/2026 CAULFIELD 1800m (G), BM74: 12/13, PDF margin 8.4L\n29/8/2026 CAULFIELD 1400m (S), BM84: 8/16, PDF margin 5.3L\n21/11/2026 PENSHURST 2000m (S), BM78: 7/10, PDF margin 8.7L\n8/11/2026 ARARAT 2200m (G), OPEN: 6/12, PDF margin 2.8L\n28/10/2026 BENDIGO 2400m (G), OPEN Group G3: 13/13, PDF margin 12.8L\n18/10/2026 HORSHAM 2100m (G), OPEN: 3/9, PDF margin 1.7L\n19/9/2026 CAULFIELD 1800m (G), BM74: 10/13, PDF margin 8.2L",
+              "form": "3/11/2026 FLEMINGTON 2800m (S), BM96: 13/18, PDF margin 8L\n17/10/2026 RANDWICK 2600m (S), OPEN Group G3: 2/10, PDF margin 0.9L\n22/8/2026 SANDOWN-HILLSIDE 2400m (H), OPEN: 3/10, PDF margin 3.3L\n1/8/2026 FLEMINGTON 2520m (G), BM84: 6/7, PDF margin 6L\n18/7/2026 FLEMINGTON 2800m (S), OPEN: 3/10, PDF margin 0.3L",
               "horse": "TEMPESTI",
               "barrier": 18,
               "trainer": "G BEDGGOOD",
@@ -21653,7 +21699,7 @@
                 "jockey_rating": 2.8
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 25,
+              "form_start_count": 5,
               "recent_performances": [
                 {
                   "date": "3/11/2026",
@@ -21724,20 +21770,6 @@
                   "turn_position": 6,
                   "sectional_600_seconds": 35.35,
                   "sectional_600_adjustment": null
-                },
-                {
-                  "date": "22/11/2026",
-                  "venue": "KILMORE",
-                  "distance_m": 2000,
-                  "surface": "S",
-                  "class": "OPEN Group LR",
-                  "position": 11,
-                  "field_size": 12,
-                  "margin_lengths": 9.1,
-                  "settled_800_position": null,
-                  "turn_position": 10,
-                  "sectional_600_seconds": 36.46,
-                  "sectional_600_adjustment": null
                 }
               ],
               "statistics": "Career 9-13-34; Distance 2-4-8",
@@ -21750,7 +21782,7 @@
             },
             {
               "tab": 17,
-              "form": "22/11/2026 KILMORE 2000m (S), OPEN Group LR: 11/12, PDF margin 9.1L\n4/11/2026 KYNETON 2006m (H), OPEN: 1/8, PDF margin 3L\n25/9/2026 COLERAINE 1800m (G), OPEN: 3/11, PDF margin 0.9L\n29/8/2026 CAULFIELD 1800m (S), BM78: 5/14, PDF margin 2.8L\n18/7/2026 FLEMINGTON 2800m (S), OPEN: 10/10, PDF margin 8.2L\n21/11/2026 PENSHURST 2000m (S), BM78: 1/10, PDF margin 1.3L\n8/11/2026 ARARAT 2200m (G), OPEN: 4/12, PDF margin 0.6L\n31/10/2026 MORTLAKE 2000m (S), BM78: 1/9, PDF margin 4.8L\n24/10/2026 ST ARNAUD 2000m (G), OPEN: 1/8, PDF margin 2.3L\n18/10/2026 HORSHAM 2100m (G), OPEN: 2/9, PDF margin 1.3L\n15/11/2026 MOE 2050m (S), OPEN: 6/8, PDF margin 2.3L\n5/11/2026 FLEMINGTON 1800m (G), BM90: 5/13, PDF margin 5.3L\n11/10/2026 SEYMOUR 1600m (S), OPEN Group LR: 5/13, PDF margin 2.1L\n19/9/2026 CAULFIELD 1800m (G), BM74: 12/13, PDF margin 8.4L\n29/8/2026 CAULFIELD 1400m (S), BM84: 8/16, PDF margin 5.3L",
+              "form": "22/11/2026 KILMORE 2000m (S), OPEN Group LR: 11/12, PDF margin 9.1L\n4/11/2026 KYNETON 2006m (H), OPEN: 1/8, PDF margin 3L\n25/9/2026 COLERAINE 1800m (G), OPEN: 3/11, PDF margin 0.9L\n29/8/2026 CAULFIELD 1800m (S), BM78: 5/14, PDF margin 2.8L\n18/7/2026 FLEMINGTON 2800m (S), OPEN: 10/10, PDF margin 8.2L",
               "horse": "VIRTUOUS CIRCLE",
               "barrier": 16,
               "trainer": "L HOWLEY",
@@ -21759,7 +21791,7 @@
               "odds": "-",
               "status": "SCRATCHED",
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 15,
+              "form_start_count": 5,
               "recent_performances": [
                 {
                   "date": "22/11/2026",
@@ -21830,7 +21862,36 @@
                   "turn_position": 2,
                   "sectional_600_seconds": 35.35,
                   "sectional_600_adjustment": null
-                },
+                }
+              ],
+              "statistics": "Career 4-4-34; Distance 2-1-10",
+              "performance_stats": {
+                "Car": "4-4-34",
+                "Crs": "-",
+                "Dist": "2-1-10"
+              },
+              "historical_map": "",
+              "emergency_pdf_marker": true
+            },
+            {
+              "tab": 18,
+              "form": "21/11/2026 PENSHURST 2000m (S), BM78: 1/10, PDF margin 1.3L\n8/11/2026 ARARAT 2200m (G), OPEN: 4/12, PDF margin 0.6L\n31/10/2026 MORTLAKE 2000m (S), BM78: 1/9, PDF margin 4.8L\n24/10/2026 ST ARNAUD 2000m (G), OPEN: 1/8, PDF margin 2.3L\n18/10/2026 HORSHAM 2100m (G), OPEN: 2/9, PDF margin 1.3L",
+              "horse": "AFTERMATH",
+              "barrier": 9,
+              "trainer": "P PREUSKER",
+              "jockey": "L J MEECH",
+              "weight_kg": 54,
+              "odds": "-",
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK",
+              "speed_map": {
+                "average_early_speed": 16.3,
+                "average_finishing_speed": 17.5,
+                "jockey_rating": 2.5
+              },
+              "emergency_pdf_marker": true,
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "recent_performances": [
                 {
                   "date": "21/11/2026",
                   "venue": "PENSHURST",
@@ -21844,35 +21905,75 @@
                   "turn_position": 1,
                   "sectional_600_seconds": 35.98,
                   "sectional_600_adjustment": null
+                },
+                {
+                  "date": "8/11/2026",
+                  "venue": "ARARAT",
+                  "distance_m": 2200,
+                  "surface": "G",
+                  "class": "OPEN",
+                  "position": 4,
+                  "field_size": 12,
+                  "margin_lengths": 0.6,
+                  "settled_800_position": null,
+                  "turn_position": 1,
+                  "sectional_600_seconds": 36.68,
+                  "sectional_600_adjustment": null
+                },
+                {
+                  "date": "31/10/2026",
+                  "venue": "MORTLAKE",
+                  "distance_m": 2000,
+                  "surface": "S",
+                  "class": "BM78",
+                  "position": 1,
+                  "field_size": 9,
+                  "margin_lengths": 4.8,
+                  "settled_800_position": null,
+                  "turn_position": 1,
+                  "sectional_600_seconds": 37.98,
+                  "sectional_600_adjustment": null
+                },
+                {
+                  "date": "24/10/2026",
+                  "venue": "ST ARNAUD",
+                  "distance_m": 2000,
+                  "surface": "G",
+                  "class": "OPEN",
+                  "position": 1,
+                  "field_size": 8,
+                  "margin_lengths": 2.3,
+                  "settled_800_position": null,
+                  "turn_position": 1,
+                  "sectional_600_seconds": 35.36,
+                  "sectional_600_adjustment": 0.36
+                },
+                {
+                  "date": "18/10/2026",
+                  "venue": "HORSHAM",
+                  "distance_m": 2100,
+                  "surface": "G",
+                  "class": "OPEN",
+                  "position": 2,
+                  "field_size": 9,
+                  "margin_lengths": 1.3,
+                  "settled_800_position": null,
+                  "turn_position": 1,
+                  "sectional_600_seconds": 35.28,
+                  "sectional_600_adjustment": null
                 }
               ],
-              "statistics": "Career 4-4-34; Distance 2-1-10",
+              "historical_map": "",
+              "statistics": "Career 7-5-43; Course 0-0-1; Distance 3-0-9",
               "performance_stats": {
-                "Car": "4-4-34",
-                "Crs": "-",
-                "Dist": "2-1-10"
-              },
-              "historical_map": ""
-            },
-            {
-              "tab": 18,
-              "form": "21141",
-              "horse": "AFTERMATH",
-              "barrier": 9,
-              "trainer": "P PREUSKER",
-              "jockey": "L J MEECH",
-              "weight_kg": 54,
-              "odds": "-",
-              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK",
-              "speed_map": {
-                "average_early_speed": 16.3,
-                "average_finishing_speed": 17.5,
-                "jockey_rating": 2.5
+                "Car": "7-5-43",
+                "Crs": "0-0-1",
+                "Dist": "3-0-9"
               }
             },
             {
               "tab": 19,
-              "form": "80556",
+              "form": "15/11/2026 MOE 2050m (S), OPEN: 6/8, PDF margin 2.3L\n5/11/2026 FLEMINGTON 1800m (G), BM90: 5/13, PDF margin 5.3L\n11/10/2026 SEYMOUR 1600m (S), OPEN Group LR: 5/13, PDF margin 2.1L\n19/9/2026 CAULFIELD 1800m (G), BM74: 12/13, PDF margin 8.4L\n29/8/2026 CAULFIELD 1400m (S), BM84: 8/16, PDF margin 5.3L\n21/11/2026 PENSHURST 2000m (S), BM78: 7/10, PDF margin 8.7L\n8/11/2026 ARARAT 2200m (G), OPEN: 6/12, PDF margin 2.8L\n28/10/2026 BENDIGO 2400m (G), OPEN Group G3: 13/13, PDF margin 12.8L\n18/10/2026 HORSHAM 2100m (G), OPEN: 3/9, PDF margin 1.7L\n19/9/2026 CAULFIELD 1800m (G), BM74: 10/13, PDF margin 8.2L",
               "horse": "MY BROTHERS KEEPER",
               "barrier": 3,
               "trainer": "S BROWN",
@@ -21884,6 +21985,102 @@
                 "average_early_speed": 15.2,
                 "average_finishing_speed": 17.8,
                 "jockey_rating": 0
+              },
+              "emergency_pdf_marker": true,
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 10,
+              "recent_performances": [
+                {
+                  "date": "15/11/2026",
+                  "venue": "MOE",
+                  "distance_m": 2050,
+                  "surface": "S",
+                  "class": "OPEN",
+                  "position": 6,
+                  "field_size": 8,
+                  "margin_lengths": 2.3,
+                  "settled_800_position": null,
+                  "turn_position": 8,
+                  "sectional_600_seconds": 37.2,
+                  "sectional_600_adjustment": null
+                },
+                {
+                  "date": "5/11/2026",
+                  "venue": "FLEMINGTON",
+                  "distance_m": 1800,
+                  "surface": "G",
+                  "class": "BM90",
+                  "position": 5,
+                  "field_size": 13,
+                  "margin_lengths": 5.3,
+                  "settled_800_position": null,
+                  "turn_position": 9,
+                  "sectional_600_seconds": 36.11,
+                  "sectional_600_adjustment": 1.29
+                },
+                {
+                  "date": "11/10/2026",
+                  "venue": "SEYMOUR",
+                  "distance_m": 1600,
+                  "surface": "S",
+                  "class": "OPEN Group LR",
+                  "position": 5,
+                  "field_size": 13,
+                  "margin_lengths": 2.1,
+                  "settled_800_position": null,
+                  "turn_position": 13,
+                  "sectional_600_seconds": 36.2,
+                  "sectional_600_adjustment": null
+                },
+                {
+                  "date": "19/9/2026",
+                  "venue": "CAULFIELD",
+                  "distance_m": 1800,
+                  "surface": "G",
+                  "class": "BM74",
+                  "position": 12,
+                  "field_size": 13,
+                  "margin_lengths": 8.4,
+                  "settled_800_position": null,
+                  "turn_position": 12,
+                  "sectional_600_seconds": 36.36,
+                  "sectional_600_adjustment": 1.32
+                },
+                {
+                  "date": "29/8/2026",
+                  "venue": "CAULFIELD",
+                  "distance_m": 1400,
+                  "surface": "S",
+                  "class": "BM84",
+                  "position": 8,
+                  "field_size": 16,
+                  "margin_lengths": 5.3,
+                  "settled_800_position": null,
+                  "turn_position": 12,
+                  "sectional_600_seconds": 35.71,
+                  "sectional_600_adjustment": 0.29
+                },
+                {
+                  "date": "21/11/2026",
+                  "venue": "PENSHURST",
+                  "distance_m": 2000,
+                  "surface": "S",
+                  "class": "BM78",
+                  "position": 7,
+                  "field_size": 10,
+                  "margin_lengths": 8.7,
+                  "settled_800_position": null,
+                  "turn_position": 8,
+                  "sectional_600_seconds": 35.98,
+                  "sectional_600_adjustment": null
+                }
+              ],
+              "historical_map": "",
+              "statistics": "Career 4-13-48; Course 0-0-1; Distance 1-7-19",
+              "performance_stats": {
+                "Car": "4-13-48",
+                "Crs": "0-0-1",
+                "Dist": "1-7-19"
               }
             },
             {
@@ -26997,7 +27194,7 @@
             },
             {
               "tab": 18,
-              "form": "7/11/2026 ROSEHILL 1200m (G), CL3: 5/15, PDF margin 1.7L\n19/10/2026 MUSWELLBROOK 1450m (G), CL1: 1/9, PDF margin 1.2L\n12/10/2026 TAMWORTH 1400m (S), MDN: 1/7, PDF margin 2.6L\n25/9/2026 SCONE 1100m (G), MDN: 2/12, PDF margin 1.2L\n19/11/2026 NEWCASTLE 1400m (G), BM68: 3/14, PDF margin 0.8L\n7/11/2026 ROSEHILL 1200m (G), CL3: 10/15, PDF margin 3.6L\n25/7/2026 RANDWICK 1800m (S), CL3: 8/11, PDF margin 6.9L\n11/7/2026 RANDWICK 1600m (H), CL3: 9/12, PDF margin 7.5L\n27/6/2026 ROSEHILL 1500m (S), CL3: 3/16, PDF margin 0.7L\n19/11/2026 ALBURY 1600m (G), BM58: 1/11, PDF margin 0.1L\n6/11/2026 ALBURY 1400m (G), CL2: 5/15, PDF margin 4.4L\n14/9/2026 COROWA 1600m (G), CL1: 1/8, PDF margin 0.3L\n31/8/2026 COROWA 1600m (S), CL1: 2/11, PDF margin 1.6L\n18/8/2026 ALBURY 1600m (H), MDN: 1/9, PDF margin 1.2L\n20/11/2026 ORANGE 1300m (G), BM82: 2/9, PDF margin 0.3L\n14/11/2026 ORANGE 1300m (S), BM50: 1/14, PDF margin 0.1L\n31/10/2026 DUBBO 1300m (G), BM58: 10/14, PDF margin 3.4L\n19/10/2026 ORANGE 1000m (G), BM50: 5/11, PDF margin 1.6L\n1/6/2026 WARREN 1200m (S), BM58: 8/11, PDF margin 5.2L\n14/11/2026 ORANGE 1400m (G), CL1: 1/14, PDF margin 0.6L\n8/10/2026 ORANGE 1300m (G), CL1: 99/13, PDF margin 99L\n21/9/2026 NARROMINE 1200m (G), CL1: 5/12, PDF margin 1.6L\n1/6/2026 WARREN 1600m (S), CL1: 12/12, PDF margin 18.2L\n20/5/2026 WARWICK FARM 1600m (H), BM68: 9/9, PDF margin 8.9L\n19/11/2026 NEWCASTLE 1400m (G), BM68: 6/14, PDF margin 2L\n7/8/2026 COFFS HARBOUR 1600m (S), CL2: 7/13, PDF margin 3.6L\n9/7/2026 TAREE 1614m (H), BM58: 8/8, PDF margin 10L\n30/6/2026 TAREE 1400m (H), BM58: 5/14, PDF margin 9.4L\n6/6/2026 NEWCASTLE 1400m (S), BM64: 10/11, PDF margin 8.6L\n22/11/2026 CANBERRA 1300m (G), CL2: 5/10, PDF margin 2L\n26/10/2026 QUEANBEYAN 1200m (S), BM74: 2/6, PDF margin 0.4L\n2/5/2026 HAWKESBURY 1500m (G), CL2: 6/13, PDF margin 3L\n23/4/2026 ALBURY 1600m (G), BM66: 4/9, PDF margin 1.8L\n3/4/2026 CANBERRA 1600m (S), OPEN: 4/7, PDF margin 3L",
+              "form": "7/11/2026 ROSEHILL 1200m (G), CL3: 5/15, PDF margin 1.7L\n19/10/2026 MUSWELLBROOK 1450m (G), CL1: 1/9, PDF margin 1.2L\n12/10/2026 TAMWORTH 1400m (S), MDN: 1/7, PDF margin 2.6L\n25/9/2026 SCONE 1100m (G), MDN: 2/12, PDF margin 1.2L",
               "horse": "CRIME OF PASSION",
               "barrier": 12,
               "trainer": "B & G CAVANOUGH",
@@ -27011,7 +27208,7 @@
                 "jockey_rating": 2
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 34,
+              "form_start_count": 4,
               "recent_performances": [
                 {
                   "date": "7/11/2026",
@@ -27068,34 +27265,6 @@
                   "turn_position": 8,
                   "sectional_600_seconds": 34.41,
                   "sectional_600_adjustment": 0.79
-                },
-                {
-                  "date": "19/11/2026",
-                  "venue": "NEWCASTLE",
-                  "distance_m": 1400,
-                  "surface": "G",
-                  "class": "BM68",
-                  "position": 3,
-                  "field_size": 14,
-                  "margin_lengths": 0.8,
-                  "settled_800_position": 4,
-                  "turn_position": 4,
-                  "sectional_600_seconds": 35.26,
-                  "sectional_600_adjustment": 1.85
-                },
-                {
-                  "date": "7/11/2026",
-                  "venue": "ROSEHILL",
-                  "distance_m": 1200,
-                  "surface": "G",
-                  "class": "CL3",
-                  "position": 10,
-                  "field_size": 15,
-                  "margin_lengths": 3.6,
-                  "settled_800_position": 13,
-                  "turn_position": 13,
-                  "sectional_600_seconds": 34.89,
-                  "sectional_600_adjustment": 1.43
                 }
               ],
               "statistics": "Career 2-5-10; Course 0-0-1; Distance 1-0-1",
@@ -27107,11 +27276,11 @@
                 "Soft": null,
                 "Heavy": null
               },
-              "historical_map": "Settled 11th 800m (7/11/2026); Settled 7th 800m (12/10/2026); Settled 10th 800m (25/9/2026); Settled 4th 800m (19/11/2026); Settled 13th 800m (7/11/2026); Settled 11th 800m (6/11/2026); Settled 4th 800m (20/11/2026); Settled 3th 800m (14/11/2026); Settled 5th 800m (31/10/2026); Settled 10th 800m (19/10/2026); Settled 7th 800m (1/6/2026); Settled 5th 800m (14/11/2026); Settled 7th 800m (8/10/2026); Settled 11th 800m (21/9/2026); Settled 10th 800m (19/11/2026); Settled 8th 800m (30/6/2026); Settled 8th 800m (22/11/2026); Settled 3th 800m (26/10/2026); Settled 5th 800m (2/5/2026)"
+              "historical_map": "Settled 11th 800m (7/11/2026); Settled 7th 800m (12/10/2026); Settled 10th 800m (25/9/2026)"
             },
             {
               "tab": 19,
-              "form": "19/11/2026 NEWCASTLE 1400m (G), BM68: 3/14, PDF margin 0.8L\n7/11/2026 ROSEHILL 1200m (G), CL3: 10/15, PDF margin 3.6L\n25/7/2026 RANDWICK 1800m (S), CL3: 8/11, PDF margin 6.9L\n11/7/2026 RANDWICK 1600m (H), CL3: 9/12, PDF margin 7.5L\n27/6/2026 ROSEHILL 1500m (S), CL3: 3/16, PDF margin 0.7L",
+              "form": "19/11/2026 NEWCASTLE 1400m (G), BM68: 3/14, PDF margin 0.8L\n7/11/2026 ROSEHILL 1200m (G), CL3: 10/15, PDF margin 3.6L\n25/7/2026 RANDWICK 1800m (S), CL3: 8/11, PDF margin 6.9L\n11/7/2026 RANDWICK 1600m (H), CL3: 9/12, PDF margin 7.5L\n27/6/2026 ROSEHILL 1500m (S), CL3: 3/16, PDF margin 0.7L\n19/11/2026 ALBURY 1600m (G), BM58: 1/11, PDF margin 0.1L\n6/11/2026 ALBURY 1400m (G), CL2: 5/15, PDF margin 4.4L\n14/9/2026 COROWA 1600m (G), CL1: 1/8, PDF margin 0.3L\n31/8/2026 COROWA 1600m (S), CL1: 2/11, PDF margin 1.6L\n18/8/2026 ALBURY 1600m (H), MDN: 1/9, PDF margin 1.2L",
               "horse": "RELEASE POINT",
               "barrier": 16,
               "trainer": "R NORTHAM",
@@ -27125,7 +27294,7 @@
                 "jockey_rating": 0
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 5,
+              "form_start_count": 10,
               "recent_performances": [
                 {
                   "date": "19/11/2026",
@@ -27196,6 +27365,20 @@
                   "turn_position": 12,
                   "sectional_600_seconds": 36.09,
                   "sectional_600_adjustment": 1.52
+                },
+                {
+                  "date": "19/11/2026",
+                  "venue": "ALBURY",
+                  "distance_m": 1600,
+                  "surface": "G",
+                  "class": "BM58",
+                  "position": 1,
+                  "field_size": 11,
+                  "margin_lengths": 0.1,
+                  "settled_800_position": null,
+                  "turn_position": 8,
+                  "sectional_600_seconds": 36.95,
+                  "sectional_600_adjustment": 2.3
                 }
               ],
               "statistics": "Career 3-8-23; Course 0-1-2; Distance 0-1-2",
@@ -27204,7 +27387,8 @@
                 "Crs": "0-1-2",
                 "Dist": "0-1-2"
               },
-              "historical_map": "Settled 4th 800m (19/11/2026); Settled 13th 800m (7/11/2026)"
+              "historical_map": "Settled 4th 800m (19/11/2026); Settled 13th 800m (7/11/2026); Settled 11th 800m (6/11/2026)",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 20,
@@ -27305,7 +27489,7 @@
             },
             {
               "tab": 21,
-              "form": "20/11/2026 ORANGE 1300m (G), BM82: 2/9, PDF margin 0.3L\n14/11/2026 ORANGE 1300m (S), BM50: 1/14, PDF margin 0.1L\n31/10/2026 DUBBO 1300m (G), BM58: 10/14, PDF margin 3.4L\n19/10/2026 ORANGE 1000m (G), BM50: 5/11, PDF margin 1.6L\n1/6/2026 WARREN 1200m (S), BM58: 8/11, PDF margin 5.2L",
+              "form": "20/11/2026 ORANGE 1300m (G), BM82: 2/9, PDF margin 0.3L\n14/11/2026 ORANGE 1300m (S), BM50: 1/14, PDF margin 0.1L\n31/10/2026 DUBBO 1300m (G), BM58: 10/14, PDF margin 3.4L\n19/10/2026 ORANGE 1000m (G), BM50: 5/11, PDF margin 1.6L\n1/6/2026 WARREN 1200m (S), BM58: 8/11, PDF margin 5.2L\n14/11/2026 ORANGE 1400m (G), CL1: 1/14, PDF margin 0.6L\n8/10/2026 ORANGE 1300m (G), CL1: 99/13, PDF margin 99L\n21/9/2026 NARROMINE 1200m (G), CL1: 5/12, PDF margin 1.6L\n1/6/2026 WARREN 1600m (S), CL1: 12/12, PDF margin 18.2L\n20/5/2026 WARWICK FARM 1600m (H), BM68: 9/9, PDF margin 8.9L\n19/11/2026 NEWCASTLE 1400m (G), BM68: 6/14, PDF margin 2L\n7/8/2026 COFFS HARBOUR 1600m (S), CL2: 7/13, PDF margin 3.6L\n9/7/2026 TAREE 1614m (H), BM58: 8/8, PDF margin 10L\n30/6/2026 TAREE 1400m (H), BM58: 5/14, PDF margin 9.4L\n6/6/2026 NEWCASTLE 1400m (S), BM64: 10/11, PDF margin 8.6L\n22/11/2026 CANBERRA 1300m (G), CL2: 5/10, PDF margin 2L\n26/10/2026 QUEANBEYAN 1200m (S), BM74: 2/6, PDF margin 0.4L\n2/5/2026 HAWKESBURY 1500m (G), CL2: 6/13, PDF margin 3L\n23/4/2026 ALBURY 1600m (G), BM66: 4/9, PDF margin 1.8L\n3/4/2026 CANBERRA 1600m (S), OPEN: 4/7, PDF margin 3L",
               "horse": "TWIN GIFT",
               "barrier": 17,
               "trainer": "B DRAPER",
@@ -27314,7 +27498,7 @@
               "odds": "-",
               "status": "SCRATCHED",
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 5,
+              "form_start_count": 20,
               "recent_performances": [
                 {
                   "date": "20/11/2026",
@@ -27385,6 +27569,20 @@
                   "turn_position": 7,
                   "sectional_600_seconds": 38.05,
                   "sectional_600_adjustment": null
+                },
+                {
+                  "date": "14/11/2026",
+                  "venue": "ORANGE",
+                  "distance_m": 1400,
+                  "surface": "G",
+                  "class": "CL1",
+                  "position": 1,
+                  "field_size": 14,
+                  "margin_lengths": 0.6,
+                  "settled_800_position": 5,
+                  "turn_position": 5,
+                  "sectional_600_seconds": 34.99,
+                  "sectional_600_adjustment": null
                 }
               ],
               "statistics": "Career 3-5-22",
@@ -27393,7 +27591,8 @@
                 "Crs": "-",
                 "Dist": "-"
               },
-              "historical_map": "Settled 4th 800m (20/11/2026); Settled 3th 800m (14/11/2026); Settled 5th 800m (31/10/2026); Settled 10th 800m (19/10/2026); Settled 7th 800m (1/6/2026)"
+              "historical_map": "Settled 4th 800m (20/11/2026); Settled 3th 800m (14/11/2026); Settled 5th 800m (31/10/2026); Settled 10th 800m (19/10/2026); Settled 7th 800m (1/6/2026); Settled 5th 800m (14/11/2026); Settled 7th 800m (8/10/2026); Settled 11th 800m (21/9/2026); Settled 10th 800m (19/11/2026); Settled 8th 800m (30/6/2026); Settled 8th 800m (22/11/2026); Settled 3th 800m (26/10/2026); Settled 5th 800m (2/5/2026)",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 22,
@@ -39424,7 +39623,7 @@
             },
             {
               "tab": 15,
-              "form": "21/11/2026 ROMA 1000m (G), OPEN: 1/10, PDF margin 3L\n7/11/2026 CHINCHILLA 1070m (G), OPEN: 2/8, PDF margin 4.4L\n24/10/2026 CHARLEVILLE 1000m (S), BM65: 1/6, PDF margin 1L\n19/9/2026 MORVEN 1200m (G), BM65: 3/7, PDF margin 1.5L\n5/9/2026 BIRDSVILLE 1000m (G), BM65: 6/6, PDF margin 4.5L\n23/11/2026 BARCALDINE 1000m (S), OPEN: 2/10, PDF margin 1.5L\n24/10/2026 CHARLEVILLE 1000m (S), OPEN: 2/4, PDF margin 2.7L\n19/9/2026 ENNGONIA 1000m (G), OPEN: 1/6, PDF margin 0.9L\n4/9/2026 BIRDSVILLE 1000m (G), Qlty: 4/8, PDF margin 2.5L\n22/8/2026 CHARLEVILLE 1200m (S), OPEN: 8/8, PDF margin 15.2L\n19/11/2026 MACKAY 1100m (G), OPEN: 2/5, PDF margin 0.3L\n31/10/2026 ROCKHAMPTON 1050m (S), OPEN: 6/8, PDF margin 5.3L\n18/10/2026 TOWNSVILLE 1000m (G), BM70: 8/10, PDF margin 5.2L\n26/9/2026 TOOWOOMBA 1000m (G), BM70: 7/9, PDF margin 4.2L\n12/9/2026 TOOWOOMBA 1200m (G), BM70: 8/10, PDF margin 6.6L\n21/11/2026 ROMA 1000m (G), OPEN: 2/10, PDF margin 3L\n3/11/2026 KUMBIA 1000m (S), OPEN: 4/6, PDF margin 3.7L\n11/7/2026 ROMA 1000m (G), OPEN: 8/9, PDF margin 9.9L\n20/6/2026 ROMA 1200m (G), OPEN: 4/8, PDF margin 7.2L\n30/5/2026 WONDAI 1100m (S), OPEN: 1/9, PDF margin 0.8L\n21/11/2026 ROMA 1000m (G), OPEN: 4/10, PDF margin 3.5L\n3/11/2026 CHARLEVILLE 1200m (S), OPEN: 2/8, PDF margin 1.7L\n10/10/2026 CUNNAMULLA 1000m (G), BM65: 2/7, PDF margin 0.6L\n26/9/2026 ST GEORGE 1000m (G), OPEN: 1/7, PDF margin 2.3L\n15/8/2026 ROMA 1200m (G), BM70: 3/9, PDF margin 3.7L\n19/11/2026 MACKAY 1200m (S), OPEN: 1/7, PDF margin 1.2L\n31/10/2026 ROCKHAMPTON 1050m (S), OPEN: 3/8, PDF margin 2.7L\n9/10/2026 CLONCURRY 1000m (G), OPEN: 5/9, PDF margin 4.3L\n26/9/2026 MT ISA 1450m (G), Qlty: 3/5, PDF margin 10.7L\n12/9/2026 MACKAY 1050m (G), CL6: 1/5, PDF margin 1.6L",
+              "form": "21/11/2026 ROMA 1000m (G), OPEN: 1/10, PDF margin 3L\n7/11/2026 CHINCHILLA 1070m (G), OPEN: 2/8, PDF margin 4.4L\n24/10/2026 CHARLEVILLE 1000m (S), BM65: 1/6, PDF margin 1L\n19/9/2026 MORVEN 1200m (G), BM65: 3/7, PDF margin 1.5L\n5/9/2026 BIRDSVILLE 1000m (G), BM65: 6/6, PDF margin 4.5L",
               "horse": "DUSAN",
               "barrier": 12,
               "trainer": "J TAYLOR",
@@ -39438,7 +39637,7 @@
                 "jockey_rating": 1.9
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 30,
+              "form_start_count": 5,
               "recent_performances": [
                 {
                   "date": "21/11/2026",
@@ -39509,20 +39708,6 @@
                   "turn_position": 4,
                   "sectional_600_seconds": 33.57,
                   "sectional_600_adjustment": null
-                },
-                {
-                  "date": "23/11/2026",
-                  "venue": "BARCALDINE",
-                  "distance_m": 1000,
-                  "surface": "S",
-                  "class": "OPEN",
-                  "position": 2,
-                  "field_size": 10,
-                  "margin_lengths": 1.5,
-                  "settled_800_position": 2,
-                  "turn_position": 3,
-                  "sectional_600_seconds": 32.91,
-                  "sectional_600_adjustment": null
                 }
               ],
               "statistics": "Career 6-11-32; Distance 1-4-7",
@@ -39534,7 +39719,7 @@
                 "Soft": null,
                 "Heavy": null
               },
-              "historical_map": "Settled 1th 800m (21/11/2026); Settled 7th 800m (7/11/2026); Settled 4th 800m (5/9/2026); Settled 2th 800m (23/11/2026); Settled 2th 800m (4/9/2026); Settled 1th 800m (19/11/2026); Settled 5th 800m (31/10/2026); Settled 9th 800m (18/10/2026); Settled 6th 800m (26/9/2026); Settled 7th 800m (12/9/2026); Settled 4th 800m (21/11/2026); Settled 1th 800m (20/6/2026); Settled 6th 800m (21/11/2026); Settled 8th 800m (15/8/2026); Settled 7th 800m (19/11/2026); Settled 6th 800m (31/10/2026); Settled 7th 800m (9/10/2026); Settled 5th 800m (12/9/2026)"
+              "historical_map": "Settled 1th 800m (21/11/2026); Settled 7th 800m (7/11/2026); Settled 4th 800m (5/9/2026)"
             },
             {
               "tab": 16,
@@ -39631,7 +39816,8 @@
                 "Crs": "-",
                 "Dist": "0-0-3"
               },
-              "historical_map": "Settled 2th 800m (23/11/2026); Settled 2th 800m (4/9/2026)"
+              "historical_map": "Settled 2th 800m (23/11/2026); Settled 2th 800m (4/9/2026)",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 17,
@@ -39731,11 +39917,12 @@
                 "Soft": null,
                 "Heavy": null
               },
-              "historical_map": "Settled 1th 800m (19/11/2026); Settled 5th 800m (31/10/2026); Settled 9th 800m (18/10/2026); Settled 6th 800m (26/9/2026); Settled 7th 800m (12/9/2026)"
+              "historical_map": "Settled 1th 800m (19/11/2026); Settled 5th 800m (31/10/2026); Settled 9th 800m (18/10/2026); Settled 6th 800m (26/9/2026); Settled 7th 800m (12/9/2026)",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 18,
-              "form": "21/11/2026 ROMA 1000m (G), OPEN: 2/10, PDF margin 3L\n3/11/2026 KUMBIA 1000m (S), OPEN: 4/6, PDF margin 3.7L\n11/7/2026 ROMA 1000m (G), OPEN: 8/9, PDF margin 9.9L\n20/6/2026 ROMA 1200m (G), OPEN: 4/8, PDF margin 7.2L\n30/5/2026 WONDAI 1100m (S), OPEN: 1/9, PDF margin 0.8L\n21/11/2026 ROMA 1000m (G), OPEN: 4/10, PDF margin 3.5L\n3/11/2026 CHARLEVILLE 1200m (S), OPEN: 2/8, PDF margin 1.7L\n10/10/2026 CUNNAMULLA 1000m (G), BM65: 2/7, PDF margin 0.6L\n26/9/2026 ST GEORGE 1000m (G), OPEN: 1/7, PDF margin 2.3L\n15/8/2026 ROMA 1200m (G), BM70: 3/9, PDF margin 3.7L\n19/11/2026 MACKAY 1200m (S), OPEN: 1/7, PDF margin 1.2L\n31/10/2026 ROCKHAMPTON 1050m (S), OPEN: 3/8, PDF margin 2.7L\n9/10/2026 CLONCURRY 1000m (G), OPEN: 5/9, PDF margin 4.3L\n26/9/2026 MT ISA 1450m (G), Qlty: 3/5, PDF margin 10.7L\n12/9/2026 MACKAY 1050m (G), CL6: 1/5, PDF margin 1.6L",
+              "form": "21/11/2026 ROMA 1000m (G), OPEN: 2/10, PDF margin 3L\n3/11/2026 KUMBIA 1000m (S), OPEN: 4/6, PDF margin 3.7L\n11/7/2026 ROMA 1000m (G), OPEN: 8/9, PDF margin 9.9L\n20/6/2026 ROMA 1200m (G), OPEN: 4/8, PDF margin 7.2L\n30/5/2026 WONDAI 1100m (S), OPEN: 1/9, PDF margin 0.8L",
               "horse": "ABLETT",
               "barrier": 16,
               "trainer": "R HAY",
@@ -39749,7 +39936,7 @@
                 "jockey_rating": 0
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 15,
+              "form_start_count": 5,
               "recent_performances": [
                 {
                   "date": "21/11/2026",
@@ -39820,7 +40007,36 @@
                   "turn_position": null,
                   "sectional_600_seconds": 37.26,
                   "sectional_600_adjustment": 0.26
-                },
+                }
+              ],
+              "statistics": "Career 10-6-29; Distance 1-1-3",
+              "performance_stats": {
+                "Car": "10-6-29",
+                "Crs": "-",
+                "Dist": "1-1-3"
+              },
+              "historical_map": "Settled 4th 800m (21/11/2026); Settled 1th 800m (20/6/2026)",
+              "emergency_pdf_marker": true
+            },
+            {
+              "tab": 19,
+              "form": "21/11/2026 ROMA 1000m (G), OPEN: 4/10, PDF margin 3.5L\n3/11/2026 CHARLEVILLE 1200m (S), OPEN: 2/8, PDF margin 1.7L\n10/10/2026 CUNNAMULLA 1000m (G), BM65: 2/7, PDF margin 0.6L\n26/9/2026 ST GEORGE 1000m (G), OPEN: 1/7, PDF margin 2.3L\n15/8/2026 ROMA 1200m (G), BM70: 3/9, PDF margin 3.7L\n19/11/2026 MACKAY 1200m (S), OPEN: 1/7, PDF margin 1.2L\n31/10/2026 ROCKHAMPTON 1050m (S), OPEN: 3/8, PDF margin 2.7L\n9/10/2026 CLONCURRY 1000m (G), OPEN: 5/9, PDF margin 4.3L\n26/9/2026 MT ISA 1450m (G), Qlty: 3/5, PDF margin 10.7L\n12/9/2026 MACKAY 1050m (G), CL6: 1/5, PDF margin 1.6L",
+              "horse": "BORN FEARLESS",
+              "barrier": 6,
+              "trainer": "W BAKER",
+              "jockey": "",
+              "weight_kg": 55,
+              "odds": "-",
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK",
+              "speed_map": {
+                "average_early_speed": 17,
+                "average_finishing_speed": 18.1,
+                "jockey_rating": 0
+              },
+              "emergency_pdf_marker": true,
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 10,
+              "recent_performances": [
                 {
                   "date": "21/11/2026",
                   "venue": "ROMA",
@@ -39834,30 +40050,87 @@
                   "turn_position": 6,
                   "sectional_600_seconds": 32.67,
                   "sectional_600_adjustment": null
+                },
+                {
+                  "date": "3/11/2026",
+                  "venue": "CHARLEVILLE",
+                  "distance_m": 1200,
+                  "surface": "S",
+                  "class": "OPEN",
+                  "position": 2,
+                  "field_size": 8,
+                  "margin_lengths": 1.7,
+                  "settled_800_position": null,
+                  "turn_position": 7,
+                  "sectional_600_seconds": 36.51,
+                  "sectional_600_adjustment": null
+                },
+                {
+                  "date": "10/10/2026",
+                  "venue": "CUNNAMULLA",
+                  "distance_m": 1000,
+                  "surface": "G",
+                  "class": "BM65",
+                  "position": 2,
+                  "field_size": 7,
+                  "margin_lengths": 0.6,
+                  "settled_800_position": null,
+                  "turn_position": 7,
+                  "sectional_600_seconds": 0,
+                  "sectional_600_adjustment": null
+                },
+                {
+                  "date": "26/9/2026",
+                  "venue": "ST GEORGE",
+                  "distance_m": 1000,
+                  "surface": "G",
+                  "class": "OPEN",
+                  "position": 1,
+                  "field_size": 7,
+                  "margin_lengths": 2.3,
+                  "settled_800_position": null,
+                  "turn_position": null,
+                  "sectional_600_seconds": 0,
+                  "sectional_600_adjustment": null
+                },
+                {
+                  "date": "15/8/2026",
+                  "venue": "ROMA",
+                  "distance_m": 1200,
+                  "surface": "G",
+                  "class": "BM70",
+                  "position": 3,
+                  "field_size": 9,
+                  "margin_lengths": 3.7,
+                  "settled_800_position": 8,
+                  "turn_position": 6,
+                  "sectional_600_seconds": 35.72,
+                  "sectional_600_adjustment": null
+                },
+                {
+                  "date": "19/11/2026",
+                  "venue": "MACKAY",
+                  "distance_m": 1200,
+                  "surface": "S",
+                  "class": "OPEN",
+                  "position": 1,
+                  "field_size": 7,
+                  "margin_lengths": 1.2,
+                  "settled_800_position": 7,
+                  "turn_position": 7,
+                  "sectional_600_seconds": 35.9,
+                  "sectional_600_adjustment": 0.8
                 }
               ],
-              "statistics": "Career 10-6-29; Distance 1-1-3",
+              "historical_map": "Settled 6th 800m (21/11/2026); Settled 8th 800m (15/8/2026); Settled 7th 800m (19/11/2026); Settled 6th 800m (31/10/2026); Settled 7th 800m (9/10/2026); Settled 5th 800m (12/9/2026)",
+              "statistics": "Career 7-21-46; Course 0-0-1; Distance 1-3-6",
               "performance_stats": {
-                "Car": "10-6-29",
-                "Crs": "-",
-                "Dist": "1-1-3"
-              },
-              "historical_map": "Settled 4th 800m (21/11/2026); Settled 1th 800m (20/6/2026); Settled 6th 800m (21/11/2026); Settled 8th 800m (15/8/2026); Settled 7th 800m (19/11/2026); Settled 6th 800m (31/10/2026); Settled 7th 800m (9/10/2026); Settled 5th 800m (12/9/2026)"
-            },
-            {
-              "tab": 19,
-              "form": "31224",
-              "horse": "BORN FEARLESS",
-              "barrier": 6,
-              "trainer": "W BAKER",
-              "jockey": "",
-              "weight_kg": 55,
-              "odds": "-",
-              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK",
-              "speed_map": {
-                "average_early_speed": 17,
-                "average_finishing_speed": 18.1,
-                "jockey_rating": 0
+                "Car": "7-21-46",
+                "Crs": "0-0-1",
+                "Dist": "1-3-6",
+                "Good": null,
+                "Soft": null,
+                "Heavy": null
               }
             },
             {
@@ -42205,7 +42478,7 @@
             },
             {
               "tab": 15,
-              "form": "14/11/2026 IPSWICH 1350m (H), OPEN: 8/9, PDF margin 9L\n31/10/2026 DALBY 1200m (S), OPEN: 2/8, PDF margin 1.3L\n11/7/2026 DOOMBEN 1600m (G), BM78: 8/11, PDF margin 2.9L\n20/6/2026 IPSWICH 1666m (S), BM78: 4/10, PDF margin 3.6L\n19/11/2026 MACKAY 1200m (S), OPEN: 1/7, PDF margin 1.2L\n31/10/2026 ROCKHAMPTON 1050m (S), OPEN: 3/8, PDF margin 2.7L\n9/10/2026 CLONCURRY 1000m (G), OPEN: 5/9, PDF margin 4.3L\n26/9/2026 MT ISA 1450m (G), Qlty: 3/5, PDF margin 10.7L\n12/9/2026 MACKAY 1050m (G), CL6: 1/5, PDF margin 1.6L\n10/10/2026 EMERALD 1850m (S), OPEN: 9/10, PDF margin 16.5L\n26/9/2026 LONGREACH 1600m (G), OPEN: 2/10, PDF margin 0.9L\n5/9/2026 BIRDSVILLE 1600m (G), OPEN: 3/12, PDF margin 2.7L\n22/8/2026 ARAMAC 1400m (G), OPEN: 4/7, PDF margin 1.1L\n1/12/2026 MACKAY 1560m (G), OPEN: 3/7, PDF margin 1.2L\n19/11/2026 MACKAY 1560m (S), OPEN: 2/8, PDF margin 2.6L\n31/10/2026 HOME HILL 1460m (H), OPEN: 2/9, PDF margin 2.9L\n10/10/2026 EMERALD 1850m (S), OPEN: 4/10, PDF margin 2.9L\n26/9/2026 TWIN HILLS 1570m (G), OPEN: 7/7, PDF margin 13.2L\n23/11/2026 BARCALDINE 1600m (S), OPEN: 5/9, PDF margin 4.9L\n3/11/2026 CHARLEVILLE 1625m (S), OPEN: 2/10, PDF margin 0.5L\n24/10/2026 RICHMOND QLD 1400m (G), OPEN: 1/5, PDF margin 4.3L\n9/10/2026 CLONCURRY 1600m (G), OPEN: 2/7, PDF margin 0.6L\n26/9/2026 LONGREACH 1300m (G), CL5: 4/9, PDF margin 4.2L\n21/11/2026 ROMA 1640m (G), OPEN: 2/10, PDF margin 0.4L\n31/10/2026 DALBY 1400m (S), OPEN: 6/10, PDF margin 4.9L\n26/9/2026 GOLD COAST 1400m (S), OPEN: 8/8, PDF margin 9.1L\n28/3/2026 ROMA 1640m (G), BM60: 5/10, PDF margin 15.4L",
+              "form": "14/11/2026 IPSWICH 1350m (H), OPEN: 8/9, PDF margin 9L\n31/10/2026 DALBY 1200m (S), OPEN: 2/8, PDF margin 1.3L\n11/7/2026 DOOMBEN 1600m (G), BM78: 8/11, PDF margin 2.9L\n20/6/2026 IPSWICH 1666m (S), BM78: 4/10, PDF margin 3.6L",
               "horse": "KORUTO",
               "barrier": 4,
               "trainer": "T DOUGALL",
@@ -42219,7 +42492,7 @@
                 "jockey_rating": 3.2
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 27,
+              "form_start_count": 4,
               "recent_performances": [
                 {
                   "date": "14/11/2026",
@@ -42276,7 +42549,38 @@
                   "turn_position": 4,
                   "sectional_600_seconds": 36.3,
                   "sectional_600_adjustment": 0.3
-                },
+                }
+              ],
+              "statistics": "Career 9-14-63; Course 0-2-10; Distance 2-2-13",
+              "performance_stats": {
+                "Car": "9-14-63",
+                "Crs": "0-2-10",
+                "Dist": "2-2-13",
+                "Good": "14%-36%",
+                "Soft": null,
+                "Heavy": null
+              },
+              "historical_map": "Settled 8th 800m (14/11/2026); Settled 8th 800m (31/10/2026)"
+            },
+            {
+              "tab": 16,
+              "form": "19/11/2026 MACKAY 1200m (S), OPEN: 1/7, PDF margin 1.2L\n31/10/2026 ROCKHAMPTON 1050m (S), OPEN: 3/8, PDF margin 2.7L\n9/10/2026 CLONCURRY 1000m (G), OPEN: 5/9, PDF margin 4.3L\n26/9/2026 MT ISA 1450m (G), Qlty: 3/5, PDF margin 10.7L\n12/9/2026 MACKAY 1050m (G), CL6: 1/5, PDF margin 1.6L",
+              "horse": "CONTEMPORARY",
+              "barrier": 1,
+              "trainer": "L MANZELMANN",
+              "jockey": "A HOLT",
+              "weight_kg": 61.5,
+              "odds": "-",
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK",
+              "speed_map": {
+                "average_early_speed": 16.4,
+                "average_finishing_speed": 17.3,
+                "jockey_rating": 3
+              },
+              "emergency_pdf_marker": true,
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "recent_performances": [
                 {
                   "date": "19/11/2026",
                   "venue": "MACKAY",
@@ -42304,33 +42608,56 @@
                   "turn_position": 5,
                   "sectional_600_seconds": 33.34,
                   "sectional_600_adjustment": null
+                },
+                {
+                  "date": "9/10/2026",
+                  "venue": "CLONCURRY",
+                  "distance_m": 1000,
+                  "surface": "G",
+                  "class": "OPEN",
+                  "position": 5,
+                  "field_size": 9,
+                  "margin_lengths": 4.3,
+                  "settled_800_position": 7,
+                  "turn_position": 7,
+                  "sectional_600_seconds": 32.87,
+                  "sectional_600_adjustment": null
+                },
+                {
+                  "date": "26/9/2026",
+                  "venue": "MT ISA",
+                  "distance_m": 1450,
+                  "surface": "G",
+                  "class": "Qlty",
+                  "position": 3,
+                  "field_size": 5,
+                  "margin_lengths": 10.7,
+                  "settled_800_position": null,
+                  "turn_position": 3,
+                  "sectional_600_seconds": 36.25,
+                  "sectional_600_adjustment": null
+                },
+                {
+                  "date": "12/9/2026",
+                  "venue": "MACKAY",
+                  "distance_m": 1050,
+                  "surface": "G",
+                  "class": "CL6",
+                  "position": 1,
+                  "field_size": 5,
+                  "margin_lengths": 1.6,
+                  "settled_800_position": 5,
+                  "turn_position": 4,
+                  "sectional_600_seconds": 33.58,
+                  "sectional_600_adjustment": null
                 }
               ],
-              "statistics": "Career 9-14-63; Course 0-2-10; Distance 2-2-13",
+              "historical_map": "Settled 7th 800m (19/11/2026); Settled 6th 800m (31/10/2026); Settled 7th 800m (9/10/2026); Settled 5th 800m (12/9/2026)",
+              "statistics": "Career 8-16-44",
               "performance_stats": {
-                "Car": "9-14-63",
-                "Crs": "0-2-10",
-                "Dist": "2-2-13",
-                "Good": "14%-36%",
-                "Soft": null,
-                "Heavy": null
-              },
-              "historical_map": "Settled 8th 800m (14/11/2026); Settled 8th 800m (31/10/2026); Settled 7th 800m (19/11/2026); Settled 6th 800m (31/10/2026); Settled 7th 800m (9/10/2026); Settled 5th 800m (12/9/2026); Settled 1th 800m (26/9/2026); Settled 5th 800m (26/9/2026); Settled 4th 800m (31/10/2026); Settled 8th 800m (26/9/2026)"
-            },
-            {
-              "tab": 16,
-              "form": "13531",
-              "horse": "CONTEMPORARY",
-              "barrier": 1,
-              "trainer": "L MANZELMANN",
-              "jockey": "A HOLT",
-              "weight_kg": 61.5,
-              "odds": "-",
-              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK",
-              "speed_map": {
-                "average_early_speed": 16.4,
-                "average_finishing_speed": 17.3,
-                "jockey_rating": 3
+                "Car": "8-16-44",
+                "Crs": "-",
+                "Dist": "-"
               }
             },
             {
@@ -42414,7 +42741,8 @@
                   "sectional_600_adjustment": null
                 }
               ],
-              "historical_map": "Settled 1th 800m (26/9/2026)"
+              "historical_map": "Settled 1th 800m (26/9/2026)",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 18,
@@ -42514,11 +42842,12 @@
                   "sectional_600_adjustment": null
                 }
               ],
-              "historical_map": ""
+              "historical_map": "",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 19,
-              "form": "23/11/2026 BARCALDINE 1600m (S), OPEN: 5/9, PDF margin 4.9L\n3/11/2026 CHARLEVILLE 1625m (S), OPEN: 2/10, PDF margin 0.5L\n24/10/2026 RICHMOND QLD 1400m (G), OPEN: 1/5, PDF margin 4.3L\n9/10/2026 CLONCURRY 1600m (G), OPEN: 2/7, PDF margin 0.6L\n26/9/2026 LONGREACH 1300m (G), CL5: 4/9, PDF margin 4.2L",
+              "form": "23/11/2026 BARCALDINE 1600m (S), OPEN: 5/9, PDF margin 4.9L\n3/11/2026 CHARLEVILLE 1625m (S), OPEN: 2/10, PDF margin 0.5L\n24/10/2026 RICHMOND QLD 1400m (G), OPEN: 1/5, PDF margin 4.3L\n9/10/2026 CLONCURRY 1600m (G), OPEN: 2/7, PDF margin 0.6L\n26/9/2026 LONGREACH 1300m (G), CL5: 4/9, PDF margin 4.2L\n21/11/2026 ROMA 1640m (G), OPEN: 2/10, PDF margin 0.4L\n31/10/2026 DALBY 1400m (S), OPEN: 6/10, PDF margin 4.9L\n26/9/2026 GOLD COAST 1400m (S), OPEN: 8/8, PDF margin 9.1L\n28/3/2026 ROMA 1640m (G), BM60: 5/10, PDF margin 15.4L",
               "horse": "DEFERENTIAL",
               "barrier": 12,
               "trainer": "T SCHOFIELD",
@@ -42532,7 +42861,7 @@
                 "jockey_rating": 3
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 5,
+              "form_start_count": 9,
               "recent_performances": [
                 {
                   "date": "23/11/2026",
@@ -42603,6 +42932,20 @@
                   "turn_position": 5,
                   "sectional_600_seconds": 35.68,
                   "sectional_600_adjustment": null
+                },
+                {
+                  "date": "21/11/2026",
+                  "venue": "ROMA",
+                  "distance_m": 1640,
+                  "surface": "G",
+                  "class": "OPEN",
+                  "position": 2,
+                  "field_size": 10,
+                  "margin_lengths": 0.4,
+                  "settled_800_position": null,
+                  "turn_position": 8,
+                  "sectional_600_seconds": 40.08,
+                  "sectional_600_adjustment": 1.48
                 }
               ],
               "statistics": "Career 6-11-44; Course 0-1-7; Distance 0-2-4",
@@ -42611,7 +42954,8 @@
                 "Crs": "0-1-7",
                 "Dist": "0-2-4"
               },
-              "historical_map": "Settled 5th 800m (26/9/2026)"
+              "historical_map": "Settled 5th 800m (26/9/2026); Settled 4th 800m (31/10/2026); Settled 8th 800m (26/9/2026)",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 20,
@@ -47979,7 +48323,7 @@
             },
             {
               "tab": 15,
-              "form": "10/10/2026 GOLD COAST 1000m (G), OPEN: 7/9, PDF margin 2.2L\n5/9/2026 EAGLE FARM 1000m (S), CL6: 5/7, PDF margin 3.6L\n22/8/2026 DOOMBEN 1110m (G), CL6: 6/8, PDF margin 3.2L\n16/8/2025 DOOMBEN 1110m (G), BM85: 7/10, PDF margin 5.1L\n26/7/2025 RANDWICK 1100m (S), BM88: 10/13, PDF margin 6.4L\n20/11/2026 GOLD COAST 1000m (G), CL4: 1/10, PDF margin 0.2L\n7/11/2026 EAGLE FARM 1000m (G), BM78: 2/9, PDF margin 0.8L\n16/5/2026 SCONE 1100m (G), BM78: 10/13, PDF margin 6.1L\n25/4/2026 RANDWICK 1000m (G), BM78: 9/9, PDF margin 11.7L\n27/3/2026 MUSWELLBROOK 1000m (S), OPEN: 2/10, PDF margin 0.2L\n7/11/2026 EAGLE FARM 1000m (G), BM78: 6/9, PDF margin 1.9L\n9/5/2026 GOLD COAST 1200m (G), OPEN Group G3: 10/14, PDF margin 5.3L\n25/4/2026 EAGLE FARM 1000m (H), OPEN Group LR: 4/12, PDF margin 1.5L\n28/3/2026 FLEMINGTON 1100m (H), OPEN Group LR: 5/9, PDF margin 3.2L\n7/3/2026 FLEMINGTON 1100m (G), Qlty: 4/7, PDF margin 1.7L\n7/11/2026 EAGLE FARM 1000m (G), BM78: 3/9, PDF margin 1.3L\n9/10/2026 SUNSHINE COAST 1000m (G), BM68: 1/8, PDF margin 1.7L\n25/9/2026 SUNSHINE COAST 1000m (S), BM65: 1/9, PDF margin 0.1L\n6/9/2026 SUNSHINE COAST 1000m (G), CL4: 2/10, PDF margin 0.3L\n9/8/2026 SUNSHINE COAST 1000m (G), CL2: 1/5, PDF margin 0.1L",
+              "form": "10/10/2026 GOLD COAST 1000m (G), OPEN: 7/9, PDF margin 2.2L\n5/9/2026 EAGLE FARM 1000m (S), CL6: 5/7, PDF margin 3.6L\n22/8/2026 DOOMBEN 1110m (G), CL6: 6/8, PDF margin 3.2L\n16/8/2025 DOOMBEN 1110m (G), BM85: 7/10, PDF margin 5.1L\n26/7/2025 RANDWICK 1100m (S), BM88: 10/13, PDF margin 6.4L",
               "horse": "TERMAGANT",
               "barrier": 17,
               "trainer": "A CAMPTON",
@@ -47988,7 +48332,7 @@
               "odds": "-",
               "status": "SCRATCHED",
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 20,
+              "form_start_count": 5,
               "statistics": "Career 5-3-16; Course 1-0-3; Distance 1-0-4",
               "performance_stats": {
                 "Car": "5-3-16",
@@ -48065,23 +48409,9 @@
                   "turn_position": 13,
                   "sectional_600_seconds": 36.48,
                   "sectional_600_adjustment": 2.44
-                },
-                {
-                  "date": "20/11/2026",
-                  "venue": "GOLD COAST",
-                  "distance_m": 1000,
-                  "surface": "G",
-                  "class": "CL4",
-                  "position": 1,
-                  "field_size": 10,
-                  "margin_lengths": 0.2,
-                  "settled_800_position": 5,
-                  "turn_position": 5,
-                  "sectional_600_seconds": 33.61,
-                  "sectional_600_adjustment": null
                 }
               ],
-              "historical_map": "Settled 7th 800m (10/10/2026); Settled 3th 800m (5/9/2026); Settled 6th 800m (22/8/2026); Settled 9th 800m (16/8/2025); Settled 13th 800m (26/7/2025); Settled 5th 800m (20/11/2026); Settled 1th 800m (7/11/2026); Settled 13th 800m (16/5/2026); Settled 2th 800m (25/4/2026); Settled 3th 800m (27/3/2026); Settled 8th 800m (7/11/2026); Settled 6th 800m (9/5/2026); Settled 9th 800m (25/4/2026); Settled 6th 800m (28/3/2026); Settled 3th 800m (7/3/2026); Settled 7th 800m (7/11/2026); Settled 2th 800m (9/10/2026); Settled 5th 800m (25/9/2026); Settled 4th 800m (6/9/2026); Settled 4th 800m (9/8/2026)"
+              "historical_map": "Settled 7th 800m (10/10/2026); Settled 3th 800m (5/9/2026); Settled 6th 800m (22/8/2026); Settled 9th 800m (16/8/2025); Settled 13th 800m (26/7/2025)"
             },
             {
               "tab": 16,
@@ -48178,7 +48508,8 @@
                   "sectional_600_adjustment": 1.28
                 }
               ],
-              "historical_map": "Settled 5th 800m (20/11/2026); Settled 1th 800m (7/11/2026); Settled 13th 800m (16/5/2026); Settled 2th 800m (25/4/2026); Settled 3th 800m (27/3/2026)"
+              "historical_map": "Settled 5th 800m (20/11/2026); Settled 1th 800m (7/11/2026); Settled 13th 800m (16/5/2026); Settled 2th 800m (25/4/2026); Settled 3th 800m (27/3/2026)",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 17,
@@ -48275,7 +48606,8 @@
                   "sectional_600_adjustment": 0.94
                 }
               ],
-              "historical_map": "Settled 8th 800m (7/11/2026); Settled 6th 800m (9/5/2026); Settled 9th 800m (25/4/2026); Settled 6th 800m (28/3/2026); Settled 3th 800m (7/3/2026)"
+              "historical_map": "Settled 8th 800m (7/11/2026); Settled 6th 800m (9/5/2026); Settled 9th 800m (25/4/2026); Settled 6th 800m (28/3/2026); Settled 3th 800m (7/3/2026)",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 18,
@@ -48372,7 +48704,8 @@
                   "sectional_600_adjustment": 0.34
                 }
               ],
-              "historical_map": "Settled 7th 800m (7/11/2026); Settled 2th 800m (9/10/2026); Settled 5th 800m (25/9/2026); Settled 4th 800m (6/9/2026); Settled 4th 800m (9/8/2026)"
+              "historical_map": "Settled 7th 800m (7/11/2026); Settled 2th 800m (9/10/2026); Settled 5th 800m (25/9/2026); Settled 4th 800m (6/9/2026); Settled 4th 800m (9/8/2026)",
+              "emergency_pdf_marker": true
             }
           ],
           "active_runner_count": 13,
@@ -48505,8 +48838,8 @@
   "scratchings_reconciled_at": "2026-12-05",
   "speed_map_status": "RACING_AND_SPORTS_PUBLISHED_SPEED_MAP_METRICS_ATTACHED",
   "speed_map_source_type": "AES/AFS metres per second and published jockey rating; no proprietary/unknown running-position label inferred.",
-  "historical_form_status": "ENHANCED_PDF_FORM_PARSED_BY_SADDLECLOTH_PROFILE_BLOCK",
-  "historical_form_source": "Racing and Sports Enhanced PDF; profiles assigned by saddlecloth marker, dated starts parsed into V5 format, career/course/distance/going stats and historical 800m settling extracted where available.",
+  "historical_form_status": "ENHANCED_PDF_FORM_PARSED_BY_SADDLECLOTH_AND_EMERGENCY_MARKERS",
+  "historical_form_source": "Racing and Sports Enhanced PDF; runner profiles assigned by saddlecloth and emergency markers. Dated starts, performance summaries, 600m sectionals and 800m settling extracted where available.",
   "historical_form_meetings": {
     "ASCOT": {
       "raceBlocks": 10,
@@ -48519,29 +48852,17 @@
     },
     "BALLARAT": {
       "raceBlocks": 10,
-      "profiles": 133,
+      "profiles": 140,
       "datedStarts": 679,
-      "statsProfiles": 131,
+      "statsProfiles": 138,
       "settled800Samples": 332,
-      "missing": 13,
+      "missing": 6,
       "missingSample": [
         {
           "race": 5,
           "tab": 17,
           "horse": "LARIO",
           "status": "SCRATCHED"
-        },
-        {
-          "race": 5,
-          "tab": 18,
-          "horse": "UNTAPPED",
-          "status": "SCRATCHED"
-        },
-        {
-          "race": 5,
-          "tab": 19,
-          "horse": "SANTA ANA MOON",
-          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
         },
         {
           "race": 5,
@@ -48563,55 +48884,31 @@
         },
         {
           "race": 8,
-          "tab": 18,
-          "horse": "NAVY KING",
-          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
-        },
-        {
-          "race": 8,
-          "tab": 19,
-          "horse": "DRAGOON",
-          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
-        },
-        {
-          "race": 8,
           "tab": 20,
           "horse": "MY BROTHERS KEEPER",
           "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
         },
         {
           "race": 9,
-          "tab": 17,
-          "horse": "VIRTUOUS CIRCLE",
-          "status": "SCRATCHED"
+          "tab": 20,
+          "horse": "MALE MODEL",
+          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
         }
       ]
     },
     "ROSEHILL": {
       "raceBlocks": 10,
-      "profiles": 115,
+      "profiles": 117,
       "datedStarts": 580,
-      "statsProfiles": 115,
+      "statsProfiles": 117,
       "settled800Samples": 309,
-      "missing": 6,
+      "missing": 4,
       "missingSample": [
-        {
-          "race": 2,
-          "tab": 19,
-          "horse": "RELEASE POINT",
-          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
-        },
         {
           "race": 2,
           "tab": 20,
           "horse": "RIVERBEND GOLD",
           "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
-        },
-        {
-          "race": 2,
-          "tab": 21,
-          "horse": "TWIN GIFT",
-          "status": "SCRATCHED"
         },
         {
           "race": 2,
@@ -48635,40 +48932,16 @@
     },
     "DOOMBEN": {
       "raceBlocks": 10,
-      "profiles": 139,
+      "profiles": 150,
       "datedStarts": 654,
-      "statsProfiles": 129,
+      "statsProfiles": 140,
       "settled800Samples": 460,
-      "missing": 15,
+      "missing": 4,
       "missingSample": [
         {
           "race": 2,
           "tab": 17,
           "horse": "GOOD LIEUTENANT",
-          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
-        },
-        {
-          "race": 3,
-          "tab": 16,
-          "horse": "MON PIERRE",
-          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
-        },
-        {
-          "race": 3,
-          "tab": 17,
-          "horse": "KING JESTER",
-          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
-        },
-        {
-          "race": 3,
-          "tab": 18,
-          "horse": "ABLETT",
-          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
-        },
-        {
-          "race": 3,
-          "tab": 19,
-          "horse": "BORN FEARLESS",
           "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
         },
         {
@@ -48679,26 +48952,14 @@
         },
         {
           "race": 5,
+          "tab": 20,
+          "horse": "SPOOKY SPIRIT",
+          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
+        },
+        {
+          "race": 9,
           "tab": 16,
-          "horse": "CONTEMPORARY",
-          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
-        },
-        {
-          "race": 5,
-          "tab": 17,
-          "horse": "TESTATOR SILENS",
-          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
-        },
-        {
-          "race": 5,
-          "tab": 18,
-          "horse": "ACROPHOBIC",
-          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
-        },
-        {
-          "race": 5,
-          "tab": 19,
-          "horse": "DEFERENTIAL",
+          "horse": "TANGO'S DELIGHT",
           "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
         }
       ]
