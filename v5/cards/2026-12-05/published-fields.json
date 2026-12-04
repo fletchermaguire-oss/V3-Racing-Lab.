@@ -8,7 +8,7 @@
     "ROSEHILL",
     "DOOMBEN"
   ],
-  "status": "SCRATCHINGS_RECONCILED_PUBLISHED_FIELDS_NOT_FINAL_OFFICIAL_STARTERS",
+  "status": "SCRATCHINGS_AND_EMERGENCY_MARKERS_RECONCILED_FINAL_STARTERS_PENDING",
   "source": "Racing and Sports published race-field pages reconciled with current 5 Dec 2026 scratchings report. Active status remains subject to late scratchings and official final fields.",
   "meetings": [
     {
@@ -205,9 +205,12 @@
               "historical_map": ""
             }
           ],
-          "active_runner_count": 8,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ascot/2026-12-05/R1/speedmap",
-          "speed_map_runner_count": 8
+          "speed_map_runner_count": 8,
+          "non_scratched_listed_count": 8,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 8
         },
         {
           "race": 2,
@@ -972,9 +975,12 @@
               "historical_map": "Settled 3th 800m (18/11/2026)"
             }
           ],
-          "active_runner_count": 8,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ascot/2026-12-05/R2/speedmap",
-          "speed_map_runner_count": 8
+          "speed_map_runner_count": 8,
+          "non_scratched_listed_count": 8,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 8
         },
         {
           "race": 3,
@@ -2051,9 +2057,12 @@
               "historical_map": "Settled 1th 800m (21/11/2026)"
             }
           ],
-          "active_runner_count": 10,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ascot/2026-12-05/R3/speedmap",
-          "speed_map_runner_count": 10
+          "speed_map_runner_count": 10,
+          "non_scratched_listed_count": 10,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 10
         },
         {
           "race": 4,
@@ -3035,9 +3044,12 @@
               "historical_map": "Settled 6th 800m (11/7/2026); Settled 7th 800m (4/7/2026); Settled 10th 800m (20/6/2026); Settled 13th 800m (6/6/2026)"
             }
           ],
-          "active_runner_count": 10,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ascot/2026-12-05/R4/speedmap",
-          "speed_map_runner_count": 10
+          "speed_map_runner_count": 10,
+          "non_scratched_listed_count": 10,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 10
         },
         {
           "race": 5,
@@ -4099,9 +4111,12 @@
               "historical_map": "Settled 3th 800m (12/11/2026); Settled 3th 800m (15/10/2026)"
             }
           ],
-          "active_runner_count": 11,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ascot/2026-12-05/R5/speedmap",
-          "speed_map_runner_count": 11
+          "speed_map_runner_count": 11,
+          "non_scratched_listed_count": 11,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 11
         },
         {
           "race": 6,
@@ -4986,9 +5001,12 @@
               "historical_map": "Settled 4th 800m (14/11/2026); Settled 6th 800m (19/9/2026); Settled 8th 800m (29/8/2026)"
             }
           ],
-          "active_runner_count": 9,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ascot/2026-12-05/R6/speedmap",
-          "speed_map_runner_count": 9
+          "speed_map_runner_count": 9,
+          "non_scratched_listed_count": 9,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 9
         },
         {
           "race": 7,
@@ -6458,9 +6476,12 @@
               }
             }
           ],
-          "active_runner_count": 15,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ascot/2026-12-05/R7/speedmap",
-          "speed_map_runner_count": 15
+          "speed_map_runner_count": 15,
+          "non_scratched_listed_count": 15,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 15
         },
         {
           "race": 8,
@@ -7548,9 +7569,12 @@
               "historical_map": "Settled 7th 800m (21/11/2026); Settled 7th 800m (14/11/2026)"
             }
           ],
-          "active_runner_count": 11,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ascot/2026-12-05/R8/speedmap",
-          "speed_map_runner_count": 11
+          "speed_map_runner_count": 11,
+          "non_scratched_listed_count": 11,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 11
         },
         {
           "race": 9,
@@ -8732,9 +8756,12 @@
               "historical_map": "Settled 10th 800m (21/11/2026); Settled 15th 800m (14/11/2026); Settled 9th 800m (14/10/2026)"
             }
           ],
-          "active_runner_count": 12,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ascot/2026-12-05/R9/speedmap",
-          "speed_map_runner_count": 12
+          "speed_map_runner_count": 12,
+          "non_scratched_listed_count": 12,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 12
         },
         {
           "race": 10,
@@ -10087,9 +10114,12 @@
               "historical_map": "Settled 1th 800m (3/6/2026); Settled 5th 800m (6/5/2026); Settled 3th 800m (23/4/2026); Settled 11th 800m (15/4/2026)"
             }
           ],
-          "active_runner_count": 14,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ascot/2026-12-05/R10/speedmap",
-          "speed_map_runner_count": 14
+          "speed_map_runner_count": 14,
+          "non_scratched_listed_count": 14,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 14
         }
       ],
       "scratchings": [
@@ -10105,7 +10135,10 @@
         }
       ],
       "scratchings_count": 2,
-      "active_runner_count": 108
+      "non_scratched_listed_count": 108,
+      "emergency_marked_count": 0,
+      "emergency_non_scratched_count": 0,
+      "model_eligible_pending_verification_count": 108
     },
     {
       "meeting": "BALLARAT",
@@ -10924,9 +10957,12 @@
               "historical_map": "Settled 4th 800m (18/11/2026); Settled 8th 800m (1/11/2026)"
             }
           ],
-          "active_runner_count": 8,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ballarat/2026-12-05/R1/speedmap",
-          "speed_map_runner_count": 8
+          "speed_map_runner_count": 8,
+          "non_scratched_listed_count": 8,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 8
         },
         {
           "race": 2,
@@ -11755,9 +11791,12 @@
               "historical_map": "Settled 7th 800m (3/11/2026); Settled 2th 800m (24/10/2026); Settled 2th 800m (2/5/2026); Settled 1th 800m (18/4/2026)"
             }
           ],
-          "active_runner_count": 8,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ballarat/2026-12-05/R2/speedmap",
-          "speed_map_runner_count": 8
+          "speed_map_runner_count": 8,
+          "non_scratched_listed_count": 8,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 8
         },
         {
           "race": 3,
@@ -13058,9 +13097,12 @@
               "historical_map": ""
             }
           ],
-          "active_runner_count": 12,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ballarat/2026-12-05/R3/speedmap",
-          "speed_map_runner_count": 12
+          "speed_map_runner_count": 12,
+          "non_scratched_listed_count": 12,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 12
         },
         {
           "race": 4,
@@ -14497,9 +14539,12 @@
               "historical_map": "Settled 1th 800m (11/11/2026); Settled 1th 800m (18/10/2026); Settled 8th 800m (9/10/2026); Settled 1th 800m (14/9/2026); Settled 1th 800m (19/5/2026)"
             }
           ],
-          "active_runner_count": 14,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ballarat/2026-12-05/R4/speedmap",
-          "speed_map_runner_count": 14
+          "speed_map_runner_count": 14,
+          "non_scratched_listed_count": 14,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 14
         },
         {
           "race": 5,
@@ -16352,9 +16397,12 @@
               "historical_map": "Settled 10th 800m (28/10/2026)"
             }
           ],
-          "active_runner_count": 14,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ballarat/2026-12-05/R5/speedmap",
-          "speed_map_runner_count": 14
+          "speed_map_runner_count": 14,
+          "non_scratched_listed_count": 14,
+          "emergency_marked_count": 3,
+          "emergency_non_scratched_count": 1,
+          "model_eligible_pending_verification_count": 13
         },
         {
           "race": 6,
@@ -17310,9 +17358,12 @@
               "historical_map": "Settled 5th 800m (25/11/2026); Settled 5th 800m (2/11/2026); Settled 7th 800m (17/10/2026); Settled 6th 800m (16/5/2026); Settled 9th 800m (30/4/2026)"
             }
           ],
-          "active_runner_count": 12,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ballarat/2026-12-05/R6/speedmap",
-          "speed_map_runner_count": 12
+          "speed_map_runner_count": 12,
+          "non_scratched_listed_count": 12,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 12
         },
         {
           "race": 7,
@@ -18269,9 +18320,12 @@
               "historical_map": "Settled 5th 800m (14/11/2026); Settled 3th 800m (23/10/2026); Settled 3th 800m (19/9/2026)"
             }
           ],
-          "active_runner_count": 10,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ballarat/2026-12-05/R7/speedmap",
-          "speed_map_runner_count": 10
+          "speed_map_runner_count": 10,
+          "non_scratched_listed_count": 10,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 10
         },
         {
           "race": 8,
@@ -20230,9 +20284,12 @@
               "historical_map": ""
             }
           ],
-          "active_runner_count": 18,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ballarat/2026-12-05/R8/speedmap",
-          "speed_map_runner_count": 18
+          "speed_map_runner_count": 18,
+          "non_scratched_listed_count": 18,
+          "emergency_marked_count": 3,
+          "emergency_non_scratched_count": 3,
+          "model_eligible_pending_verification_count": 15
         },
         {
           "race": 9,
@@ -22152,12 +22209,16 @@
                 "Crs": "0-0-1",
                 "Dist": "1-0-3"
               },
-              "historical_map": ""
+              "historical_map": "",
+              "emergency_pdf_marker": true
             }
           ],
-          "active_runner_count": 18,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ballarat/2026-12-05/R9/speedmap",
-          "speed_map_runner_count": 18
+          "speed_map_runner_count": 18,
+          "non_scratched_listed_count": 18,
+          "emergency_marked_count": 4,
+          "emergency_non_scratched_count": 3,
+          "model_eligible_pending_verification_count": 15
         },
         {
           "race": 10,
@@ -23711,9 +23772,12 @@
               "historical_map": "Settled 8th 800m (15/11/2026); Settled 3th 800m (17/6/2026); Settled 3th 800m (29/4/2026)"
             }
           ],
-          "active_runner_count": 13,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ballarat/2026-12-05/R10/speedmap",
-          "speed_map_runner_count": 13
+          "speed_map_runner_count": 13,
+          "non_scratched_listed_count": 13,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 13
         }
       ],
       "scratchings": [
@@ -23814,7 +23878,10 @@
         }
       ],
       "scratchings_count": 19,
-      "active_runner_count": 127
+      "non_scratched_listed_count": 127,
+      "emergency_marked_count": 10,
+      "emergency_non_scratched_count": 7,
+      "model_eligible_pending_verification_count": 120
     },
     {
       "meeting": "ROSEHILL",
@@ -25549,9 +25616,12 @@
               "historical_map": "Settled 3th 800m (19/11/2026); Settled 6th 800m (26/9/2026)"
             }
           ],
-          "active_runner_count": 14,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/rosehill/2026-12-05/R1/speedmap",
-          "speed_map_runner_count": 15
+          "speed_map_runner_count": 15,
+          "non_scratched_listed_count": 14,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 14
         },
         {
           "race": 2,
@@ -27860,9 +27930,12 @@
               "historical_map": "Settled 8th 800m (22/11/2026); Settled 3th 800m (26/10/2026); Settled 5th 800m (2/5/2026)"
             }
           ],
-          "active_runner_count": 19,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/rosehill/2026-12-05/R2/speedmap",
-          "speed_map_runner_count": 19
+          "speed_map_runner_count": 19,
+          "non_scratched_listed_count": 19,
+          "emergency_marked_count": 2,
+          "emergency_non_scratched_count": 1,
+          "model_eligible_pending_verification_count": 18
         },
         {
           "race": 3,
@@ -28558,9 +28631,12 @@
               "historical_map": "Settled 4th 800m (14/11/2026); Settled 4th 800m (29/10/2026); Settled 2th 800m (21/5/2026)"
             }
           ],
-          "active_runner_count": 7,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/rosehill/2026-12-05/R3/speedmap",
-          "speed_map_runner_count": 7
+          "speed_map_runner_count": 7,
+          "non_scratched_listed_count": 7,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 7
         },
         {
           "race": 4,
@@ -29297,9 +29373,12 @@
               "historical_map": "Settled 3th 800m (4/12/2026)"
             }
           ],
-          "active_runner_count": 5,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/rosehill/2026-12-05/R4/speedmap",
-          "speed_map_runner_count": 5
+          "speed_map_runner_count": 5,
+          "non_scratched_listed_count": 5,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 5
         },
         {
           "race": 5,
@@ -30243,9 +30322,12 @@
               "historical_map": "Settled 6th 800m (21/10/2026); Settled 5th 800m (7/10/2026); Settled 8th 800m (17/9/2026)"
             }
           ],
-          "active_runner_count": 8,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/rosehill/2026-12-05/R5/speedmap",
-          "speed_map_runner_count": 8
+          "speed_map_runner_count": 8,
+          "non_scratched_listed_count": 8,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 8
         },
         {
           "race": 6,
@@ -31222,9 +31304,12 @@
               }
             }
           ],
-          "active_runner_count": 9,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/rosehill/2026-12-05/R6/speedmap",
-          "speed_map_runner_count": 9
+          "speed_map_runner_count": 9,
+          "non_scratched_listed_count": 9,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 9
         },
         {
           "race": 7,
@@ -32011,9 +32096,12 @@
               "historical_map": "Settled 7th 800m (21/10/2026); Settled 10th 800m (23/9/2026); Settled 9th 800m (11/7/2026)"
             }
           ],
-          "active_runner_count": 9,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/rosehill/2026-12-05/R7/speedmap",
-          "speed_map_runner_count": 9
+          "speed_map_runner_count": 9,
+          "non_scratched_listed_count": 9,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 9
         },
         {
           "race": 8,
@@ -33090,9 +33178,12 @@
               "historical_map": "Settled 5th 800m (31/10/2026); Settled 3th 800m (17/10/2026); Settled 4th 800m (30/9/2026)"
             }
           ],
-          "active_runner_count": 10,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/rosehill/2026-12-05/R8/speedmap",
-          "speed_map_runner_count": 10
+          "speed_map_runner_count": 10,
+          "non_scratched_listed_count": 10,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 10
         },
         {
           "race": 9,
@@ -34125,9 +34216,12 @@
               "historical_map": "Settled 7th 800m (21/11/2026); Settled 4th 800m (3/11/2026); Settled 9th 800m (8/6/2026); Settled 1th 800m (30/5/2026); Settled 3th 800m (9/5/2026)"
             }
           ],
-          "active_runner_count": 9,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/rosehill/2026-12-05/R9/speedmap",
-          "speed_map_runner_count": 9
+          "speed_map_runner_count": 9,
+          "non_scratched_listed_count": 9,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 9
         },
         {
           "race": 10,
@@ -35286,9 +35380,12 @@
               }
             }
           ],
-          "active_runner_count": 8,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/rosehill/2026-12-05/R10/speedmap",
-          "speed_map_runner_count": 8
+          "speed_map_runner_count": 8,
+          "non_scratched_listed_count": 8,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 8
         }
       ],
       "scratchings": [
@@ -35409,7 +35506,10 @@
         }
       ],
       "scratchings_count": 23,
-      "active_runner_count": 98
+      "non_scratched_listed_count": 98,
+      "emergency_marked_count": 2,
+      "emergency_non_scratched_count": 1,
+      "model_eligible_pending_verification_count": 97
     },
     {
       "meeting": "DOOMBEN",
@@ -36666,9 +36766,12 @@
               "historical_map": ""
             }
           ],
-          "active_runner_count": 12,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/doomben/2026-12-05/R1/speedmap",
-          "speed_map_runner_count": 12
+          "speed_map_runner_count": 12,
+          "non_scratched_listed_count": 12,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 12
         },
         {
           "race": 2,
@@ -38260,9 +38363,12 @@
               "historical_map": "Settled 1th 800m (26/11/2026); Settled 1th 800m (16/10/2026)"
             }
           ],
-          "active_runner_count": 13,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/doomben/2026-12-05/R2/speedmap",
-          "speed_map_runner_count": 13
+          "speed_map_runner_count": 13,
+          "non_scratched_listed_count": 13,
+          "emergency_marked_count": 1,
+          "emergency_non_scratched_count": 1,
+          "model_eligible_pending_verification_count": 12
         },
         {
           "race": 3,
@@ -40158,9 +40264,12 @@
               }
             }
           ],
-          "active_runner_count": 20,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/doomben/2026-12-05/R3/speedmap",
-          "speed_map_runner_count": 20
+          "speed_map_runner_count": 20,
+          "non_scratched_listed_count": 20,
+          "emergency_marked_count": 4,
+          "emergency_non_scratched_count": 4,
+          "model_eligible_pending_verification_count": 16
         },
         {
           "race": 4,
@@ -41153,9 +41262,12 @@
               "historical_map": "Settled 6th 800m (21/11/2026); Settled 12th 800m (7/11/2026); Settled 1th 800m (30/5/2026); Settled 6th 800m (16/5/2026); Settled 6th 800m (25/4/2026)"
             }
           ],
-          "active_runner_count": 9,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/doomben/2026-12-05/R4/speedmap",
-          "speed_map_runner_count": 9
+          "speed_map_runner_count": 9,
+          "non_scratched_listed_count": 9,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 9
         },
         {
           "race": 5,
@@ -43052,9 +43164,12 @@
               "historical_map": "Settled 4th 800m (31/10/2026); Settled 8th 800m (26/9/2026)"
             }
           ],
-          "active_runner_count": 18,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/doomben/2026-12-05/R5/speedmap",
-          "speed_map_runner_count": 18
+          "speed_map_runner_count": 18,
+          "non_scratched_listed_count": 18,
+          "emergency_marked_count": 4,
+          "emergency_non_scratched_count": 4,
+          "model_eligible_pending_verification_count": 14
         },
         {
           "race": 6,
@@ -43502,9 +43617,12 @@
               "historical_map": ""
             }
           ],
-          "active_runner_count": 11,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/doomben/2026-12-05/R6/speedmap",
-          "speed_map_runner_count": 11
+          "speed_map_runner_count": 11,
+          "non_scratched_listed_count": 11,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 11
         },
         {
           "race": 7,
@@ -44301,9 +44419,12 @@
               }
             }
           ],
-          "active_runner_count": 8,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/doomben/2026-12-05/R7/speedmap",
-          "speed_map_runner_count": 8
+          "speed_map_runner_count": 8,
+          "non_scratched_listed_count": 8,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 8
         },
         {
           "race": 8,
@@ -45725,9 +45846,12 @@
               "historical_map": "Settled 2th 800m (14/11/2026); Settled 1th 800m (31/10/2026); Settled 1th 800m (27/6/2026); Settled 1th 800m (6/6/2026); Settled 5th 800m (23/5/2026)"
             }
           ],
-          "active_runner_count": 15,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/doomben/2026-12-05/R8/speedmap",
-          "speed_map_runner_count": 15
+          "speed_map_runner_count": 15,
+          "non_scratched_listed_count": 15,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 15
         },
         {
           "race": 9,
@@ -46975,9 +47099,12 @@
               }
             }
           ],
-          "active_runner_count": 12,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/doomben/2026-12-05/R9/speedmap",
-          "speed_map_runner_count": 12
+          "speed_map_runner_count": 12,
+          "non_scratched_listed_count": 12,
+          "emergency_marked_count": 0,
+          "emergency_non_scratched_count": 0,
+          "model_eligible_pending_verification_count": 12
         },
         {
           "race": 10,
@@ -48716,9 +48843,12 @@
               "emergency_pdf_marker": true
             }
           ],
-          "active_runner_count": 13,
           "speed_map_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/doomben/2026-12-05/R10/speedmap",
-          "speed_map_runner_count": 13
+          "speed_map_runner_count": 13,
+          "non_scratched_listed_count": 13,
+          "emergency_marked_count": 3,
+          "emergency_non_scratched_count": 3,
+          "model_eligible_pending_verification_count": 10
         }
       ],
       "scratchings": [
@@ -48839,7 +48969,10 @@
         }
       ],
       "scratchings_count": 23,
-      "active_runner_count": 131
+      "non_scratched_listed_count": 131,
+      "emergency_marked_count": 12,
+      "emergency_non_scratched_count": 12,
+      "model_eligible_pending_verification_count": 119
     }
   ],
   "scratchings_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/scratchings/2026-12-05",
@@ -48955,5 +49088,6 @@
       ]
     }
   },
-  "historical_map_source": "Racing and Sports Enhanced PDF in-running positions; only explicitly extracted Settled-at-800m observations are stored."
+  "historical_map_source": "Racing and Sports Enhanced PDF in-running positions; only explicitly extracted Settled-at-800m observations are stored.",
+  "count_definitions": "non_scratched_listed_count includes non-scratched emergency entries; model_eligible_pending_verification_count excludes scratchings and emergency markers but is not a certified final starter count."
 }
