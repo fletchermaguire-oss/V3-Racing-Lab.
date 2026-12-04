@@ -3,9 +3,9 @@
 **Diagnostic only — not a published or calibrated forecast.** The existing V5-L5 candidate model and coefficients were not changed.
 
 - Meetings: Ascot, Ballarat, Rosehill, Doomben (40 races).
-- Published entries: 531; model-included: 446; excluded: 85 (scratchings and unconfirmed emergencies).
-- Historical form profiles: 528; with dated starts: 513; with career/course/going stats: 507; with 800m settling evidence: 434.
-- Extracted dated performances: 2414.
+- Published entries: 531; model-included: 444; excluded: 87 (scratchings and unconfirmed emergencies).
+- Enhanced PDF profiles: 529; with dated starts: 514; with career/course/going statistics: 507; with historical 800m settling evidence: 434.
+- Dated historical performances extracted: 2414.
 - Track scenarios: Ascot Good 4 (official profile vs Racing & Sports Soft 5 conflict); Ballarat Soft 5; Rosehill Soft 5; Doomben Soft 5.
 - Every race field remains unverified for final starters; all model outputs are blocked from publication.
 
@@ -25,10 +25,10 @@
 | BALLARAT | 2 | CLEVOR TREVER (24.82%) | 24.82 | CHOIR POINT | THE SPEED MACHINE | 8 | 8.38 | 82 |
 | BALLARAT | 3 | QUEEN PETA (15.16%) | 15.16 | MARSEPT | KOKAKO | 12 | 2.72 | 92 |
 | BALLARAT | 4 | PRESTIGE LUCKY (16.10%) | 16.10 | MISS SLIPSTREAM | SEA POEM | 14 | 5.25 | 87 |
-| BALLARAT | 5 | DIDN'T MISS MANY (13.53%) | 13.53 | MIDNITE STORM | RUSSIAN CHOICE | 13 | 0.07 | 98 |
+| BALLARAT | 5 | DIDN'T MISS MANY (13.76%) | 13.76 | MIDNITE STORM | RUSSIAN CHOICE | 13 | 0.07 | 98 |
 | BALLARAT | 6 | MAGNA SENTENTIA (14.23%) | 14.23 | OVERCAST | GAMADALE PADDY | 12 | 1.56 | 95 |
 | BALLARAT | 7 | BRED 'EM ALL (22.06%) | 22.06 | TENNESSEE SPIRIT | HOLY RACKET | 10 | 2.90 | 89 |
-| BALLARAT | 8 | YAUSON (15.53%) | 15.53 | BREATHLESS SPIRIT | GENEVA | 16 | 4.01 | 88 |
+| BALLARAT | 8 | YAUSON (15.69%) | 15.69 | BREATHLESS SPIRIT | GENEVA | 15 | 4.15 | 88 |
 | BALLARAT | 9 | TOO DARN DISCREET (16.18%) | 16.18 | REVELARE | JENNI'S MEADOW | 15 | 4.40 | 88 |
 | BALLARAT | 10 | CARDI BEE (12.86%) | 12.86 | GRID GIRL | PORTER | 13 | 0.82 | 97 |
 | ROSEHILL | 1 | HELLFIRE EXPRESS (9.46%) | 9.46 | NORTHERN EYES | SPACEBALLS | 14 | 0.17 | 99 |
@@ -42,7 +42,7 @@
 | ROSEHILL | 9 | BENEVAC (15.88%) | 15.88 | PRIDE TO FOLLOW | COMPENSATION | 9 | 1.12 | 96 |
 | ROSEHILL | 10 | FUNSHOW (24.27%) | 24.27 | SOCIABLE | MONTE VEEBEE | 8 | 6.60 | 85 |
 | DOOMBEN | 1 | TWISTED QUEEN (13.95%) | 13.95 | BECAMO | YET HE MOVES | 12 | 2.10 | 93 |
-| DOOMBEN | 2 | ASTERN EFFORT (17.19%) | 17.19 | DIVINE SOURCE | METAPHORICALLY | 13 | 3.56 | 90 |
+| DOOMBEN | 2 | ASTERN EFFORT (17.44%) | 17.44 | DIVINE SOURCE | METAPHORICALLY | 12 | 3.45 | 90 |
 | DOOMBEN | 3 | TRANSCELTIC (10.21%) | 10.21 | PENINSULA | MISSISSIPPI MORN | 16 | 0.43 | 97 |
 | DOOMBEN | 4 | KICKUP ROCKY (26.02%) | 26.02 | YOUR ATTITUDE | RULE THE NIGHT | 9 | 7.21 | 82 |
 | DOOMBEN | 5 | LITTLE COINTREAU (12.81%) | 12.81 | CARDIOLOGIST | DECIDUOUS | 14 | 2.43 | 94 |
@@ -69,9 +69,9 @@ The screen abstains on most races. `NO_SELECTION` means the model did not meet i
 - All 40 races produced complete included-runner distributions summing to 100%.
 - V5 model version: `V5-L5-CANDIDATE-20261030`; status: `PROVISIONAL_UNCALIBRATED`; calibration: `NOT_ESTABLISHED`.
 - No market prices were used to rank runners.
-- Historical form parser issues remain flagged: MISSING_PARSEABLE_RECENT_FORM=17, MISSING_CAREER_SAMPLE=22, CONFLICTING_START_ON_2026-10-21=1, INVALID_DATED_FORM=2.
+- Remaining model input issues: MISSING_PARSEABLE_RECENT_FORM=16, MISSING_CAREER_SAMPLE=21, INVALID_DATED_FORM=2.
 - Scratchings were reconciled against Racing and Sports' current 5 Dec report; other feeds differ in some totals. Emergency activations are not assumed.
-- No independent Top 5/10/15 human shortlist was frozen. Existing `v5/shortlists/current.json` and `v5/research.json` remain unchanged.
+- No independent Top 5/10/15 human shortlist was frozen. Existing live shortlist and research files remain untouched.
 - No Netlify deployment or live dashboard activation.
 
 ## Files
