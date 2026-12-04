@@ -6,21 +6,21 @@
 - Published entries: 531; model-included: 444; excluded: 87 (scratchings and unconfirmed emergencies).
 - Enhanced PDF profiles: 529; with dated starts: 514; with career/course/going statistics: 507; with historical 800m settling evidence: 434.
 - Dated historical performances extracted: 2414.
-- Track scenarios: Ascot Good 4 (official profile vs Racing & Sports Soft 5 conflict); Ballarat Soft 5; Rosehill Soft 5; Doomben Soft 5.
+- Track scenarios: Ascot Soft 5 working baseline (Racing & Sports current page; Breednet 4 Dec snapshot Good 4 conflict); Ballarat Soft 5; Rosehill Soft 5; Doomben Soft 5.
 - Every race field remains unverified for final starters; all model outputs are blocked from publication.
 
 | Meeting | Race | Model leader | Win % | 2nd | 3rd | Field | Gap pp | Chaos |
 |---|---:|---|---:|---|---|---:|---:|---:|
-| ASCOT | 1 | MULTISTOREY (25.92%) | 25.92 | DARK STREET | INDIAN WHISTLE | 8 | 15.05 | 76 |
-| ASCOT | 2 | ACHY BREAKY (18.40%) | 18.40 | LUMINOUS LIL | ANACONDA JONES | 8 | 0.39 | 96 |
-| ASCOT | 3 | PINCER MOVEMENT (19.81%) | 19.81 | SPANK APPEAL | ALASKAN | 10 | 8.12 | 83 |
-| ASCOT | 4 | NINETYMILESTRAIGHT (22.61%) | 22.61 | NICCIMOTA | KINGS HONOUR | 10 | 10.78 | 79 |
-| ASCOT | 5 | MARKET SNITZ (26.56%) | 26.56 | TERRITORY MAN | HASANI | 11 | 12.66 | 75 |
-| ASCOT | 6 | PRINCE OF DALA (27.48%) | 27.48 | AUTO CRUISE | TOO DARN STORMY | 9 | 6.28 | 82 |
-| ASCOT | 7 | STRAPPING PROPHET (12.89%) | 12.89 | PEACEFUL RULER | HELLUVA GODDESS | 15 | 1.21 | 95 |
-| ASCOT | 8 | ABERDEEN FLYER (21.96%) | 21.96 | WESTERN LADY | ALL GRUNT | 11 | 7.70 | 82 |
-| ASCOT | 9 | COSMIC CRUSADER (38.74%) | 38.74 | BEATTY | WESTERN EMPIRE | 12 | 20.06 | 61 |
-| ASCOT | 10 | PUBLICISE (15.33%) | 15.33 | UXORIOUS | MISS VALMALENCO | 14 | 3.61 | 89 |
+| ASCOT | 1 | MULTISTOREY (26.94%) | 26.94 | DARK STREET | INDIAN WHISTLE | 8 | 16.22 | 75 |
+| ASCOT | 2 | ACHY BREAKY (17.97%) | 17.97 | LUMINOUS LIL | MARIA LUCIA | 8 | 0.38 | 96 |
+| ASCOT | 3 | PINCER MOVEMENT (19.76%) | 19.76 | ALASKAN | SPANK APPEAL | 10 | 8.05 | 83 |
+| ASCOT | 4 | NINETYMILESTRAIGHT (22.14%) | 22.14 | NICCIMOTA | KINGS HONOUR | 10 | 9.88 | 80 |
+| ASCOT | 5 | MARKET SNITZ (25.82%) | 25.82 | TERRITORY MAN | HASANI | 11 | 11.56 | 76 |
+| ASCOT | 6 | PRINCE OF DALA (26.50%) | 26.50 | AUTO CRUISE | TOO DARN STORMY | 9 | 4.28 | 85 |
+| ASCOT | 7 | STRAPPING PROPHET (13.12%) | 13.12 | PEACEFUL RULER | HELLUVA GODDESS | 15 | 1.14 | 95 |
+| ASCOT | 8 | ABERDEEN FLYER (21.96%) | 21.96 | WESTERN LADY | ALL GRUNT | 11 | 7.58 | 83 |
+| ASCOT | 9 | COSMIC CRUSADER (38.58%) | 38.58 | BEATTY | WESTERN EMPIRE | 12 | 20.00 | 61 |
+| ASCOT | 10 | PUBLICISE (15.62%) | 15.62 | UXORIOUS | MISS VALMALENCO | 14 | 3.85 | 89 |
 | BALLARAT | 1 | PURE PELT (19.61%) | 19.61 | GRIFTER | STAKES | 8 | 4.29 | 90 |
 | BALLARAT | 2 | CLEVOR TREVER (24.82%) | 24.82 | CHOIR POINT | THE SPEED MACHINE | 8 | 8.38 | 82 |
 | BALLARAT | 3 | QUEEN PETA (15.16%) | 15.16 | MARSEPT | KOKAKO | 12 | 2.72 | 92 |
@@ -55,9 +55,9 @@
 ## V5 win-first screen
 
 Priority research candidates (machine screen only; not human-reviewed selections):
-- ASCOT R9: **COSMIC CRUSADER** — 38.74% model estimate; robust floor 27.07%; gap 20.00pp; chaos 61.
-- ASCOT R6: **PRINCE OF DALA** — 27.48% model estimate; robust floor 25.11%; gap 4.28pp; chaos 85.
-- ASCOT R4: **NINETYMILESTRAIGHT** — 22.61% model estimate; robust floor 20.84%; gap 9.88pp; chaos 80.
+- ASCOT R9: **COSMIC CRUSADER** — 38.58% model estimate; robust floor 27.07%; gap 20.00pp; chaos 61.
+- ASCOT R6: **PRINCE OF DALA** — 26.50% model estimate; robust floor 25.11%; gap 4.28pp; chaos 85.
+- ASCOT R4: **NINETYMILESTRAIGHT** — 22.14% model estimate; robust floor 20.84%; gap 9.88pp; chaos 80.
 - DOOMBEN R4: **KICKUP ROCKY** — 26.02% model estimate; robust floor 20.24%; gap 7.21pp; chaos 82.
 - ASCOT R8: **ABERDEEN FLYER** — 21.96% model estimate; robust floor 18.78%; gap 7.58pp; chaos 83.
 - ROSEHILL R8: **MAN OF WORTH** — 17.51% model estimate; robust floor 17.22%; gap 4.56pp; chaos 89.
