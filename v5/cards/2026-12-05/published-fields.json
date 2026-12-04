@@ -140,7 +140,7 @@
               "jockey": "C JOHNSTON-PORTER",
               "weight_kg": 59,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 3,
@@ -220,7 +220,7 @@
               "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 7
+          "active_runner_count": 8
         },
         {
           "race": 3,
@@ -248,7 +248,7 @@
               "jockey": "S PARNHAM",
               "weight_kg": 57.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 3,
@@ -303,7 +303,7 @@
               "jockey": "MS H NOTTLE",
               "weight_kg": 54.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 8,
@@ -347,10 +347,10 @@
               "jockey": "MS J VALAS",
               "weight_kg": 54,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 7
+          "active_runner_count": 10
         },
         {
           "race": 4,
@@ -367,7 +367,7 @@
               "jockey": "B PARNHAM",
               "weight_kg": 60,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 2,
@@ -466,10 +466,10 @@
               "jockey": "C AZZOPARDI",
               "weight_kg": 55,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 8
+          "active_runner_count": 10
         },
         {
           "race": 5,
@@ -574,7 +574,7 @@
               "jockey": "F W KERSLEY",
               "weight_kg": 56.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 10,
@@ -599,7 +599,7 @@
               "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 10
+          "active_runner_count": 11
         },
         {
           "race": 6,
@@ -649,7 +649,7 @@
               "jockey": "B PARNHAM",
               "weight_kg": 58.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 5,
@@ -671,7 +671,7 @@
               "jockey": "S PARNHAM",
               "weight_kg": 56.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 7,
@@ -707,7 +707,7 @@
               "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 7
+          "active_runner_count": 9
         },
         {
           "race": 7,
@@ -724,7 +724,7 @@
               "jockey": "J WHITING",
               "weight_kg": 60.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 2,
@@ -735,7 +735,7 @@
               "jockey": "MS H NOTTLE",
               "weight_kg": 60,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 3,
@@ -746,7 +746,7 @@
               "jockey": "B PARNHAM",
               "weight_kg": 59,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 4,
@@ -823,7 +823,7 @@
               "jockey": "V CORVER",
               "weight_kg": 55.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 11,
@@ -845,7 +845,7 @@
               "jockey": "S L O'DONNELL",
               "weight_kg": 55.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 13,
@@ -856,7 +856,7 @@
               "jockey": "MS L STAPLES",
               "weight_kg": 54.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 14,
@@ -881,7 +881,7 @@
               "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 9
+          "active_runner_count": 15
         },
         {
           "race": 8,
@@ -909,7 +909,7 @@
               "jockey": "L RAMOLY",
               "weight_kg": 58,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 3,
@@ -942,7 +942,7 @@
               "jockey": "T TURNER",
               "weight_kg": 54.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 6,
@@ -953,7 +953,7 @@
               "jockey": "J NOSKE",
               "weight_kg": 54,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 7,
@@ -975,7 +975,7 @@
               "jockey": "S PARNHAM",
               "weight_kg": 54,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 9,
@@ -997,7 +997,7 @@
               "jockey": "MS H NOTTLE",
               "weight_kg": 54,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 11,
@@ -1008,10 +1008,10 @@
               "jockey": "W PIKE",
               "weight_kg": 54,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 5
+          "active_runner_count": 11
         },
         {
           "race": 9,
@@ -1328,185 +1328,10 @@
           "race": 3,
           "tab": 8,
           "horse": "STARWALKER"
-        },
-        {
-          "race": 2,
-          "tab": 6,
-          "horse": "ROTHGO"
-        },
-        {
-          "race": 3,
-          "tab": 2,
-          "horse": "KNOWITALL FRANK"
-        },
-        {
-          "race": 3,
-          "tab": 11,
-          "horse": "CAUSEWAYS"
-        },
-        {
-          "race": 4,
-          "tab": 1,
-          "horse": "JOHNNY THE KID"
-        },
-        {
-          "race": 7,
-          "tab": 2,
-          "horse": "FAULTY LOGIC"
-        },
-        {
-          "race": 8,
-          "tab": 2,
-          "horse": "KEEN TO BEGIN"
-        },
-        {
-          "race": 8,
-          "tab": 5,
-          "horse": "SHE'S OUR VEGA"
-        },
-        {
-          "race": 8,
-          "tab": 6,
-          "horse": "CHAMPAGNE BABY"
-        },
-        {
-          "race": 8,
-          "tab": 10,
-          "horse": "HIS LADY BAY"
-        },
-        {
-          "race": 8,
-          "tab": 11,
-          "horse": "MARBELIZED"
-        },
-        {
-          "race": 8,
-          "tab": 15,
-          "horse": "POLYESTER GIRL"
-        },
-        {
-          "race": 1,
-          "tab": 9,
-          "horse": "MONOCRU"
-        },
-        {
-          "race": 2,
-          "tab": 2,
-          "horse": "MISHANI SINATRA"
-        },
-        {
-          "race": 2,
-          "tab": 6,
-          "horse": "CAPTION THIS"
-        },
-        {
-          "race": 2,
-          "tab": 10,
-          "horse": "PEPLUM"
-        },
-        {
-          "race": 3,
-          "tab": 7,
-          "horse": "FINAL VOYAGE"
-        },
-        {
-          "race": 4,
-          "tab": 10,
-          "horse": "CHAYSE 'N' BODHI"
-        },
-        {
-          "race": 5,
-          "tab": 9,
-          "horse": "LEAD ME ON"
-        },
-        {
-          "race": 6,
-          "tab": 4,
-          "horse": "ARMES"
-        },
-        {
-          "race": 6,
-          "tab": 6,
-          "horse": "WHISPERING ROGUE"
-        },
-        {
-          "race": 6,
-          "tab": 12,
-          "horse": "QUEEN JEDDAH"
-        },
-        {
-          "race": 6,
-          "tab": 15,
-          "horse": "SHAME ON SUE"
-        },
-        {
-          "race": 7,
-          "tab": 1,
-          "horse": "SILKEN SALUTE"
-        },
-        {
-          "race": 7,
-          "tab": 3,
-          "horse": "MILLENNIUM BLADE"
-        },
-        {
-          "race": 7,
-          "tab": 10,
-          "horse": "SHERAQUAY"
-        },
-        {
-          "race": 7,
-          "tab": 12,
-          "horse": "BODMIN MOOR"
-        },
-        {
-          "race": 7,
-          "tab": 13,
-          "horse": "ELUSIVE DOMINA"
-        },
-        {
-          "race": 7,
-          "tab": 16,
-          "horse": "GOLDEN MIKKI"
-        },
-        {
-          "race": 7,
-          "tab": 17,
-          "horse": "BERTUS"
-        },
-        {
-          "race": 8,
-          "tab": 2,
-          "horse": "THE BIG BLUE"
-        },
-        {
-          "race": 8,
-          "tab": 8,
-          "horse": "RUMBLE TOWN"
-        },
-        {
-          "race": 8,
-          "tab": 13,
-          "horse": "DIVINE CODE"
-        },
-        {
-          "race": 8,
-          "tab": 17,
-          "horse": "BUSKER"
-        },
-        {
-          "race": 8,
-          "tab": 18,
-          "horse": "EXPRESS STAR"
-        },
-        {
-          "race": 8,
-          "tab": 19,
-          "horse": "CHEERFUL CAT"
         }
       ],
-      "scratchings_count": 37,
-      "active_runner_count": 87
+      "scratchings_count": 2,
+      "active_runner_count": 108
     },
     {
       "meeting": "BALLARAT",
@@ -1529,7 +1354,7 @@
               "jockey": "P MOLONEY",
               "weight_kg": 60,
               "odds": "$8.5",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 2,
@@ -1551,7 +1376,7 @@
               "jockey": "J MOTT",
               "weight_kg": 59,
               "odds": "$3.5",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 4,
@@ -1562,7 +1387,7 @@
               "jockey": "T STOCKDALE",
               "weight_kg": 57.5,
               "odds": "$9",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 5,
@@ -1573,7 +1398,7 @@
               "jockey": "D W STACKHOUSE",
               "weight_kg": 57,
               "odds": "$11",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 6,
@@ -1584,7 +1409,7 @@
               "jockey": "J STANLEY",
               "weight_kg": 56.5,
               "odds": "$19",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 7,
@@ -1595,7 +1420,7 @@
               "jockey": "H COFFEY",
               "weight_kg": 56,
               "odds": "$6",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 8,
@@ -1606,7 +1431,7 @@
               "jockey": "D BATES",
               "weight_kg": 56,
               "odds": "$5",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 9,
@@ -1620,7 +1445,7 @@
               "status": "SCRATCHED"
             }
           ],
-          "active_runner_count": 1
+          "active_runner_count": 8
         },
         {
           "race": 2,
@@ -1648,7 +1473,7 @@
               "jockey": "B EGAN",
               "weight_kg": 59,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 3,
@@ -1659,7 +1484,7 @@
               "jockey": "L CARTWRIGHT",
               "weight_kg": 59,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 4,
@@ -1670,7 +1495,7 @@
               "jockey": "B ALLEN",
               "weight_kg": 59,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 5,
@@ -1692,7 +1517,7 @@
               "jockey": "P MOLONEY",
               "weight_kg": 57,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 7,
@@ -1703,7 +1528,7 @@
               "jockey": "C WILLIAMS",
               "weight_kg": 57,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 8,
@@ -1714,7 +1539,7 @@
               "jockey": "H COFFEY",
               "weight_kg": 57,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 9,
@@ -1725,10 +1550,10 @@
               "jockey": "M DEE",
               "weight_kg": 56,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 1
+          "active_runner_count": 8
         },
         {
           "race": 3,
@@ -1745,7 +1570,7 @@
               "jockey": "H DURNAN",
               "weight_kg": 64,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 2,
@@ -1756,7 +1581,7 @@
               "jockey": "L CARTWRIGHT",
               "weight_kg": 61,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 3,
@@ -1789,7 +1614,7 @@
               "jockey": "N DANIELS",
               "weight_kg": 59.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 6,
@@ -1800,7 +1625,7 @@
               "jockey": "H COFFEY",
               "weight_kg": 58.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 7,
@@ -1866,7 +1691,7 @@
               "jockey": "M JULIUS",
               "weight_kg": 56,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 13,
@@ -1877,7 +1702,7 @@
               "jockey": "J MCNEIL",
               "weight_kg": 55.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 14,
@@ -1888,10 +1713,10 @@
               "jockey": "D BATES",
               "weight_kg": 54.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 5
+          "active_runner_count": 12
         },
         {
           "race": 4,
@@ -1908,7 +1733,7 @@
               "jockey": "N DANIELS",
               "weight_kg": 63,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 2,
@@ -1919,7 +1744,7 @@
               "jockey": "L CARTWRIGHT",
               "weight_kg": 60.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 3,
@@ -1930,7 +1755,7 @@
               "jockey": "C J PARISH",
               "weight_kg": 60.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 4,
@@ -1941,7 +1766,7 @@
               "jockey": "J STANLEY",
               "weight_kg": 59,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 5,
@@ -1952,7 +1777,7 @@
               "jockey": "M DEE",
               "weight_kg": 59,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 6,
@@ -1974,7 +1799,7 @@
               "jockey": "B EGAN",
               "weight_kg": 58,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 8,
@@ -1985,7 +1810,7 @@
               "jockey": "J ALLEN",
               "weight_kg": 58,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 9,
@@ -2007,7 +1832,7 @@
               "jockey": "C WILLIAMS",
               "weight_kg": 57.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 11,
@@ -2018,7 +1843,7 @@
               "jockey": "J RADLEY",
               "weight_kg": 57,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 12,
@@ -2062,7 +1887,7 @@
               "jockey": "L NOLEN",
               "weight_kg": 54.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 16,
@@ -2076,7 +1901,7 @@
               "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 4
+          "active_runner_count": 14
         },
         {
           "race": 5,
@@ -2115,7 +1940,7 @@
               "jockey": "H DURNAN",
               "weight_kg": 61,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 4,
@@ -2126,7 +1951,7 @@
               "jockey": "C WILLIAMS",
               "weight_kg": 60.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 5,
@@ -2137,7 +1962,7 @@
               "jockey": "J MOTT",
               "weight_kg": 60.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 6,
@@ -2148,7 +1973,7 @@
               "jockey": "S FIELD",
               "weight_kg": 60,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 7,
@@ -2159,7 +1984,7 @@
               "jockey": "B ALLEN",
               "weight_kg": 60,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 8,
@@ -2170,7 +1995,7 @@
               "jockey": "J MCNEIL",
               "weight_kg": 60,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 9,
@@ -2192,7 +2017,7 @@
               "jockey": "C J MACREDMOND",
               "weight_kg": 59.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 11,
@@ -2203,7 +2028,7 @@
               "jockey": "D BATES",
               "weight_kg": 59.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 12,
@@ -2214,7 +2039,7 @@
               "jockey": "J RADLEY",
               "weight_kg": 59,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 13,
@@ -2305,7 +2130,7 @@
               "status": "SCRATCHED"
             }
           ],
-          "active_runner_count": 5
+          "active_runner_count": 14
         },
         {
           "race": 6,
@@ -2333,7 +2158,7 @@
               "jockey": "T STOCKDALE",
               "weight_kg": 59,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 3,
@@ -2344,7 +2169,7 @@
               "jockey": "D YENDALL",
               "weight_kg": 57.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 4,
@@ -2355,7 +2180,7 @@
               "jockey": "D BATES",
               "weight_kg": 57.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 5,
@@ -2366,7 +2191,7 @@
               "jockey": "M DEE",
               "weight_kg": 57.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 6,
@@ -2377,7 +2202,7 @@
               "jockey": "B EGAN",
               "weight_kg": 57.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 7,
@@ -2399,7 +2224,7 @@
               "jockey": "H COFFEY",
               "weight_kg": 57.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 9,
@@ -2421,7 +2246,7 @@
               "jockey": "B MERTENS",
               "weight_kg": 55.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 11,
@@ -2432,7 +2257,7 @@
               "jockey": "C WILLIAMS",
               "weight_kg": 55.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 12,
@@ -2443,10 +2268,10 @@
               "jockey": "J MCNEIL",
               "weight_kg": 54,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 3
+          "active_runner_count": 12
         },
         {
           "race": 7,
@@ -2463,7 +2288,7 @@
               "jockey": "B MERTENS",
               "weight_kg": 60,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 2,
@@ -2518,7 +2343,7 @@
               "jockey": "P MOLONEY",
               "weight_kg": 57,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 7,
@@ -2540,7 +2365,7 @@
               "jockey": "H COFFEY",
               "weight_kg": 55.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 9,
@@ -2551,7 +2376,7 @@
               "jockey": "Z SPAIN",
               "weight_kg": 54.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 10,
@@ -2565,7 +2390,7 @@
               "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 6
+          "active_runner_count": 10
         },
         {
           "race": 8,
@@ -2670,7 +2495,7 @@
               "jockey": "H COFFEY",
               "weight_kg": 58,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 10,
@@ -2736,7 +2561,7 @@
               "jockey": "L CURRIE",
               "weight_kg": 55,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 16,
@@ -2794,7 +2619,7 @@
               "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 16
+          "active_runner_count": 18
         },
         {
           "race": 9,
@@ -2888,7 +2713,7 @@
               "jockey": "L NEINDORF",
               "weight_kg": 55.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 9,
@@ -2921,7 +2746,7 @@
               "jockey": "J JOHNSTONE",
               "weight_kg": 54,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 12,
@@ -3023,7 +2848,7 @@
               "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 16
+          "active_runner_count": 18
         },
         {
           "race": 10,
@@ -3040,7 +2865,7 @@
               "jockey": "N DANIELS",
               "weight_kg": 62.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             },
             {
               "tab": 2,
@@ -3208,7 +3033,7 @@
               "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
             }
           ],
-          "active_runner_count": 12
+          "active_runner_count": 13
         }
       ],
       "scratchings": [
@@ -3306,580 +3131,10 @@
           "race": 10,
           "tab": 12,
           "horse": "SHADY THINKER"
-        },
-        {
-          "race": 1,
-          "tab": 8,
-          "horse": "RAPTOR NOT"
-        },
-        {
-          "race": 4,
-          "tab": 10,
-          "horse": "JOLLY JOY"
-        },
-        {
-          "race": 5,
-          "tab": 6,
-          "horse": "JEWEL OF ZAVALA"
-        },
-        {
-          "race": 2,
-          "tab": 3,
-          "horse": "OAKFIELD INDIANA"
-        },
-        {
-          "race": 2,
-          "tab": 12,
-          "horse": "SPECIAL SPIN"
-        },
-        {
-          "race": 3,
-          "tab": 2,
-          "horse": "DARTANU"
-        },
-        {
-          "race": 4,
-          "tab": 8,
-          "horse": "LADY RESOLUTE"
-        },
-        {
-          "race": 4,
-          "tab": 11,
-          "horse": "TWO BIRDS"
-        },
-        {
-          "race": 5,
-          "tab": 4,
-          "horse": "ALLAPERCANTO"
-        },
-        {
-          "race": 5,
-          "tab": 7,
-          "horse": "CAN EXPECT GREATER"
-        },
-        {
-          "race": 1,
-          "tab": 14,
-          "horse": "THE CLEANING MAID"
-        },
-        {
-          "race": 1,
-          "tab": 17,
-          "horse": "SWIFT ROSETTE"
-        },
-        {
-          "race": 2,
-          "tab": 3,
-          "horse": "IRON STUPA"
-        },
-        {
-          "race": 2,
-          "tab": 4,
-          "horse": "MAGNUS MAXIMUS"
-        },
-        {
-          "race": 2,
-          "tab": 10,
-          "horse": "FROSTED AMBER"
-        },
-        {
-          "race": 2,
-          "tab": 16,
-          "horse": "NORENSON"
-        },
-        {
-          "race": 3,
-          "tab": 11,
-          "horse": "ROYAL OVERTURE"
-        },
-        {
-          "race": 3,
-          "tab": 13,
-          "horse": "KAYLA MARIE"
-        },
-        {
-          "race": 3,
-          "tab": 14,
-          "horse": "MELBOURNE MISS"
-        },
-        {
-          "race": 4,
-          "tab": 4,
-          "horse": "HARRY DEVIL"
-        },
-        {
-          "race": 4,
-          "tab": 9,
-          "horse": "NO OVERTAKING"
-        },
-        {
-          "race": 5,
-          "tab": 6,
-          "horse": "ASHEN KNIGHT"
-        },
-        {
-          "race": 5,
-          "tab": 12,
-          "horse": "IT'SWHATYOUMAKEIT"
-        },
-        {
-          "race": 6,
-          "tab": 5,
-          "horse": "GAMADALE POSSUM"
-        },
-        {
-          "race": 7,
-          "tab": 6,
-          "horse": "WILD IRISH ROVER"
-        },
-        {
-          "race": 7,
-          "tab": 11,
-          "horse": "ILIAD"
-        },
-        {
-          "race": 2,
-          "tab": 2,
-          "horse": "MAGNUS MAXIMUS"
-        },
-        {
-          "race": 2,
-          "tab": 8,
-          "horse": "NIC THE TREASURE"
-        },
-        {
-          "race": 2,
-          "tab": 9,
-          "horse": "SETSAIL"
-        },
-        {
-          "race": 4,
-          "tab": 3,
-          "horse": "BACK UP PLAN"
-        },
-        {
-          "race": 5,
-          "tab": 5,
-          "horse": "O CARA MIA"
-        },
-        {
-          "race": 5,
-          "tab": 10,
-          "horse": "SEATON MOON"
-        },
-        {
-          "race": 6,
-          "tab": 8,
-          "horse": "STRUMMER"
-        },
-        {
-          "race": 6,
-          "tab": 10,
-          "horse": "MAREMOTO"
-        },
-        {
-          "race": 6,
-          "tab": 11,
-          "horse": "EDIKA"
-        },
-        {
-          "race": 6,
-          "tab": 12,
-          "horse": "SALINA SPECIAL"
-        },
-        {
-          "race": 7,
-          "tab": 9,
-          "horse": "SHE'S ELUSIVE"
-        },
-        {
-          "race": 1,
-          "tab": 4,
-          "horse": "YASENA"
-        },
-        {
-          "race": 1,
-          "tab": 6,
-          "horse": "ROMANTIC LUNA"
-        },
-        {
-          "race": 1,
-          "tab": 11,
-          "horse": "UNA GENTLE"
-        },
-        {
-          "race": 2,
-          "tab": 6,
-          "horse": "NORTHFIRE"
-        },
-        {
-          "race": 2,
-          "tab": 7,
-          "horse": "SUPERCRISP"
-        },
-        {
-          "race": 2,
-          "tab": 13,
-          "horse": "HONNIBALL DRIVE"
-        },
-        {
-          "race": 4,
-          "tab": 10,
-          "horse": "MAD HARRY"
-        },
-        {
-          "race": 5,
-          "tab": 8,
-          "horse": "WHISKEYSIPPI RIVER"
-        },
-        {
-          "race": 5,
-          "tab": 10,
-          "horse": "SUNDAY BELL"
-        },
-        {
-          "race": 6,
-          "tab": 6,
-          "horse": "TALAKAI"
-        },
-        {
-          "race": 7,
-          "tab": 6,
-          "horse": "TROIS"
-        },
-        {
-          "race": 7,
-          "tab": 8,
-          "horse": "GO RUSSIAN"
-        },
-        {
-          "race": 7,
-          "tab": 13,
-          "horse": "TIGELLA"
-        },
-        {
-          "race": 1,
-          "tab": 12,
-          "horse": "CROWN OF PERFUME"
-        },
-        {
-          "race": 2,
-          "tab": 13,
-          "horse": "ALASKAN"
-        },
-        {
-          "race": 2,
-          "tab": 17,
-          "horse": "IZOLA"
-        },
-        {
-          "race": 4,
-          "tab": 8,
-          "horse": "ANORA"
-        },
-        {
-          "race": 4,
-          "tab": 11,
-          "horse": "ATLANTA GOLD"
-        },
-        {
-          "race": 5,
-          "tab": 5,
-          "horse": "AZEEZLE"
-        },
-        {
-          "race": 6,
-          "tab": 2,
-          "horse": "CASTLE ROCK"
-        },
-        {
-          "race": 6,
-          "tab": 3,
-          "horse": "PART TIME LOVER"
-        },
-        {
-          "race": 6,
-          "tab": 4,
-          "horse": "BAK DA ANGEL"
-        },
-        {
-          "race": 8,
-          "tab": 9,
-          "horse": "THE BIVMEISTER"
-        },
-        {
-          "race": 8,
-          "tab": 15,
-          "horse": "ALACRITOUS"
-        },
-        {
-          "race": 2,
-          "tab": 3,
-          "horse": "AIM TO MISS"
-        },
-        {
-          "race": 3,
-          "tab": 6,
-          "horse": "STORM FRONT"
-        },
-        {
-          "race": 4,
-          "tab": 1,
-          "horse": "MASTER BRUTUS"
-        },
-        {
-          "race": 4,
-          "tab": 5,
-          "horse": "CREMANT"
-        },
-        {
-          "race": 5,
-          "tab": 8,
-          "horse": "AFFORDABLE"
-        },
-        {
-          "race": 5,
-          "tab": 12,
-          "horse": "IDENTIKIT"
-        },
-        {
-          "race": 9,
-          "tab": 8,
-          "horse": "IVY'S DANCER"
-        },
-        {
-          "race": 9,
-          "tab": 11,
-          "horse": "ROSA"
-        },
-        {
-          "race": 6,
-          "tab": 12,
-          "horse": "IMAGINARIUM"
-        },
-        {
-          "race": 7,
-          "tab": 6,
-          "horse": "NO HUBS NO HOOBS"
-        },
-        {
-          "race": 5,
-          "tab": 11,
-          "horse": "FANTASTICO"
-        },
-        {
-          "race": 2,
-          "tab": 9,
-          "horse": "PALMIER"
-        },
-        {
-          "race": 3,
-          "tab": 2,
-          "horse": "CARDINAL KING"
-        },
-        {
-          "race": 4,
-          "tab": 15,
-          "horse": "CHANGINLIVESFOREVA"
-        },
-        {
-          "race": 5,
-          "tab": 5,
-          "horse": "PRAIRIE DAWN"
-        },
-        {
-          "race": 10,
-          "tab": 1,
-          "horse": "KING OF FATE"
-        },
-        {
-          "race": 1,
-          "tab": 1,
-          "horse": "DUBAY"
-        },
-        {
-          "race": 5,
-          "tab": 9,
-          "horse": "LEEDSTHEMUSIC"
-        },
-        {
-          "race": 1,
-          "tab": 3,
-          "horse": "GALAGACISCO"
-        },
-        {
-          "race": 3,
-          "tab": 2,
-          "horse": "MONSOON REINS"
-        },
-        {
-          "race": 3,
-          "tab": 12,
-          "horse": "DESERT BOOTS"
-        },
-        {
-          "race": 5,
-          "tab": 11,
-          "horse": "AIN'T TELLIN"
-        },
-        {
-          "race": 1,
-          "tab": 5,
-          "horse": "SHOW ME THE DOUGH"
-        },
-        {
-          "race": 1,
-          "tab": 3,
-          "horse": "LORD PROPHET"
-        },
-        {
-          "race": 1,
-          "tab": 5,
-          "horse": "ICE ICE DAISY"
-        },
-        {
-          "race": 3,
-          "tab": 1,
-          "horse": "TURN BIRD"
-        },
-        {
-          "race": 4,
-          "tab": 7,
-          "horse": "PURPOSE 'N' VISION"
-        },
-        {
-          "race": 4,
-          "tab": 9,
-          "horse": "LORD POWER"
-        },
-        {
-          "race": 2,
-          "tab": 6,
-          "horse": "DAIQUIRI HILL"
-        },
-        {
-          "race": 3,
-          "tab": 5,
-          "horse": "PHIL UP"
-        },
-        {
-          "race": 4,
-          "tab": 5,
-          "horse": "RUSTIC TZAR"
-        },
-        {
-          "race": 2,
-          "tab": 7,
-          "horse": "COOL NANCZYE"
-        },
-        {
-          "race": 4,
-          "tab": 2,
-          "horse": "BROGANS CREEK"
-        },
-        {
-          "race": 5,
-          "tab": 4,
-          "horse": "VIDACII"
-        },
-        {
-          "race": 3,
-          "tab": 5,
-          "horse": "THE GLEN"
-        },
-        {
-          "race": 3,
-          "tab": 6,
-          "horse": "HIDE YOUR ASSETS"
-        },
-        {
-          "race": 5,
-          "tab": 9,
-          "horse": "MISS MIYAKE"
-        },
-        {
-          "race": 4,
-          "tab": 8,
-          "horse": "MISHINO"
-        },
-        {
-          "race": 4,
-          "tab": 12,
-          "horse": "HANIA"
-        },
-        {
-          "race": 15,
-          "tab": 15,
-          "horse": "OLD CITY"
-        },
-        {
-          "race": 19,
-          "tab": 8,
-          "horse": "QUMRAM"
-        },
-        {
-          "race": 7,
-          "tab": 1,
-          "horse": "TODA DOURADA"
-        },
-        {
-          "race": 2,
-          "tab": 8,
-          "horse": "THAWAR"
-        },
-        {
-          "race": 2,
-          "tab": 10,
-          "horse": "YARQA LAHA"
-        },
-        {
-          "race": 2,
-          "tab": 18,
-          "horse": "TAFIQ"
-        },
-        {
-          "race": 2,
-          "tab": 19,
-          "horse": "MORAEB ALSA'AED"
-        },
-        {
-          "race": 2,
-          "tab": 20,
-          "horse": "TAJ ALHIBAH"
-        },
-        {
-          "race": 2,
-          "tab": 22,
-          "horse": "ALGHAMAR"
-        },
-        {
-          "race": 4,
-          "tab": 2,
-          "horse": "HAROUNE MADISON"
-        },
-        {
-          "race": 5,
-          "tab": 3,
-          "horse": "BIG BROTHER JACK"
-        },
-        {
-          "race": 6,
-          "tab": 8,
-          "horse": "ESTUPENDA"
-        },
-        {
-          "race": 1,
-          "tab": 7,
-          "horse": "BUENA VIBRA"
-        },
-        {
-          "race": 5,
-          "tab": 2,
-          "horse": "PANAMA CHROME"
         }
       ],
-      "scratchings_count": 133,
-      "active_runner_count": 69
+      "scratchings_count": 19,
+      "active_runner_count": 127
     },
     {
       "meeting": "ROSEHILL",
