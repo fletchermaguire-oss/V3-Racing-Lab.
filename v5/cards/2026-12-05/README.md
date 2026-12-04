@@ -18,13 +18,13 @@
 
 | Meeting | Track scenario | Listed | Scratchings | Emergency entries excluded | Model included |
 |---|---|---:|---:|---:|---:|
-| Ascot | Good 4* | 110 | 2 | 0 | 108 |
+| Ascot | Soft 5* | 110 | 2 | 0 | 108 |
 | Ballarat | Soft 5 | 146 | 19 | 7 | 120 |
 | Rosehill | Soft 5 | 121 | 23 | 1 | 97 |
 | Doomben | Soft 5 | 154 | 23 | 12 | 119 |
 | **Total** | | **531** | **67** | **20 active emergency entries** | **444** |
 
-*Ascot has a source conflict: the official track profile reports Good 4 while Racing and Sports lists Soft 5. Both are retained in the audit; Good 4 is the working baseline.
+*Ascot has a source conflict: the Racing & Sports current 5 Dec page reports Soft 5 while Breednet's 4 Dec 22:23 snapshot reports Good 4. Both are retained in the audit; Good 4 is the working baseline.
 
 Counts above are derived from the current Racing and Sports field/scratchings pages and enhanced-form emergency markers. They are not a certification of final starters or emergency promotions.
 
