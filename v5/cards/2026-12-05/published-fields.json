@@ -15866,7 +15866,7 @@
             },
             {
               "tab": 16,
-              "form": "5/11/2026 FLEMINGTON 1700m (S), BM70: 15/16, PDF margin 14.9L\n21/10/2026 GEELONG 1700m (G), BM70: 5/12, PDF margin 2L\n25/9/2026 CRANBOURNE 1400m (G), BM70: 10/12, PDF margin 3.8L\n25/4/2026 MORPHETTVILLE 2000m (G), OPEN Group G1: 8/16, PDF margin 6.9L\n11/4/2026 MORPHETTVILLE 1800m (S), OPEN Group G3: 14/16, PDF margin 11L\n21/11/2026 CRANBOURNE 1600m (S), BM74: 4/8, PDF margin 7.3L\n7/11/2026 GEELONG 1518m (S), BM78: 4/13, PDF margin 2.2L\n21/10/2026 GEELONG 1300m (G), BM70: 7/8, PDF margin 6.1L\n23/5/2026 MURRAY BDGE 1600m (S), BM76: 2/9, PDF margin 0.2L\n26/4/2026 SEYMOUR 1600m (S), BM78: 1/10, PDF margin 0.5L",
+              "form": "5/11/2026 FLEMINGTON 1700m (S), BM70: 15/16, PDF margin 14.9L\n21/10/2026 GEELONG 1700m (G), BM70: 5/12, PDF margin 2L\n25/9/2026 CRANBOURNE 1400m (G), BM70: 10/12, PDF margin 3.8L\n25/4/2026 MORPHETTVILLE 2000m (G), OPEN Group G1: 8/16, PDF margin 6.9L\n11/4/2026 MORPHETTVILLE 1800m (S), OPEN Group G3: 14/16, PDF margin 11L",
               "horse": "STUNG",
               "barrier": 1,
               "trainer": "B, W & JD HAYES",
@@ -15880,7 +15880,7 @@
                 "jockey_rating": 2.2
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 10,
+              "form_start_count": 5,
               "recent_performances": [
                 {
                   "date": "5/11/2026",
@@ -15951,20 +15951,6 @@
                   "turn_position": 13,
                   "sectional_600_seconds": null,
                   "sectional_600_adjustment": 2.12
-                },
-                {
-                  "date": "21/11/2026",
-                  "venue": "CRANBOURNE",
-                  "distance_m": 1600,
-                  "surface": "S",
-                  "class": "BM74",
-                  "position": 4,
-                  "field_size": 8,
-                  "margin_lengths": 7.3,
-                  "settled_800_position": null,
-                  "turn_position": 4,
-                  "sectional_600_seconds": 37.78,
-                  "sectional_600_adjustment": 0.78
                 }
               ],
               "statistics": "Career 3-0-9; Distance 1-0-2",
@@ -15973,7 +15959,7 @@
                 "Crs": "-",
                 "Dist": "1-0-2"
               },
-              "historical_map": "Settled 4th 800m (21/10/2026)"
+              "historical_map": ""
             },
             {
               "tab": 17,
@@ -16065,7 +16051,8 @@
                 "Crs": "-",
                 "Dist": "2-1-6"
               },
-              "historical_map": "Settled 4th 800m (21/10/2026)"
+              "historical_map": "Settled 4th 800m (21/10/2026)",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 18,
@@ -19756,7 +19743,7 @@
             },
             {
               "tab": 16,
-              "form": "21/11/2026 CRANBOURNE 1600m (S), BM74: 1/8, PDF margin 2.5L\n31/10/2026 FLEMINGTON 1600m (G), OPEN Group G1: 8/11, PDF margin 9.2L\n19/9/2026 CAULFIELD 1800m (G), BM74: 2/13, PDF margin 0.5L\n29/8/2026 CAULFIELD 1800m (S), BM78: 2/14, PDF margin 1L\n8/8/2026 CAULFIELD HEATH 1600m (S), BM74: 2/11, PDF margin 0.1L\n14/11/2026 SANDOWN-HILLSIDE 1800m (H), BM74: 4/10, PDF margin 1.1L\n28/10/2026 BENDIGO 1600m (G), BM70: 6/12, PDF margin 3.3L\n16/5/2026 FLEMINGTON 1800m (G), BM84: 10/10, PDF margin 6.5L\n2/5/2026 BENDIGO 1600m (G), BM74: 10/14, PDF margin 5.5L\n18/4/2026 MORNINGTON 1600m (G), BM84: 8/9, PDF margin 3.2L",
+              "form": "21/11/2026 CRANBOURNE 1600m (S), BM74: 1/8, PDF margin 2.5L\n31/10/2026 FLEMINGTON 1600m (G), OPEN Group G1: 8/11, PDF margin 9.2L\n19/9/2026 CAULFIELD 1800m (G), BM74: 2/13, PDF margin 0.5L\n29/8/2026 CAULFIELD 1800m (S), BM78: 2/14, PDF margin 1L\n8/8/2026 CAULFIELD HEATH 1600m (S), BM74: 2/11, PDF margin 0.1L",
               "horse": "JENNI MULTABELLA",
               "barrier": 8,
               "trainer": "C MAHER",
@@ -19770,7 +19757,7 @@
                 "jockey_rating": 3.9
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 10,
+              "form_start_count": 5,
               "recent_performances": [
                 {
                   "date": "21/11/2026",
@@ -19840,20 +19827,6 @@
                   "settled_800_position": null,
                   "turn_position": 4,
                   "sectional_600_seconds": 36.68,
-                  "sectional_600_adjustment": null
-                },
-                {
-                  "date": "14/11/2026",
-                  "venue": "SANDOWN-HILLSIDE",
-                  "distance_m": 1800,
-                  "surface": "H",
-                  "class": "BM74",
-                  "position": 4,
-                  "field_size": 10,
-                  "margin_lengths": 1.1,
-                  "settled_800_position": null,
-                  "turn_position": 10,
-                  "sectional_600_seconds": 36.01,
                   "sectional_600_adjustment": null
                 }
               ],
@@ -19960,7 +19933,8 @@
                 "Crs": "-",
                 "Dist": "0-0-1"
               },
-              "historical_map": ""
+              "historical_map": "",
+              "emergency_pdf_marker": true
             },
             {
               "tab": 18,
@@ -38123,7 +38097,7 @@
             },
             {
               "tab": 16,
-              "form": "21/11/2026 SUNSHINE COAST 1200m (S), BM78: 3/11, PDF margin 0.9L\n10/10/2026 EAGLE FARM 1200m (S), CL3: 6/9, PDF margin 3.4L\n26/9/2026 GOLD COAST 1200m (G), CL2: 1/9, PDF margin 0.9L\n6/6/2026 EAGLE FARM 1200m (G), OPEN Group LR: 9/17, PDF margin 2.9L\n2/5/2026 EAGLE FARM 1200m (H), BM70: 10/12, PDF margin 4.1L\n26/11/2026 ROCKHAMPTON 1300m (S), OPEN: 2/6, PDF margin 0.5L\n3/11/2026 KUMBIA 1000m (S), OPEN: 6/6, PDF margin 4.6L\n16/10/2026 SUNSHINE COAST 1200m (H), BM65: 3/9, PDF margin 3.1L",
+              "form": "21/11/2026 SUNSHINE COAST 1200m (S), BM78: 3/11, PDF margin 0.9L\n10/10/2026 EAGLE FARM 1200m (S), CL3: 6/9, PDF margin 3.4L\n26/9/2026 GOLD COAST 1200m (G), CL2: 1/9, PDF margin 0.9L\n6/6/2026 EAGLE FARM 1200m (G), OPEN Group LR: 9/17, PDF margin 2.9L\n2/5/2026 EAGLE FARM 1200m (H), BM70: 10/12, PDF margin 4.1L",
               "horse": "CHAMPAGNE LANE",
               "barrier": 11,
               "trainer": "M HOYSTED",
@@ -38137,7 +38111,7 @@
                 "jockey_rating": 3.3
               },
               "form_source": "Racing and Sports Enhanced PDF",
-              "form_start_count": 8,
+              "form_start_count": 5,
               "recent_performances": [
                 {
                   "date": "21/11/2026",
@@ -38208,7 +38182,38 @@
                   "turn_position": 9,
                   "sectional_600_seconds": 35.79,
                   "sectional_600_adjustment": null
-                },
+                }
+              ],
+              "historical_map": "Settled 5th 800m (21/11/2026); Settled 6th 800m (10/10/2026); Settled 7th 800m (26/9/2026); Settled 6th 800m (6/6/2026); Settled 9th 800m (2/5/2026)",
+              "statistics": "Career 3-1-11; Course 0-0-2",
+              "performance_stats": {
+                "Car": "3-1-11",
+                "Crs": "0-0-2",
+                "Dist": "-",
+                "Good": "27%-36%",
+                "Soft": null,
+                "Heavy": null
+              }
+            },
+            {
+              "tab": 17,
+              "form": "26/11/2026 ROCKHAMPTON 1300m (S), OPEN: 2/6, PDF margin 0.5L\n3/11/2026 KUMBIA 1000m (S), OPEN: 6/6, PDF margin 4.6L\n16/10/2026 SUNSHINE COAST 1200m (H), BM65: 3/9, PDF margin 3.1L",
+              "horse": "GOOD LIEUTENANT",
+              "barrier": 9,
+              "trainer": "R WILLIAMS",
+              "jockey": "M PHILPOT",
+              "weight_kg": 54.5,
+              "odds": "-",
+              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK",
+              "speed_map": {
+                "average_early_speed": 17.2,
+                "average_finishing_speed": 17.4,
+                "jockey_rating": 1.9
+              },
+              "emergency_pdf_marker": true,
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 3,
+              "recent_performances": [
                 {
                   "date": "26/11/2026",
                   "venue": "ROCKHAMPTON",
@@ -38222,34 +38227,37 @@
                   "turn_position": 1,
                   "sectional_600_seconds": 33.76,
                   "sectional_600_adjustment": 0.3
+                },
+                {
+                  "date": "3/11/2026",
+                  "venue": "KUMBIA",
+                  "distance_m": 1000,
+                  "surface": "S",
+                  "class": "OPEN",
+                  "position": 6,
+                  "field_size": 6,
+                  "margin_lengths": 4.6,
+                  "settled_800_position": null,
+                  "turn_position": null,
+                  "sectional_600_seconds": 33.43,
+                  "sectional_600_adjustment": null
+                },
+                {
+                  "date": "16/10/2026",
+                  "venue": "SUNSHINE COAST",
+                  "distance_m": 1200,
+                  "surface": "H",
+                  "class": "BM65",
+                  "position": 3,
+                  "field_size": 9,
+                  "margin_lengths": 3.1,
+                  "settled_800_position": 1,
+                  "turn_position": 1,
+                  "sectional_600_seconds": 37.04,
+                  "sectional_600_adjustment": 2.04
                 }
               ],
-              "historical_map": "Settled 5th 800m (21/11/2026); Settled 6th 800m (10/10/2026); Settled 7th 800m (26/9/2026); Settled 6th 800m (6/6/2026); Settled 9th 800m (2/5/2026); Settled 1th 800m (26/11/2026); Settled 1th 800m (16/10/2026)",
-              "statistics": "Career 3-1-11; Course 0-0-2",
-              "performance_stats": {
-                "Car": "3-1-11",
-                "Crs": "0-0-2",
-                "Dist": "-",
-                "Good": "27%-36%",
-                "Soft": null,
-                "Heavy": null
-              }
-            },
-            {
-              "tab": 17,
-              "form": "74362",
-              "horse": "GOOD LIEUTENANT",
-              "barrier": 9,
-              "trainer": "R WILLIAMS",
-              "jockey": "M PHILPOT",
-              "weight_kg": 54.5,
-              "odds": "-",
-              "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK",
-              "speed_map": {
-                "average_early_speed": 17.2,
-                "average_finishing_speed": 17.4,
-                "jockey_rating": 1.9
-              }
+              "historical_map": "Settled 1th 800m (26/11/2026); Settled 1th 800m (16/10/2026)"
             }
           ],
           "active_runner_count": 13,
@@ -48839,7 +48847,7 @@
   "speed_map_status": "RACING_AND_SPORTS_PUBLISHED_SPEED_MAP_METRICS_ATTACHED",
   "speed_map_source_type": "AES/AFS metres per second and published jockey rating; no proprietary/unknown running-position label inferred.",
   "historical_form_status": "ENHANCED_PDF_FORM_PARSED_BY_SADDLECLOTH_AND_EMERGENCY_MARKERS",
-  "historical_form_source": "Racing and Sports Enhanced PDF; runner profiles assigned by saddlecloth and emergency markers. Dated starts, performance summaries, 600m sectionals and 800m settling extracted where available.",
+  "historical_form_source": "Racing and Sports Enhanced PDF; runner profiles assigned by saddlecloth and markdown emergency markers (including E17 etc). Dated starts, performance summaries, 600m sectionals and 800m settling extracted where available.",
   "historical_form_meetings": {
     "ASCOT": {
       "raceBlocks": 10,
@@ -48852,18 +48860,12 @@
     },
     "BALLARAT": {
       "raceBlocks": 10,
-      "profiles": 140,
+      "profiles": 142,
       "datedStarts": 679,
-      "statsProfiles": 138,
+      "statsProfiles": 140,
       "settled800Samples": 332,
-      "missing": 6,
+      "missing": 4,
       "missingSample": [
-        {
-          "race": 5,
-          "tab": 17,
-          "horse": "LARIO",
-          "status": "SCRATCHED"
-        },
         {
           "race": 5,
           "tab": 20,
@@ -48875,12 +48877,6 @@
           "tab": 4,
           "horse": "AFTERMATH",
           "status": "SCRATCHED"
-        },
-        {
-          "race": 8,
-          "tab": 17,
-          "horse": "JACKKNIFE",
-          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
         },
         {
           "race": 8,
@@ -48932,18 +48928,12 @@
     },
     "DOOMBEN": {
       "raceBlocks": 10,
-      "profiles": 150,
+      "profiles": 151,
       "datedStarts": 654,
       "statsProfiles": 140,
       "settled800Samples": 460,
-      "missing": 4,
+      "missing": 3,
       "missingSample": [
-        {
-          "race": 2,
-          "tab": 17,
-          "horse": "GOOD LIEUTENANT",
-          "status": "PUBLISHED_ACTIVE_PENDING_OFFICIAL_FINAL_CHECK"
-        },
         {
           "race": 3,
           "tab": 20,
