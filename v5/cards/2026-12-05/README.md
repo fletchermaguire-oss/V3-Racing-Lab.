@@ -1,55 +1,58 @@
-# V5 — Saturday 5 December 2026 main-meetings source checkpoint
+# V5 — Saturday 5 December 2026 main-meetings research archive
 
-**Scope:** Ascot, Ballarat, Rosehill and Doomben only (40 programmed races).
+**Scope:** Ascot, Ballarat, Rosehill and Doomben only — 40 races.
 
-## Files in this checkpoint
+## Completed source and model work
 
-- `published-fields.json`: structured transcription of the four published Racing and Sports race-field pages (race titles, distances, scheduled local times, runner names, saddlecloths, form strings, barriers, weights, jockeys, trainers and displayed prices).
-- `source-ascot-race-fields.md`, `source-ballarat-race-fields.md`, `source-rosehill-race-fields.md`, `source-doomben-race-fields.md`: full source-page snapshots retained for audit.
+- Published race-field snapshots archived for all 40 races.
+- Structured runner inventory: 531 listed entries, with current scratchings reconciled.
+- Full Racing and Sports Enhanced PDFs archived for all four meetings.
+- Historical dated form parsed by saddlecloth/emergency profile markers to avoid cross-runner contamination.
+- 2,414 dated historical race performances extracted.
+- 528 Enhanced PDF runner profiles; 513 with dated starts; 507 with career/course/distance/going statistics; 434 with historical 800m settling evidence.
+- Published speed maps archived for all 40 races; AES, AFS and jockey-rating metrics attached to runner records.
+- Scratchings and emergency markers reconciled into the separate dated research input.
+- Unchanged V5-L5 candidate model run across all 40 races. Every included field distribution passed the 100% whole-field check.
 
-## Inventory
+## Race-day state
 
-| Meeting | Races | Listed runners |
-|---|---:|---:|
-| Ascot | 10 | 110 |
-| Ballarat | 10 | 146 |
-| Rosehill | 10 | 121 |
-| Doomben | 10 | 154 |
-| **Total** | **40** | **531** |
+| Meeting | Track scenario | Listed | Scratchings | Emergency entries excluded | Model included |
+|---|---|---:|---:|---:|---:|
+| Ascot | Good 4* | 110 | 2 | 0 | 108 |
+| Ballarat | Soft 5 | 146 | 19 | 4 | 123 |
+| Rosehill | Soft 5 | 121 | 23 | 2 | 96 |
+| Doomben | Soft 5 | 154 | 23 | 12 | 119 |
+| **Total** | | **531** | **67** | **18 active emergency entries** | **446** |
 
-Counts are the rows extracted from the published field pages, not a certified final-starter count. Emergencies, reserves and scratchings must be reconciled against the official race-day sheets.
+*Ascot has a source conflict: the official track profile reports Good 4 while Racing and Sports lists Soft 5. Both are retained in the audit; Good 4 is the working baseline.
 
-## Track / conditions checkpoint
+Counts above are derived from the current Racing and Sports field/scratchings pages and enhanced-form emergency markers. They are not a certification of final starters or emergency promotions.
 
-- **Ascot:** official track profile updated 4 Dec 9:31pm AWST reports **Good 4**, rail True. Racing and Sports' race-field snapshot displays Soft 5, so this is a source conflict; use the official track profile as the working rating and retain the conflict flag until the WA Turf Club race-day sheet confirms it.
-- **Ballarat:** Soft 5, rail out 2m entire circuit; official profile update 4 Dec 5:32pm.
-- **Rosehill:** Soft 5, rail +4m entire; profile update 4 Dec 9:32pm AEDT.
-- **Doomben:** Soft 5, rail +4m entire; Racing Queensland meeting page says race-day scratchings publish from 7:30am local.
+## Model output
 
-Track conditions can change after this checkpoint. Weather/track scenario sensitivity is not a measured performance adjustment.
+- Model version: `V5-L5-CANDIDATE-20261030`.
+- Status: `PROVISIONAL_UNCALIBRATED`.
+- Publication remains blocked.
+- Model board includes whole-field probabilities, runner ranks, field gap, chaos, completeness, feature contributions, stress-test fields and V5 win-first screen.
+- The model is market-blind; no odds were used to order runners.
+- No coefficients were changed and no calibration claim is made.
+- The machine screen is not the independent human Top 5/10/15.
 
-## Integrity status
+## Files
 
-**SOURCE FIELDS ARCHIVED — NOT A COMPLETE V5 RESEARCH RUN.**
+- `published-fields.json` — structured 531-runner source inventory, scratchings, speed-map metrics and extracted form.
+- `research.json` — date-specific V5 model input.
+- `model-board.json` — output from the unchanged V5 model.
+- `model-summary.md` — race-by-race model diagnostic.
+- `scratchings-current.md` — current Racing and Sports scratchings source.
+- `enhanced-pdf-*.md` — full enhanced form PDFs.
+- `speedmaps-*.md` — all 40 published speed maps.
+- `source-*-race-fields.md` — original published field snapshots.
 
-This checkpoint is deliberately not wired into `v5/research.json`, `v5/official-latest.json` or `v5/shortlists/current.json`. The existing engine requires dated historical starts, verified career/course/distance/surface statistics and source-backed class/pace evidence. The race-field pages provide displayed recent-form strings and declarations, but not enough structured historical evidence to produce defensible whole-field V5 probabilities or runner-by-runner Top 5/10/15 rankings.
+## Preservation and deployment
 
-Accordingly:
-- no synthetic 100% probability boards;
-- no model coefficient changes;
-- no automatic emergency promotion;
-- no fabricated sectional, speed-map, trial or trainer evidence;
-- no pre-race selections frozen or published;
-- no current dashboard activation or Netlify deployment.
+No changes were made to `v5/official-latest.json`, `v5/research.json`, `v5/shortlists/current.json`, `v5/model.js`, the historical results ledger or the live dashboard. The date-specific card is an archive and diagnostic, not an activated live card.
 
-## Sources
+No independent human Top 5/10/15 shortlist was frozen. Final official starters, rider confirmations, late scratchings, emergency promotions and track updates still need direct confirmation. Run `npm test`, `npm run check` and `npm run research:audit`, then obtain approval before merging or deploying.
 
-- Ascot: https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ascot/2026-12-05/race-fields
-- Ballarat: https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ballarat/2026-12-05/race-fields
-- Rosehill: https://www.racingandsports.com.au/form-guide/thoroughbred/australia/rosehill/2026-12-05/race-fields
-- Doomben: https://www.racingandsports.com.au/form-guide/thoroughbred/australia/doomben/2026-12-05/race-fields
-- Official Ascot track profile: https://www.racingqueensland.com.au/racing/profiles/track/thoroughbred/asct
-- Official Ballarat track profile: https://www.racingqueensland.com.au/racing/profiles/track/thoroughbred/brat
-- Official Rosehill track profile: https://www.racingqueensland.com.au/racing/profiles/track/thoroughbred/rhil
-- Official Doomben meeting page: https://www.racingqueensland.com.au/racing/full-calendar/thoroughbred/meeting/doom/20261205
-
+See [model-summary.md](./model-summary.md) for the 40-race model diagnostic.
