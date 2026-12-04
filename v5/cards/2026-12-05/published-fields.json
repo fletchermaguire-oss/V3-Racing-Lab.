@@ -14,30 +14,5664 @@
     {
       "meeting": "ASCOT",
       "source_url": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ascot/2026-12-05/race-fields",
-      "race_count": 0,
-      "runner_count": 0,
-      "races": []
+      "race_count": 10,
+      "runner_count": 110,
+      "races": [
+        {
+          "race": 1,
+          "title": "2 OPEN MAGIC MILLIONS PLATE",
+          "distance_m": 1000,
+          "time": "11:59",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "",
+              "horse": "CYBERWARE",
+              "barrier": 6,
+              "trainer": "N PARNHAM",
+              "jockey": "J MCNAUGHT",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "",
+              "horse": "JMAR",
+              "barrier": 3,
+              "trainer": "A ORAM",
+              "jockey": "S L O'DONNELL",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "",
+              "horse": "ONEFORTHEBOOKS",
+              "barrier": 1,
+              "trainer": "M GRANTHAM",
+              "jockey": "W PIKE",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "2",
+              "horse": "MULTISTOREY",
+              "barrier": 5,
+              "trainer": "N PARNHAM",
+              "jockey": "S PARNHAM",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "",
+              "horse": "DARK STREET",
+              "barrier": 4,
+              "trainer": "L FERNIE",
+              "jockey": "MS H NOTTLE",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "",
+              "horse": "INDIAN WHISTLE",
+              "barrier": 2,
+              "trainer": "C WEBSTER JNR",
+              "jockey": "J TURNER",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "",
+              "horse": "SASSY PEARL",
+              "barrier": 7,
+              "trainer": "C WEBSTER JNR",
+              "jockey": "T TURNER",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "",
+              "horse": "SUNSET FLYER",
+              "barrier": 8,
+              "trainer": "M LANE",
+              "jockey": "B PARNHAM",
+              "weight_kg": 55,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 2,
+          "title": "3 OPEN SWAN DRAUGHT PLATE",
+          "distance_m": 1000,
+          "time": "12:34",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "x1430",
+              "horse": "BOY CRUSH",
+              "barrier": 6,
+              "trainer": "L FERNIE",
+              "jockey": "B SHINN",
+              "weight_kg": 59.5,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "x2150",
+              "horse": "LEVATI DIMEZZO",
+              "barrier": 5,
+              "trainer": "C & M GANGEMI",
+              "jockey": "C JOHNSTON-PORTER",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "5x851",
+              "horse": "MARIA LUCIA",
+              "barrier": 3,
+              "trainer": "S & J CASEY",
+              "jockey": "W PIKE",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "11x26",
+              "horse": "ACHY BREAKY",
+              "barrier": 8,
+              "trainer": "N PARNHAM",
+              "jockey": "B PARNHAM",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "x3164",
+              "horse": "ANACONDA JONES",
+              "barrier": 7,
+              "trainer": "S WOLFE",
+              "jockey": "S MCGRUDDY",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "0x0x",
+              "horse": "LIKE A ROCK",
+              "barrier": 4,
+              "trainer": "L LUCIANI",
+              "jockey": "J WHITING",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "3x411",
+              "horse": "LUMINOUS LIL",
+              "barrier": 2,
+              "trainer": "D HARRISON",
+              "jockey": "P HARVEY",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "0x210",
+              "horse": "SNOW MONKEY",
+              "barrier": 1,
+              "trainer": "S MILLER",
+              "jockey": "S PARNHAM",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "9",
+              "horse": "SECRET SESSION",
+              "barrier": 4,
+              "trainer": "A ORAM",
+              "jockey": "S L O'DONNELL",
+              "weight_kg": 54,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 3,
+          "title": "3U BM66+ PARLIAMENTARIANS CUP",
+          "distance_m": 2200,
+          "time": "13:11",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "2x555",
+              "horse": "TAHNI TALK",
+              "barrier": 5,
+              "trainer": "S MILLER",
+              "jockey": "B PARNHAM",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "x9663",
+              "horse": "MASMELO",
+              "barrier": 6,
+              "trainer": "N PARNHAM",
+              "jockey": "S PARNHAM",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "0x139",
+              "horse": "I DREAMED A DREAM",
+              "barrier": 10,
+              "trainer": "S WOLFE",
+              "jockey": "S MCGRUDDY",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "42523",
+              "horse": "ROMMEO",
+              "barrier": 2,
+              "trainer": "C GREEN",
+              "jockey": "N PORTELLI",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "76152",
+              "horse": "ALASKAN",
+              "barrier": 1,
+              "trainer": "N PARNHAM",
+              "jockey": "L RAMOLY",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "44x11",
+              "horse": "PINCER MOVEMENT",
+              "barrier": 9,
+              "trainer": "M GRANTHAM",
+              "jockey": "W PIKE",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "22224",
+              "horse": "SPANK APPEAL",
+              "barrier": 8,
+              "trainer": "L FERNIE",
+              "jockey": "MS H NOTTLE",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "35667",
+              "horse": "STARWALKER",
+              "barrier": 2,
+              "trainer": "J CLEMENTS",
+              "jockey": "S L O'DONNELL",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "x0809",
+              "horse": "LONG GENES",
+              "barrier": 4,
+              "trainer": "B PHERSON",
+              "jockey": "T TURNER",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "50115",
+              "horse": "MORE HEROIC",
+              "barrier": 3,
+              "trainer": "R WALLRODT",
+              "jockey": "L FIORE",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "18034",
+              "horse": "OLDEN",
+              "barrier": 7,
+              "trainer": "N BISHOP",
+              "jockey": "MS J VALAS",
+              "weight_kg": 54,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 4,
+          "title": "3U BM72+ QUAYCLEAN HANDICAP",
+          "distance_m": 1000,
+          "time": "13:49",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "17x36",
+              "horse": "SANTANOVA",
+              "barrier": 5,
+              "trainer": "M LANE",
+              "jockey": "B PARNHAM",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "6x77x",
+              "horse": "AMAROO STAR",
+              "barrier": 4,
+              "trainer": "S MILLER",
+              "jockey": "W PIKE",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "1x466",
+              "horse": "KINGS COURT",
+              "barrier": 3,
+              "trainer": "C & M GANGEMI",
+              "jockey": "Z JOHNSTON-PORTER",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "61152",
+              "horse": "KINGS HONOUR",
+              "barrier": 10,
+              "trainer": "M PATEMAN",
+              "jockey": "MS H NOTTLE",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "172x3",
+              "horse": "BABY PEARL",
+              "barrier": 1,
+              "trainer": "C WEBSTER JNR",
+              "jockey": "T TURNER",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "13521",
+              "horse": "NICCIMOTA",
+              "barrier": 9,
+              "trainer": "J TAYLOR",
+              "jockey": "MS C COOPER",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "156x5",
+              "horse": "URQUHARTS BLUFF",
+              "barrier": 7,
+              "trainer": "P JORDAN",
+              "jockey": "MS L STAPLES",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "29x11",
+              "horse": "NINETYMILESTRAIGHT",
+              "barrier": 8,
+              "trainer": "T ANDREWS",
+              "jockey": "C JOHNSTON-PORTER",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "x1390",
+              "horse": "POND MASTER",
+              "barrier": 2,
+              "trainer": "T IKENUSHI",
+              "jockey": "A GALATI",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "6524x",
+              "horse": "SHMOOV MOOVA",
+              "barrier": 6,
+              "trainer": "S MILLER",
+              "jockey": "C AZZOPARDI",
+              "weight_kg": 55,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 5,
+          "title": "3U BM66+ TABTOUCH SUPPORTS PERTH RACING HANDICAP",
+          "distance_m": 1400,
+          "time": "14:28",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "78000",
+              "horse": "AVOIDANCE",
+              "barrier": 1,
+              "trainer": "S WOLFE",
+              "jockey": "S MCGRUDDY",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "x4400",
+              "horse": "AMJAAD",
+              "barrier": 8,
+              "trainer": "S DICKSON",
+              "jockey": "A GALATI",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "x6010",
+              "horse": "YOUGIVEMECHILLS",
+              "barrier": 6,
+              "trainer": "S MILLER",
+              "jockey": "B SHINN",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "97242",
+              "horse": "DUG ANOTHER HOLE",
+              "barrier": 9,
+              "trainer": "N PARNHAM",
+              "jockey": "L RAMOLY",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "1x111",
+              "horse": "MARKET SNITZ",
+              "barrier": 2,
+              "trainer": "S MILLER",
+              "jockey": "J TSANG",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "133x6",
+              "horse": "HERAULT",
+              "barrier": 11,
+              "trainer": "J MILLER",
+              "jockey": "W PIKE",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "59278",
+              "horse": "SNOW GOD",
+              "barrier": 10,
+              "trainer": "D HARRISON",
+              "jockey": "P HARVEY",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "68x98",
+              "horse": "STYLISH LORD",
+              "barrier": 4,
+              "trainer": "R STEWART",
+              "jockey": "S L O'DONNELL",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "20x32",
+              "horse": "TERRITORY MAN",
+              "barrier": 3,
+              "trainer": "G & A WILLIAMS",
+              "jockey": "F W KERSLEY",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "x6x24",
+              "horse": "HASANI",
+              "barrier": 7,
+              "trainer": "A MITCHELL",
+              "jockey": "C JOHNSTON-PORTER",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "x3531",
+              "horse": "NATURE'S RECKONING",
+              "barrier": 5,
+              "trainer": "R HILL",
+              "jockey": "V CORVER",
+              "weight_kg": 54.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 6,
+          "title": "3U BM78+ MC EQUINE SURFACES HANDICAP",
+          "distance_m": 1400,
+          "time": "15:05",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "x1192",
+              "horse": "BASSETT HOUND",
+              "barrier": 4,
+              "trainer": "M PATEMAN",
+              "jockey": "P CARBERY",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "208x4",
+              "horse": "RIVER RUBICON",
+              "barrier": 5,
+              "trainer": "S WOLFE",
+              "jockey": "T TURNER",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "6x518",
+              "horse": "SEPTEMBER BORN",
+              "barrier": 8,
+              "trainer": "N PARNHAM",
+              "jockey": "B SHINN",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "12x11",
+              "horse": "PRINCE OF DALA",
+              "barrier": 7,
+              "trainer": "S MILLER",
+              "jockey": "B PARNHAM",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "1x21x",
+              "horse": "AUTO CRUISE",
+              "barrier": 6,
+              "trainer": "H TAYLOR",
+              "jockey": "C JOHNSTON-PORTER",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "x843x",
+              "horse": "KING HIT",
+              "barrier": 1,
+              "trainer": "T ANDREWS",
+              "jockey": "S PARNHAM",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "3145x",
+              "horse": "SIMPLY THINKIN'",
+              "barrier": 9,
+              "trainer": "A DURRANT",
+              "jockey": "J AZZOPARDI",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "606x5",
+              "horse": "BATTLE COMMANDER",
+              "barrier": 2,
+              "trainer": "P JORDAN",
+              "jockey": "MS L STAPLES",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "75114",
+              "horse": "TOO DARN STORMY",
+              "barrier": 3,
+              "trainer": "D MORTON",
+              "jockey": "N FAITHFULL",
+              "weight_kg": 55.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 7,
+          "title": "4U OPEN TABTOUCH - WESTSPEED PLATINUM SERIES FINAL",
+          "distance_m": 1400,
+          "time": "15:40",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "271x2",
+              "horse": "STRAPPING PROPHET",
+              "barrier": 6,
+              "trainer": "S BAKRANICH",
+              "jockey": "J WHITING",
+              "weight_kg": 60.5,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "31x62",
+              "horse": "HELLUVA GODDESS",
+              "barrier": 8,
+              "trainer": "P HUNTER",
+              "jockey": "MS H NOTTLE",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "250x3",
+              "horse": "PEACEFUL RULER",
+              "barrier": 10,
+              "trainer": "S MILLER",
+              "jockey": "B PARNHAM",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "13175",
+              "horse": "MY JIMMY",
+              "barrier": 3,
+              "trainer": "T WOLFE",
+              "jockey": "C JOHNSTON-PORTER",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "x4x40",
+              "horse": "MY AUTHORITAH",
+              "barrier": 5,
+              "trainer": "D MORTON",
+              "jockey": "L FIORE",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "448x4",
+              "horse": "DESERT DANCING",
+              "barrier": 14,
+              "trainer": "R GULBERTI",
+              "jockey": "B SHINN",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "5x156",
+              "horse": "BEYOND MEASURE",
+              "barrier": 11,
+              "trainer": "M PATEMAN",
+              "jockey": "P CARBERY",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "328x6",
+              "horse": "HOPE TO RULE",
+              "barrier": 1,
+              "trainer": "S VAHALA",
+              "jockey": "S PARNHAM",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "x3741",
+              "horse": "NICKELPLAY",
+              "barrier": 4,
+              "trainer": "N PARNHAM",
+              "jockey": "N PORTELLI",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "21282",
+              "horse": "QUICK COOKIE",
+              "barrier": 13,
+              "trainer": "R HILL",
+              "jockey": "V CORVER",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "94130",
+              "horse": "TRIBAL RULER",
+              "barrier": 15,
+              "trainer": "P W MCLEOD",
+              "jockey": "S MCGRUDDY",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "86x54",
+              "horse": "YOU CAN CALL ME AL",
+              "barrier": 2,
+              "trainer": "G PHERSON",
+              "jockey": "S L O'DONNELL",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "37437",
+              "horse": "SOLDIER OF GOD",
+              "barrier": 9,
+              "trainer": "P JORDAN",
+              "jockey": "MS L STAPLES",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "94358",
+              "horse": "BEAU'S A LAD",
+              "barrier": 12,
+              "trainer": "G CAVE",
+              "jockey": "J AZZOPARDI",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "0x000",
+              "horse": "MIA GUSTO",
+              "barrier": 7,
+              "trainer": "G KERSLEY",
+              "jockey": "F W KERSLEY",
+              "weight_kg": 54,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 8,
+          "title": "3U OPEN DEVELOP-G.A. TOWTON CUP",
+          "distance_m": 2200,
+          "time": "16:20",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "46330",
+              "horse": "GINGER BAKER",
+              "barrier": 11,
+              "trainer": "D & B PEARCE",
+              "jockey": "B PARNHAM",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "757x0",
+              "horse": "BRAYDEN STAR",
+              "barrier": 3,
+              "trainer": "N PARNHAM",
+              "jockey": "L RAMOLY",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "95102",
+              "horse": "ROYAL LAW",
+              "barrier": 9,
+              "trainer": "A MALEY",
+              "jockey": "N FAITHFULL",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "x2213",
+              "horse": "ABERDEEN FLYER",
+              "barrier": 4,
+              "trainer": "S & J CASEY",
+              "jockey": "L FIORE",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "80897",
+              "horse": "PLAYHOUSE PATRON",
+              "barrier": 7,
+              "trainer": "B PHERSON",
+              "jockey": "T TURNER",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "27168",
+              "horse": "ALL GRUNT",
+              "barrier": 1,
+              "trainer": "T NOSKE",
+              "jockey": "J NOSKE",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "x8485",
+              "horse": "ARCADIA PARK",
+              "barrier": 6,
+              "trainer": "M GRANTHAM",
+              "jockey": "C JOHNSTON-PORTER",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "8x006",
+              "horse": "OUR PALADIN AL",
+              "barrier": 2,
+              "trainer": "R STEWART",
+              "jockey": "S PARNHAM",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "6x359",
+              "horse": "ROCKING SOCIETY",
+              "barrier": 5,
+              "trainer": "J MILLER",
+              "jockey": "F W KERSLEY",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "01204",
+              "horse": "SOWAR",
+              "barrier": 10,
+              "trainer": "M PATEMAN",
+              "jockey": "MS H NOTTLE",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "1x771",
+              "horse": "WESTERN LADY",
+              "barrier": 8,
+              "trainer": "M GRANTHAM",
+              "jockey": "W PIKE",
+              "weight_kg": 54,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 9,
+          "title": "3U OPEN TABTOUCH-NORTHERLY STAKES",
+          "distance_m": 1800,
+          "time": "17:02",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "14121",
+              "horse": "COSMIC CRUSADER",
+              "barrier": 10,
+              "trainer": "M GRANTHAM",
+              "jockey": "W PIKE",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "55023",
+              "horse": "BUCKAROO",
+              "barrier": 3,
+              "trainer": "C WALLER",
+              "jockey": "B MELHAM",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "1x623",
+              "horse": "WESTERN EMPIRE",
+              "barrier": 6,
+              "trainer": "G & A WILLIAMS",
+              "jockey": "F W KERSLEY",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "0x278",
+              "horse": "STEPARTY",
+              "barrier": 12,
+              "trainer": "P PREUSKER",
+              "jockey": "T NUGENT",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "8x864",
+              "horse": "BUSTLER",
+              "barrier": 8,
+              "trainer": "N PARNHAM",
+              "jockey": "S PARNHAM",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "7x342",
+              "horse": "ZAMBARDO",
+              "barrier": 2,
+              "trainer": "M PRICE & M KENT JNR",
+              "jockey": "B SHINN",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "x6443",
+              "horse": "PLYMOUTH",
+              "barrier": 7,
+              "trainer": "B, W & JD HAYES",
+              "jockey": "C JOHNSTON-PORTER",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "07x74",
+              "horse": "SENTIMENTAL HERO",
+              "barrier": 11,
+              "trainer": "P FERNIE",
+              "jockey": "J NOSKE",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "x5270",
+              "horse": "ZIPAWAY",
+              "barrier": 1,
+              "trainer": "N PARNHAM",
+              "jockey": "L RAMOLY",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "x1129",
+              "horse": "ROCK FEST",
+              "barrier": 4,
+              "trainer": "D & B PEARCE",
+              "jockey": "B PARNHAM",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "1x111",
+              "horse": "BEATTY",
+              "barrier": 9,
+              "trainer": "S & J CASEY",
+              "jockey": "L FIORE",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "66132",
+              "horse": "DIXIE DOO",
+              "barrier": 5,
+              "trainer": "S & J CASEY",
+              "jockey": "N FAITHFULL",
+              "weight_kg": 50,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 10,
+          "title": "3U 1MW SCHWEPPES HANDICAP",
+          "distance_m": 1200,
+          "time": "17:42",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "x3447",
+              "horse": "HEZANGELIC",
+              "barrier": 6,
+              "trainer": "M PATEMAN",
+              "jockey": "MS H NOTTLE",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "45663",
+              "horse": "CANNYKEV",
+              "barrier": 8,
+              "trainer": "S & J CASEY",
+              "jockey": "N PORTELLI",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "0212x",
+              "horse": "DARK AMBITION",
+              "barrier": 14,
+              "trainer": "S MILLER",
+              "jockey": "B SHINN",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "316x1",
+              "horse": "UXORIOUS",
+              "barrier": 10,
+              "trainer": "J MILLER",
+              "jockey": "B GAERTH",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "x06x2",
+              "horse": "GREAT EMOTION",
+              "barrier": 13,
+              "trainer": "M GRANTHAM",
+              "jockey": "W PIKE",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "9231x",
+              "horse": "PUBLICISE",
+              "barrier": 9,
+              "trainer": "D McAULIFFE",
+              "jockey": "L FIORE",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "6x315",
+              "horse": "EXCELINDEED",
+              "barrier": 12,
+              "trainer": "S MILLER",
+              "jockey": "B PARNHAM",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "0x315",
+              "horse": "WOLF WHISTLE ZEL",
+              "barrier": 4,
+              "trainer": "J TAYLOR",
+              "jockey": "C JOHNSTON-PORTER",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "49x6x",
+              "horse": "DEFINE BEAUTIFUL",
+              "barrier": 11,
+              "trainer": "L FERNIE",
+              "jockey": "F W KERSLEY",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "4806x",
+              "horse": "FIERY SPARK",
+              "barrier": 7,
+              "trainer": "S WOLFE",
+              "jockey": "S MCGRUDDY",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "80x13",
+              "horse": "MISS VALMALENCO",
+              "barrier": 3,
+              "trainer": "S DICKSON",
+              "jockey": "A GALATI",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "9x5x5",
+              "horse": "LIFEISBUTADREAM",
+              "barrier": 1,
+              "trainer": "JAYSON HINES",
+              "jockey": "S PARNHAM",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "0090x",
+              "horse": "BEST OF THE GODS",
+              "barrier": 2,
+              "trainer": "S WOLFE",
+              "jockey": "T TURNER",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "2799x",
+              "horse": "ZOUBOLTZ",
+              "barrier": 5,
+              "trainer": "N PARNHAM",
+              "jockey": "KESHAW DHURUN",
+              "weight_kg": 54.5,
+              "odds": "-"
+            }
+          ]
+        }
+      ]
     },
     {
       "meeting": "BALLARAT",
       "source_url": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/ballarat/2026-12-05/race-fields",
-      "race_count": 0,
-      "runner_count": 0,
-      "races": []
+      "race_count": 10,
+      "runner_count": 146,
+      "races": [
+        {
+          "race": 1,
+          "title": "3 BM74 The Courier Handicap",
+          "distance_m": 1400,
+          "time": "12:20",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "214x4",
+              "horse": "FONTEIN JEWEL",
+              "barrier": 7,
+              "trainer": "B BRISBOURNE",
+              "jockey": "P MOLONEY",
+              "weight_kg": 60,
+              "odds": "$8.5"
+            },
+            {
+              "tab": 2,
+              "form": "85901",
+              "horse": "OBAMBULATE",
+              "barrier": 1,
+              "trainer": "T BUSUTTIN & N YOUNG",
+              "jockey": "C WILLIAMS",
+              "weight_kg": 60,
+              "odds": "$4.6"
+            },
+            {
+              "tab": 3,
+              "form": "131x3",
+              "horse": "STAKES",
+              "barrier": 5,
+              "trainer": "B, W & JD HAYES",
+              "jockey": "J MOTT",
+              "weight_kg": 59,
+              "odds": "$3.5"
+            },
+            {
+              "tab": 4,
+              "form": "x4141",
+              "horse": "GRIFTER",
+              "barrier": 3,
+              "trainer": "C MAHER",
+              "jockey": "T STOCKDALE",
+              "weight_kg": 57.5,
+              "odds": "$9"
+            },
+            {
+              "tab": 5,
+              "form": "x3121",
+              "horse": "PURE PELT",
+              "barrier": 4,
+              "trainer": "T DOUDLE",
+              "jockey": "D W STACKHOUSE",
+              "weight_kg": 57,
+              "odds": "$11"
+            },
+            {
+              "tab": 6,
+              "form": "28x16",
+              "horse": "TWEETER",
+              "barrier": 2,
+              "trainer": "S RUTTEN",
+              "jockey": "J STANLEY",
+              "weight_kg": 56.5,
+              "odds": "$19"
+            },
+            {
+              "tab": 7,
+              "form": "33x01",
+              "horse": "ASTON",
+              "barrier": 6,
+              "trainer": "A NOBLET",
+              "jockey": "H COFFEY",
+              "weight_kg": 56,
+              "odds": "$6"
+            },
+            {
+              "tab": 8,
+              "form": "317x2",
+              "horse": "MOUNTJOY",
+              "barrier": 8,
+              "trainer": "H DWYER",
+              "jockey": "D BATES",
+              "weight_kg": 56,
+              "odds": "$5"
+            },
+            {
+              "tab": 9,
+              "form": "61",
+              "horse": "SAVANINA",
+              "barrier": 6,
+              "trainer": "P MOODY & K COLEMAN",
+              "jockey": "L NOLEN",
+              "weight_kg": 54.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 2,
+          "title": "34 OPEN Ritchies IGA VOBIS Gold Eureka Stockade",
+          "distance_m": 1200,
+          "time": "12:50",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "x9098",
+              "horse": "MCGAW",
+              "barrier": 4,
+              "trainer": "E & D BROWNE",
+              "jockey": "B RAWILLER",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "1111x",
+              "horse": "CLEVOR TREVER",
+              "barrier": 5,
+              "trainer": "P PAYNE",
+              "jockey": "B EGAN",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "x1561",
+              "horse": "COL KLINK",
+              "barrier": 3,
+              "trainer": "L SMITH",
+              "jockey": "L CARTWRIGHT",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "58x32",
+              "horse": "PURPLE STREAK",
+              "barrier": 6,
+              "trainer": "L & T CORSTENS & W LARKIN",
+              "jockey": "B ALLEN",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "25x1",
+              "horse": "PRAY TELL",
+              "barrier": 6,
+              "trainer": "A & S FREEDMAN",
+              "jockey": "J MOTT",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "317x1",
+              "horse": "CHOIR POINT",
+              "barrier": 1,
+              "trainer": "M LAURIE",
+              "jockey": "P MOLONEY",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "x63x3",
+              "horse": "TEINE AULELEI",
+              "barrier": 7,
+              "trainer": "L OLIVER",
+              "jockey": "C WILLIAMS",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "108x1",
+              "horse": "SISTINE EXPRESS",
+              "barrier": 8,
+              "trainer": "A NOBLET",
+              "jockey": "H COFFEY",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "6x225",
+              "horse": "THE SPEED MACHINE",
+              "barrier": 2,
+              "trainer": "M PRICE & M KENT JNR",
+              "jockey": "M DEE",
+              "weight_kg": 56,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 3,
+          "title": "3UFM BM74 MHS Group Handicap",
+          "distance_m": 1200,
+          "time": "13:25",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "11x93",
+              "horse": "QUISEEN",
+              "barrier": 13,
+              "trainer": "A ALEXANDER",
+              "jockey": "H DURNAN",
+              "weight_kg": 64,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "0930x",
+              "horse": "HUSK",
+              "barrier": 4,
+              "trainer": "G BEGG",
+              "jockey": "L CARTWRIGHT",
+              "weight_kg": 61,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "86x84",
+              "horse": "XARPO",
+              "barrier": 6,
+              "trainer": "S ZAHRA",
+              "jockey": "R HOUSTON",
+              "weight_kg": 61,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "x58x1",
+              "horse": "KOKAKO",
+              "barrier": 7,
+              "trainer": "L KENNEWELL",
+              "jockey": "B EGAN",
+              "weight_kg": 60.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "38x21",
+              "horse": "MCKEYLA",
+              "barrier": 1,
+              "trainer": "R GRIFFITHS",
+              "jockey": "N DANIELS",
+              "weight_kg": 59.5,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "0x531",
+              "horse": "CATWALK ICON",
+              "barrier": 2,
+              "trainer": "T & C MCEVOY",
+              "jockey": "H COFFEY",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "12x13",
+              "horse": "MARSEPT",
+              "barrier": 10,
+              "trainer": "M, W & J HAWKES",
+              "jockey": "L CURRIE",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "x57x9",
+              "horse": "MISS OLE",
+              "barrier": 11,
+              "trainer": "C MCDONALD",
+              "jockey": "B ALLEN",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "11x",
+              "horse": "QUEEN PETA",
+              "barrier": 3,
+              "trainer": "C MAHER",
+              "jockey": "J CHILDS",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "16x57",
+              "horse": "SUSSEX DUCHESS",
+              "barrier": 5,
+              "trainer": "A NOBLET",
+              "jockey": "T STOCKDALE",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "7x415",
+              "horse": "BEYOND MYSTI",
+              "barrier": 14,
+              "trainer": "R & C JOLLY",
+              "jockey": "C WILLIAMS",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "0x6x2",
+              "horse": "THAILESS",
+              "barrier": 8,
+              "trainer": "S RYAN",
+              "jockey": "M JULIUS",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "4x564",
+              "horse": "YOOMEE WONDER",
+              "barrier": 12,
+              "trainer": "M FREEDMAN",
+              "jockey": "J MCNEIL",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "4211x",
+              "horse": "SHORT REPLY",
+              "barrier": 9,
+              "trainer": "N O'SHEA",
+              "jockey": "D BATES",
+              "weight_kg": 54.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 4,
+          "title": "3U BM74 Daimler Trucks Ballarat Handicap",
+          "distance_m": 1100,
+          "time": "14:00",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "0x70x",
+              "horse": "FULL CREDIT",
+              "barrier": 1,
+              "trainer": "T FITZSIMMONS",
+              "jockey": "N DANIELS",
+              "weight_kg": 63,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "1775x",
+              "horse": "SOUGHT AFTER",
+              "barrier": 11,
+              "trainer": "P MOODY & K COLEMAN",
+              "jockey": "L CARTWRIGHT",
+              "weight_kg": 60.5,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "35x32",
+              "horse": "YOU'RE TWO VAIN",
+              "barrier": 7,
+              "trainer": "A MACPHERSON",
+              "jockey": "C J PARISH",
+              "weight_kg": 60.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "07x57",
+              "horse": "CASTELLAR",
+              "barrier": 2,
+              "trainer": "G BEDGGOOD",
+              "jockey": "J STANLEY",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "434x1",
+              "horse": "SOME PEOPLE CALLME",
+              "barrier": 6,
+              "trainer": "S CAMERON",
+              "jockey": "M DEE",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "19x07",
+              "horse": "WINGSANDPROPELLERS",
+              "barrier": 9,
+              "trainer": "J GLEESON",
+              "jockey": "B RAWILLER",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "1243x",
+              "horse": "BIG SEXY",
+              "barrier": 10,
+              "trainer": "M RAYMOND & P BELL",
+              "jockey": "B EGAN",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "03735",
+              "horse": "JENNYANYDOTS",
+              "barrier": 8,
+              "trainer": "M FREEDMAN",
+              "jockey": "J ALLEN",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "6x672",
+              "horse": "VIOLET LOVEBUG",
+              "barrier": 8,
+              "trainer": "T DOUDLE",
+              "jockey": "D BATES",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "x113x",
+              "horse": "MAHERSHALA",
+              "barrier": 3,
+              "trainer": "C MAHER",
+              "jockey": "C WILLIAMS",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "63421",
+              "horse": "SEA POEM",
+              "barrier": 13,
+              "trainer": "B, W & JD HAYES",
+              "jockey": "J RADLEY",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "5x656",
+              "horse": "FLUENT",
+              "barrier": 16,
+              "trainer": "A NOBLET",
+              "jockey": "J MCNEIL",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "11",
+              "horse": "PRESTIGE LUCKY",
+              "barrier": 4,
+              "trainer": "M JENKINS",
+              "jockey": "B ALLEN",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "111x2",
+              "horse": "MISS SLIPSTREAM",
+              "barrier": 12,
+              "trainer": "J SEARLE",
+              "jockey": "H COFFEY",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "9x44x",
+              "horse": "VIVID SUN",
+              "barrier": 5,
+              "trainer": "P MOODY & K COLEMAN",
+              "jockey": "L NOLEN",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 16,
+              "form": "x9372",
+              "horse": "MAKARIM",
+              "barrier": 14,
+              "trainer": "C PARKER",
+              "jockey": "N FARLEY",
+              "weight_kg": 54,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 5,
+          "title": "BM74 Hertz Handicap",
+          "distance_m": 1600,
+          "time": "14:35",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "6x11x",
+              "horse": "MIDNITE STORM",
+              "barrier": 14,
+              "trainer": "C MAHER",
+              "jockey": "J JOHNSTONE",
+              "weight_kg": 62,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "111x9",
+              "horse": "NO FUSS",
+              "barrier": 18,
+              "trainer": "T & C MCEVOY",
+              "jockey": "J ALLEN",
+              "weight_kg": 62,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "4x263",
+              "horse": "DIDN'T MISS MANY",
+              "barrier": 6,
+              "trainer": "A ALEXANDER",
+              "jockey": "H DURNAN",
+              "weight_kg": 61,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "266x4",
+              "horse": "SKIPPERS CANYON",
+              "barrier": 15,
+              "trainer": "P & T STOKES",
+              "jockey": "C WILLIAMS",
+              "weight_kg": 60.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "x7716",
+              "horse": "TWO WOLVES",
+              "barrier": 2,
+              "trainer": "A & S FREEDMAN",
+              "jockey": "J MOTT",
+              "weight_kg": 60.5,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "00051",
+              "horse": "BRUNG KING",
+              "barrier": 8,
+              "trainer": "H DWYER",
+              "jockey": "S FIELD",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "220x6",
+              "horse": "JUST A JOURNEY",
+              "barrier": 9,
+              "trainer": "A & S FREEDMAN",
+              "jockey": "B ALLEN",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "50x39",
+              "horse": "OPTIONS",
+              "barrier": 10,
+              "trainer": "T & C MCEVOY",
+              "jockey": "J MCNEIL",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "106x3",
+              "horse": "PARTY CRASHER",
+              "barrier": 19,
+              "trainer": "M HICKMOTT",
+              "jockey": "",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "x13x5",
+              "horse": "TAUNG",
+              "barrier": 11,
+              "trainer": "M CUMANI",
+              "jockey": "C J MACREDMOND",
+              "weight_kg": 59.5,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "00x98",
+              "horse": "WORLD'S MY OYSTER",
+              "barrier": 13,
+              "trainer": "H DWYER",
+              "jockey": "D BATES",
+              "weight_kg": 59.5,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "7x527",
+              "horse": "DELIVERING",
+              "barrier": 7,
+              "trainer": "C MAHER",
+              "jockey": "J RADLEY",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "0x964",
+              "horse": "SURPRISE COMING",
+              "barrier": 4,
+              "trainer": "H FERTIER",
+              "jockey": "Z SPAIN",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "x1706",
+              "horse": "GEFFINA",
+              "barrier": 14,
+              "trainer": "A PURCELL",
+              "jockey": "L J MEECH",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "x0711",
+              "horse": "RUSSIAN CHOICE",
+              "barrier": 5,
+              "trainer": "A NOBLET",
+              "jockey": "H COFFEY",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 16,
+              "form": "8x050",
+              "horse": "STUNG",
+              "barrier": 1,
+              "trainer": "B, W & JD HAYES",
+              "jockey": "L CURRIE",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 17,
+              "form": "2x744",
+              "horse": "LARIO",
+              "barrier": 17,
+              "trainer": "D O'BRIEN",
+              "jockey": "B EGAN",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 18,
+              "form": "33621",
+              "horse": "UNTAPPED",
+              "barrier": 3,
+              "trainer": "E & D BROWNE",
+              "jockey": "B RAWILLER",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 19,
+              "form": "0x733",
+              "horse": "SANTA ANA MOON",
+              "barrier": 12,
+              "trainer": "L & T CORSTENS & W LARKIN",
+              "jockey": "H DURNAN",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 20,
+              "form": "6x075",
+              "horse": "VAN ROY",
+              "barrier": 10,
+              "trainer": "A PURCELL",
+              "jockey": "",
+              "weight_kg": 58,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 6,
+          "title": "3,45 CL2 Sportsbet Emerging Stars Final",
+          "distance_m": 1400,
+          "time": "15:10",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "332x1",
+              "horse": "OVERCAST",
+              "barrier": 12,
+              "trainer": "E & D BROWNE",
+              "jockey": "B RAWILLER",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "x5619",
+              "horse": "HINEY'S BAR",
+              "barrier": 3,
+              "trainer": "S WILDE",
+              "jockey": "T STOCKDALE",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "2312",
+              "horse": "MAGNA SENTENTIA",
+              "barrier": 6,
+              "trainer": "T WEIR",
+              "jockey": "D YENDALL",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "6x261",
+              "horse": "RESONANT",
+              "barrier": 11,
+              "trainer": "B, W & JD HAYES",
+              "jockey": "D BATES",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "x3221",
+              "horse": "CARNEVALE",
+              "barrier": 9,
+              "trainer": "B, W & JD HAYES",
+              "jockey": "M DEE",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "96464",
+              "horse": "BRILLIANT BULL ANT",
+              "barrier": 8,
+              "trainer": "O OSBORNE",
+              "jockey": "B EGAN",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "9x231",
+              "horse": "GAMADALE PADDY",
+              "barrier": 1,
+              "trainer": "T WEIR",
+              "jockey": "C J MACREDMOND",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "41",
+              "horse": "HELLS GATES",
+              "barrier": 2,
+              "trainer": "T & C MCEVOY",
+              "jockey": "H COFFEY",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "2x32",
+              "horse": "CELESTIAL BLUE",
+              "barrier": 7,
+              "trainer": "P & T STOKES",
+              "jockey": "L NEINDORF",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "31",
+              "horse": "FRONT PAGE EDITION",
+              "barrier": 4,
+              "trainer": "C MAHER",
+              "jockey": "B MERTENS",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "22",
+              "horse": "GYPSY STORM",
+              "barrier": 5,
+              "trainer": "S ROUGHAN",
+              "jockey": "C WILLIAMS",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "8x223",
+              "horse": "BELLA BLAZE",
+              "barrier": 10,
+              "trainer": "M PAYNE",
+              "jockey": "J MCNEIL",
+              "weight_kg": 54,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 7,
+          "title": "BM100 Ballarat Volkswagen Tonks Plate",
+          "distance_m": 1000,
+          "time": "15:45",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "6x100",
+              "horse": "GENTLE STEEL",
+              "barrier": 2,
+              "trainer": "J SANDHU",
+              "jockey": "B MERTENS",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "x8920",
+              "horse": "PERILOUS FIGHTER",
+              "barrier": 4,
+              "trainer": "C DOUGLAS",
+              "jockey": "J MOTT",
+              "weight_kg": 59.5,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "01215",
+              "horse": "HOLY RACKET",
+              "barrier": 7,
+              "trainer": "R MCDONALD",
+              "jockey": "L NOLEN",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "3095x",
+              "horse": "PRESS DOWN",
+              "barrier": 5,
+              "trainer": "A CHAMBERS",
+              "jockey": "N FARLEY",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "9x122",
+              "horse": "BRED 'EM ALL",
+              "barrier": 10,
+              "trainer": "R & C JOLLY",
+              "jockey": "C WILLIAMS",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "9x048",
+              "horse": "PHILOSOPHER",
+              "barrier": 8,
+              "trainer": "E JUSUFOVIC",
+              "jockey": "P MOLONEY",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "1100x",
+              "horse": "PORT ALBERT",
+              "barrier": 6,
+              "trainer": "B PAPAZAHAROUDAKIS",
+              "jockey": "D W STACKHOUSE",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "x6655",
+              "horse": "VERDOUX",
+              "barrier": 3,
+              "trainer": "L & T CORSTENS & W LARKIN",
+              "jockey": "H COFFEY",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "0x070",
+              "horse": "UNFLINCHING",
+              "barrier": 1,
+              "trainer": "S MATHRICK",
+              "jockey": "Z SPAIN",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "41114",
+              "horse": "TENNESSEE SPIRIT",
+              "barrier": 9,
+              "trainer": "T LAKE",
+              "jockey": "L CARTWRIGHT",
+              "weight_kg": 53,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 8,
+          "title": "BM84 Blue Pyrenees Handicap",
+          "distance_m": 2000,
+          "time": "16:25",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "67417",
+              "horse": "THE PENDRAGON",
+              "barrier": 4,
+              "trainer": "B, W & JD HAYES",
+              "jockey": "N DANIELS",
+              "weight_kg": 63,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "x0084",
+              "horse": "STATUARIO",
+              "barrier": 17,
+              "trainer": "E & D BROWNE",
+              "jockey": "J RADLEY",
+              "weight_kg": 62,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "1x058",
+              "horse": "ROULETTE KING",
+              "barrier": 12,
+              "trainer": "T ROGERS",
+              "jockey": "L CARTWRIGHT",
+              "weight_kg": 61,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "21141",
+              "horse": "AFTERMATH",
+              "barrier": 2,
+              "trainer": "P PREUSKER",
+              "jockey": "L J MEECH",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "66250",
+              "horse": "GRAND PIERRO",
+              "barrier": 6,
+              "trainer": "J WARREN",
+              "jockey": "Z SPAIN",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "5x126",
+              "horse": "FIORENOT",
+              "barrier": 9,
+              "trainer": "T DABERNIG",
+              "jockey": "M DEE",
+              "weight_kg": 59.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "19562",
+              "horse": "PRINCE ERIC",
+              "barrier": 18,
+              "trainer": "A ALEXANDER",
+              "jockey": "C WILLIAMS",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "87317",
+              "horse": "BULLETS HIGH",
+              "barrier": 9,
+              "trainer": "K BOURKE",
+              "jockey": "R HOUSTON",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "5x022",
+              "horse": "FOUJITA SAN",
+              "barrier": 15,
+              "trainer": "S JACKSON",
+              "jockey": "H COFFEY",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "21131",
+              "horse": "YAUSON",
+              "barrier": 14,
+              "trainer": "G WATERHOUSE & A BOTT",
+              "jockey": "J CHILDS",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "6x721",
+              "horse": "BREATHLESS SPIRIT",
+              "barrier": 5,
+              "trainer": "A ALEXANDER",
+              "jockey": "B EGAN",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "98x87",
+              "horse": "WEALDSTONE",
+              "barrier": 10,
+              "trainer": "C BROWN",
+              "jockey": "J MCNEIL",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "347x1",
+              "horse": "CHIRINGITA",
+              "barrier": 13,
+              "trainer": "M PRICE & M KENT JNR",
+              "jockey": "B MERTENS",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "10x23",
+              "horse": "GENEVA",
+              "barrier": 11,
+              "trainer": "M PRICE & M KENT JNR",
+              "jockey": "L NEINDORF",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "100x9",
+              "horse": "SILVASISTA",
+              "barrier": 2,
+              "trainer": "T & C MCEVOY",
+              "jockey": "L CURRIE",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 16,
+              "form": "22281",
+              "horse": "JENNI MULTABELLA",
+              "barrier": 8,
+              "trainer": "C MAHER",
+              "jockey": "J JOHNSTONE",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 17,
+              "form": "00x64",
+              "horse": "JACKKNIFE",
+              "barrier": 1,
+              "trainer": "C MAHER",
+              "jockey": "D BATES",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 18,
+              "form": "x0950",
+              "horse": "NAVY KING",
+              "barrier": 16,
+              "trainer": "S WILDE",
+              "jockey": "D W STACKHOUSE",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 19,
+              "form": "28128",
+              "horse": "DRAGOON",
+              "barrier": 7,
+              "trainer": "G EURELL",
+              "jockey": "",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 20,
+              "form": "80556",
+              "horse": "MY BROTHERS KEEPER",
+              "barrier": 3,
+              "trainer": "S BROWN",
+              "jockey": "N DANIELS",
+              "weight_kg": 54.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 9,
+          "title": "OPEN Sportsbet Ballarat Cup",
+          "distance_m": 2000,
+          "time": "17:05",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "1x8x6",
+              "horse": "AUGUSTUS",
+              "barrier": 7,
+              "trainer": "C MAHER",
+              "jockey": "T STOCKDALE",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "601x4",
+              "horse": "RELENTLESS VOYAGER",
+              "barrier": 10,
+              "trainer": "C MAHER",
+              "jockey": "C WILLIAMS",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "00426",
+              "horse": "BERKELEY SQUARE",
+              "barrier": 16,
+              "trainer": "D O'SULLIVAN",
+              "jockey": "L NOLEN",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "95718",
+              "horse": "TRAVOLTA",
+              "barrier": 15,
+              "trainer": "C WALLER",
+              "jockey": "J MCNEIL",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "5x704",
+              "horse": "BIANCO VILANO",
+              "barrier": 12,
+              "trainer": "R T STUBBS",
+              "jockey": "J MOTT",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "170x3",
+              "horse": "REVELARE",
+              "barrier": 1,
+              "trainer": "R HICKMOTT",
+              "jockey": "R J HURDLE",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "06034",
+              "horse": "TORRANZINO",
+              "barrier": 5,
+              "trainer": "P PREUSKER",
+              "jockey": "B EGAN",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "x3880",
+              "horse": "DEAKIN",
+              "barrier": 11,
+              "trainer": "P & T STOKES",
+              "jockey": "L NEINDORF",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "38824",
+              "horse": "TOO DARN DISCREET",
+              "barrier": 2,
+              "trainer": "D O'SULLIVAN",
+              "jockey": "D BATES",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "x3184",
+              "horse": "WYMARK",
+              "barrier": 4,
+              "trainer": "G BEDGGOOD",
+              "jockey": "J STANLEY",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "08551",
+              "horse": "JENNI'S MEADOW",
+              "barrier": 13,
+              "trainer": "C MAHER",
+              "jockey": "J JOHNSTONE",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "9x739",
+              "horse": "MILITARY ACADEMY",
+              "barrier": 6,
+              "trainer": "JANE CHAPPLE-HYAM",
+              "jockey": "C NEWITT",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "440x3",
+              "horse": "QUIETNESS",
+              "barrier": 8,
+              "trainer": "S RYAN",
+              "jockey": "M DEE",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "0x992",
+              "horse": "SAGANTI",
+              "barrier": 17,
+              "trainer": "S JACKSON",
+              "jockey": "H COFFEY",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "14x07",
+              "horse": "SINGLE CHOICE",
+              "barrier": 14,
+              "trainer": "M CUMANI",
+              "jockey": "L CARTWRIGHT",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 16,
+              "form": "36320",
+              "horse": "TEMPESTI",
+              "barrier": 18,
+              "trainer": "G BEDGGOOD",
+              "jockey": "D W STACKHOUSE",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 17,
+              "form": "05310",
+              "horse": "VIRTUOUS CIRCLE",
+              "barrier": 16,
+              "trainer": "L HOWLEY",
+              "jockey": "A KELLY",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 18,
+              "form": "21141",
+              "horse": "AFTERMATH",
+              "barrier": 9,
+              "trainer": "P PREUSKER",
+              "jockey": "L J MEECH",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 19,
+              "form": "80556",
+              "horse": "MY BROTHERS KEEPER",
+              "barrier": 3,
+              "trainer": "S BROWN",
+              "jockey": "",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 20,
+              "form": "03067",
+              "horse": "MALE MODEL",
+              "barrier": 17,
+              "trainer": "J THOM",
+              "jockey": "D YENDALL",
+              "weight_kg": 54,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 10,
+          "title": "BM84 Manhari Handicap",
+          "distance_m": 1400,
+          "time": "17:40",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "6128x",
+              "horse": "THE WESTERN FRONT",
+              "barrier": 9,
+              "trainer": "B, W & JD HAYES",
+              "jockey": "N DANIELS",
+              "weight_kg": 62.5,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "78x04",
+              "horse": "BUSTLING",
+              "barrier": 8,
+              "trainer": "M PRICE & M KENT JNR",
+              "jockey": "C WILLIAMS",
+              "weight_kg": 61.5,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "5x09x",
+              "horse": "DASHING DUCHESS",
+              "barrier": 4,
+              "trainer": "S WILDE",
+              "jockey": "R HOUSTON",
+              "weight_kg": 61.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "548x2",
+              "horse": "GRID GIRL",
+              "barrier": 12,
+              "trainer": "B, W & JD HAYES",
+              "jockey": "J RADLEY",
+              "weight_kg": 61,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "3x438",
+              "horse": "KEEP YOUR COOL",
+              "barrier": 3,
+              "trainer": "C MAHER",
+              "jockey": "L CARTWRIGHT",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "x981x",
+              "horse": "LE ZEBRA",
+              "barrier": 6,
+              "trainer": "E & D BROWNE",
+              "jockey": "B RAWILLER",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "x2616",
+              "horse": "PORTER",
+              "barrier": 5,
+              "trainer": "D O'BRIEN",
+              "jockey": "J CHILDS",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "72362",
+              "horse": "HE'LL RIP",
+              "barrier": 1,
+              "trainer": "L & T CORSTENS & W LARKIN",
+              "jockey": "H DURNAN",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "x3054",
+              "horse": "FERIVIA",
+              "barrier": 13,
+              "trainer": "P & T STOKES",
+              "jockey": "L NEINDORF",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "346x6",
+              "horse": "MARACOURT",
+              "barrier": 2,
+              "trainer": "M HICKMOTT",
+              "jockey": "C NEWITT",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "15x40",
+              "horse": "EVERAIN",
+              "barrier": 4,
+              "trainer": "A & S FREEDMAN",
+              "jockey": "J MOTT",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "52222",
+              "horse": "SHADY THINKER",
+              "barrier": 13,
+              "trainer": "A BAIN & N TAYLOR",
+              "jockey": "J STANLEY",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "x097x",
+              "horse": "CURRAWOOD",
+              "barrier": 7,
+              "trainer": "G BEDGGOOD",
+              "jockey": "D BATES",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "737x6",
+              "horse": "MOMETZ",
+              "barrier": 2,
+              "trainer": "P MOODY & K COLEMAN",
+              "jockey": "L NOLEN",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "6647x",
+              "horse": "FIRST ENCOUNTER",
+              "barrier": 10,
+              "trainer": "A LEEK",
+              "jockey": "D W STACKHOUSE",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 16,
+              "form": "168x1",
+              "horse": "CARDI BEE",
+              "barrier": 11,
+              "trainer": "C MAHER",
+              "jockey": "J JOHNSTONE",
+              "weight_kg": 54,
+              "odds": "-"
+            }
+          ]
+        }
+      ]
     },
     {
       "meeting": "ROSEHILL",
       "source_url": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/rosehill/2026-12-05/race-fields",
-      "race_count": 0,
-      "runner_count": 0,
-      "races": []
+      "race_count": 10,
+      "runner_count": 121,
+      "races": [
+        {
+          "race": 1,
+          "title": "3U BM72 MIDWAY HANDICAP",
+          "distance_m": 1500,
+          "time": "12:35",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "950x5",
+              "horse": "OCEANFRONT",
+              "barrier": 7,
+              "trainer": "N DILMI",
+              "jockey": "S CLIPPERTON",
+              "weight_kg": 61,
+              "odds": "$21"
+            },
+            {
+              "tab": 2,
+              "form": "19x71",
+              "horse": "PERFECT PICTURE",
+              "barrier": 15,
+              "trainer": "J P THOMPSON",
+              "jockey": "K MCEVOY",
+              "weight_kg": 60,
+              "odds": "$12"
+            },
+            {
+              "tab": 3,
+              "form": "x8144",
+              "horse": "SPACEBALLS",
+              "barrier": 5,
+              "trainer": "J DEAMER",
+              "jockey": "Z LLOYD",
+              "weight_kg": 59,
+              "odds": "$4.2"
+            },
+            {
+              "tab": 4,
+              "form": "x4189",
+              "horse": "CALTSAR",
+              "barrier": 12,
+              "trainer": "N DOYLE",
+              "jockey": "",
+              "weight_kg": 59,
+              "odds": "$81"
+            },
+            {
+              "tab": 5,
+              "form": "x8776",
+              "horse": "MORNINGTON PIER",
+              "barrier": 2,
+              "trainer": "N DOYLE",
+              "jockey": "T SHERRY",
+              "weight_kg": 59,
+              "odds": "$26"
+            },
+            {
+              "tab": 6,
+              "form": "90262",
+              "horse": "HELLFIRE EXPRESS",
+              "barrier": 6,
+              "trainer": "N DOYLE",
+              "jockey": "C SCHOFIELD",
+              "weight_kg": 58.5,
+              "odds": "$8.5"
+            },
+            {
+              "tab": 7,
+              "form": "09678",
+              "horse": "ZENMASTER",
+              "barrier": 9,
+              "trainer": "C CARMODY",
+              "jockey": "",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "27813",
+              "horse": "NORTHERN EYES",
+              "barrier": 14,
+              "trainer": "K WAUGH",
+              "jockey": "T SCHILLER",
+              "weight_kg": 58,
+              "odds": "$26"
+            },
+            {
+              "tab": 9,
+              "form": "4x701",
+              "horse": "CHANGE MY ADDRESS",
+              "barrier": 11,
+              "trainer": "J SARGENT",
+              "jockey": "J MCDONALD",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "x6934",
+              "horse": "COSMIC AVENGER",
+              "barrier": 9,
+              "trainer": "J SARGENT",
+              "jockey": "A COLLETT",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "500x0",
+              "horse": "PLEASURE ARTIST",
+              "barrier": 8,
+              "trainer": "R & W FREEDMAN",
+              "jockey": "S GRIMA",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "4x473",
+              "horse": "SHOTGUN BELLA",
+              "barrier": 1,
+              "trainer": "N DOYLE",
+              "jockey": "T CLARK",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "21413",
+              "horse": "SHOWMARA",
+              "barrier": 13,
+              "trainer": "A LEMARIE",
+              "jockey": "",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "35x86",
+              "horse": "WILD THOUGHTS",
+              "barrier": 10,
+              "trainer": "K PARKER",
+              "jockey": "A ADKINS",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "9x623",
+              "horse": "PENTAGON",
+              "barrier": 3,
+              "trainer": "M & M CONNERS",
+              "jockey": "S LLEWELLYN",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 16,
+              "form": "151x5",
+              "horse": "EMERALD HILLS",
+              "barrier": 15,
+              "trainer": "N DILMI",
+              "jockey": "",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 17,
+              "form": "84365",
+              "horse": "KINGSTON CHARM",
+              "barrier": 4,
+              "trainer": "J P THOMPSON",
+              "jockey": "R JONES",
+              "weight_kg": 53.5,
+              "odds": "-"
+            },
+            {
+              "tab": 18,
+              "form": "66244",
+              "horse": "MASTER RILEY",
+              "barrier": 13,
+              "trainer": "T BATEUP",
+              "jockey": "MS C KEATINGS",
+              "weight_kg": 52.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 2,
+          "title": "3U CL3 TAB HIGHWAY HANDICAP",
+          "distance_m": 1500,
+          "time": "13:10",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "275x2",
+              "horse": "SOUTHERLY BUSTER",
+              "barrier": 5,
+              "trainer": "S SINGLETON",
+              "jockey": "A ROPER",
+              "weight_kg": 60.5,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "5x350",
+              "horse": "OLYMPIAN",
+              "barrier": 1,
+              "trainer": "P MESSARA & L GAVRANICH",
+              "jockey": "M FITZGERALD",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "x7125",
+              "horse": "SHREDDED",
+              "barrier": 13,
+              "trainer": "M DUNN",
+              "jockey": "B NOCK",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "308x5",
+              "horse": "SAMURAI",
+              "barrier": 20,
+              "trainer": "B & G CAVANOUGH",
+              "jockey": "Z LLOYD",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "00x12",
+              "horse": "SANTATIME",
+              "barrier": 11,
+              "trainer": "G MILLIGAN",
+              "jockey": "Z WADICK",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "2114",
+              "horse": "IMELDA",
+              "barrier": 18,
+              "trainer": "P MESSARA & L GAVRANICH",
+              "jockey": "C SCHOFIELD",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "70x52",
+              "horse": "SHORTCUT",
+              "barrier": 19,
+              "trainer": "M DUNN",
+              "jockey": "J MCDONALD",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "471x1",
+              "horse": "FALSTAFFIAN",
+              "barrier": 22,
+              "trainer": "J CLEARY",
+              "jockey": "M FITZGERALD",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "640x7",
+              "horse": "XCESSIVE FORCE",
+              "barrier": 3,
+              "trainer": "D SEIB",
+              "jockey": "K MCEVOY",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "x4711",
+              "horse": "SMART SCUD",
+              "barrier": 4,
+              "trainer": "R NORTHAM",
+              "jockey": "S GRIMA",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "x3511",
+              "horse": "CHIEF OF STAFF",
+              "barrier": 19,
+              "trainer": "M DUNN",
+              "jockey": "T SHERRY",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "32484",
+              "horse": "STORMBRINGER",
+              "barrier": 15,
+              "trainer": "M TRAVERS",
+              "jockey": "S LLEWELLYN",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "7x111",
+              "horse": "BURNING AMBITION",
+              "barrier": 16,
+              "trainer": "C MARTIN",
+              "jockey": "S LLEWELLYN",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "26029",
+              "horse": "WHATELEY",
+              "barrier": 14,
+              "trainer": "T HOWLETT",
+              "jockey": "A ADKINS",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "067x4",
+              "horse": "SAINTLY SANDS",
+              "barrier": 10,
+              "trainer": "R NORTHAM",
+              "jockey": "R JONES",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 16,
+              "form": "175x7",
+              "horse": "ZIGGY ROSE",
+              "barrier": 9,
+              "trainer": "D SEIB",
+              "jockey": "L BEUZELIN",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 17,
+              "form": "24x41",
+              "horse": "OVERZONE",
+              "barrier": 7,
+              "trainer": "W WILKES",
+              "jockey": "MS C KEATINGS",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 18,
+              "form": "x2115",
+              "horse": "CRIME OF PASSION",
+              "barrier": 12,
+              "trainer": "B & G CAVANOUGH",
+              "jockey": "A COLLETT",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 19,
+              "form": "98x03",
+              "horse": "RELEASE POINT",
+              "barrier": 16,
+              "trainer": "R NORTHAM",
+              "jockey": "",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 20,
+              "form": "12151",
+              "horse": "RIVERBEND GOLD",
+              "barrier": 17,
+              "trainer": "S BLOOMFIELD",
+              "jockey": "T SCHILLER",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 21,
+              "form": "x5012",
+              "horse": "TWIN GIFT",
+              "barrier": 17,
+              "trainer": "B DRAPER",
+              "jockey": "",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 22,
+              "form": "0x5l1",
+              "horse": "INYUN",
+              "barrier": 2,
+              "trainer": "D MIRFIN",
+              "jockey": "J STIFF",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 23,
+              "form": "587x6",
+              "horse": "FAIZA STAR",
+              "barrier": 6,
+              "trainer": "D TREACY",
+              "jockey": "MS K ADAMS",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 24,
+              "form": "46x25",
+              "horse": "ARISTOCRAT",
+              "barrier": 8,
+              "trainer": "M KELLEY",
+              "jockey": "",
+              "weight_kg": 56.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 3,
+          "title": "3 BM72 TREESERVE HANDICAP",
+          "distance_m": 1200,
+          "time": "13:45",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "15x11",
+              "horse": "PRIORY PARK",
+              "barrier": 3,
+              "trainer": "A & R ARCHIBALD",
+              "jockey": "J MCDONALD",
+              "weight_kg": 59.5,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "x4331",
+              "horse": "PORTICO",
+              "barrier": 2,
+              "trainer": "M FREEDMAN",
+              "jockey": "T CLARK",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "12x12",
+              "horse": "SCURO STAR",
+              "barrier": 4,
+              "trainer": "P SNOWDEN",
+              "jockey": "T SHERRY",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "022x1",
+              "horse": "DR HOOK",
+              "barrier": 6,
+              "trainer": "B & G CAVANOUGH",
+              "jockey": "Z LLOYD",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "6x261",
+              "horse": "RESONANT",
+              "barrier": 7,
+              "trainer": "B, W & JD HAYES",
+              "jockey": "T SCHILLER",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "34x21",
+              "horse": "EXTREMELY CHIC",
+              "barrier": 1,
+              "trainer": "C WALLER",
+              "jockey": "K MCEVOY",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "51",
+              "horse": "ALPHA SORT",
+              "barrier": 7,
+              "trainer": "R & L PRICE",
+              "jockey": "A COLLETT",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "4x411",
+              "horse": "WILD COURAGE",
+              "barrier": 5,
+              "trainer": "C MAHER",
+              "jockey": "M FITZGERALD",
+              "weight_kg": 53.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 4,
+          "title": "4U BM78 VALE NEVILLE BEGG OAM HANDICAP",
+          "distance_m": 2000,
+          "time": "14:20",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "2667x",
+              "horse": "BLACK RUN",
+              "barrier": 3,
+              "trainer": "A & R ARCHIBALD",
+              "jockey": "S LLEWELLYN",
+              "weight_kg": 63.5,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "12221",
+              "horse": "DONATELLO",
+              "barrier": 4,
+              "trainer": "C WALLER",
+              "jockey": "S GRIMA",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "94281",
+              "horse": "SHE MOVES TOO",
+              "barrier": 1,
+              "trainer": "C WALLER",
+              "jockey": "J MCDONALD",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "07x02",
+              "horse": "STYLEBENDER",
+              "barrier": 7,
+              "trainer": "K BUCHANAN",
+              "jockey": "M FITZGERALD",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "00x64",
+              "horse": "JACKKNIFE",
+              "barrier": 2,
+              "trainer": "C MAHER",
+              "jockey": "T CLARK",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "x2313",
+              "horse": "KOOLIBAH",
+              "barrier": 2,
+              "trainer": "C WALLER",
+              "jockey": "Z LLOYD",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "09678",
+              "horse": "ZENMASTER",
+              "barrier": 5,
+              "trainer": "C CARMODY",
+              "jockey": "A ROPER",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "1x223",
+              "horse": "HUMANITY",
+              "barrier": 1,
+              "trainer": "N DILMI",
+              "jockey": "",
+              "weight_kg": 54,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 5,
+          "title": "34 BM72 VINNIE @ YARRAMAN PARK HANDICAP",
+          "distance_m": 1800,
+          "time": "14:55",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "94281",
+              "horse": "SHE MOVES TOO",
+              "barrier": 10,
+              "trainer": "C WALLER",
+              "jockey": "S CLIPPERTON",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "35531",
+              "horse": "AZARAX",
+              "barrier": 1,
+              "trainer": "J O'SHEA & T CHARLTON",
+              "jockey": "A ROPER",
+              "weight_kg": 59.5,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "904x3",
+              "horse": "LUNAMAN",
+              "barrier": 6,
+              "trainer": "C MAHER",
+              "jockey": "Z LLOYD",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "44161",
+              "horse": "PECCAVI",
+              "barrier": 8,
+              "trainer": "C WALLER",
+              "jockey": "T CLARK",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "52x44",
+              "horse": "STEALTHFIRE",
+              "barrier": 5,
+              "trainer": "C WALLER",
+              "jockey": "J MCDONALD",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "52371",
+              "horse": "SPREAD THE LOVE",
+              "barrier": 4,
+              "trainer": "D SEIB",
+              "jockey": "A COLLETT",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "344x5",
+              "horse": "SUNSPRITE",
+              "barrier": 8,
+              "trainer": "A & R ARCHIBALD",
+              "jockey": "K MCEVOY",
+              "weight_kg": 53.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "x3712",
+              "horse": "QUARTERBACK",
+              "barrier": 2,
+              "trainer": "C WALLER",
+              "jockey": "T SCHILLER",
+              "weight_kg": 53.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "x2712",
+              "horse": "KOIBITO",
+              "barrier": 7,
+              "trainer": "G WATERHOUSE & A BOTT",
+              "jockey": "L BEUZELIN",
+              "weight_kg": 53,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "12377",
+              "horse": "ALADDIN'S GIRL",
+              "barrier": 3,
+              "trainer": "C WALLER",
+              "jockey": "S GRIMA",
+              "weight_kg": 52,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 6,
+          "title": "3UFM BM78 FIRST SHINZO YEARLINGS 2027 HANDICAP",
+          "distance_m": 1300,
+          "time": "15:30",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "x1851",
+              "horse": "ERTIJAAJ",
+              "barrier": 7,
+              "trainer": "C WALLER",
+              "jockey": "S GRIMA",
+              "weight_kg": 61.5,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "714x5",
+              "horse": "MISS BUSSLINGER",
+              "barrier": 9,
+              "trainer": "K LEES",
+              "jockey": "J MCDONALD",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "x2432",
+              "horse": "METALLIC CAT",
+              "barrier": 4,
+              "trainer": "G WATERHOUSE & A BOTT",
+              "jockey": "T CLARK",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "x8144",
+              "horse": "SPACEBALLS",
+              "barrier": 10,
+              "trainer": "J DEAMER",
+              "jockey": "C SCHOFIELD",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "x314x",
+              "horse": "BELLA CORAZON",
+              "barrier": 5,
+              "trainer": "A & R ARCHIBALD",
+              "jockey": "M FITZGERALD",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "x5341",
+              "horse": "REFLECT",
+              "barrier": 8,
+              "trainer": "J PRIDE",
+              "jockey": "A ADKINS",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "01028",
+              "horse": "ROSE AYE",
+              "barrier": 2,
+              "trainer": "M DALE",
+              "jockey": "MS C KEATINGS",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "526x4",
+              "horse": "SEQUISTA",
+              "barrier": 3,
+              "trainer": "G RYAN & S ALEXIOU",
+              "jockey": "T SHERRY",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "2449x",
+              "horse": "SUPER NUI",
+              "barrier": 6,
+              "trainer": "R QUINTON",
+              "jockey": "S CLIPPERTON",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "38221",
+              "horse": "ATHENA'S TREASURE",
+              "barrier": 1,
+              "trainer": "T HOWLETT",
+              "jockey": "A COLLETT",
+              "weight_kg": 54.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 7,
+          "title": "34 BM72 KIA ORA STUD YOU READ THAT RIGHT HANDICAP",
+          "distance_m": 1500,
+          "time": "16:05",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "3640x",
+              "horse": "SOUTHERN PRINCE",
+              "barrier": 5,
+              "trainer": "A & R ARCHIBALD",
+              "jockey": "B NOCK",
+              "weight_kg": 61,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "11425",
+              "horse": "PIERRO LAD",
+              "barrier": 9,
+              "trainer": "C MAHER",
+              "jockey": "C SCHOFIELD",
+              "weight_kg": 60,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "51x21",
+              "horse": "JAGUAR PAW",
+              "barrier": 6,
+              "trainer": "M SMITH",
+              "jockey": "Z LLOYD",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "537x1",
+              "horse": "HUSH HUSH",
+              "barrier": 4,
+              "trainer": "C MAHER",
+              "jockey": "M FITZGERALD",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "43513",
+              "horse": "VIVA MAURICIO",
+              "barrier": 3,
+              "trainer": "C WALLER",
+              "jockey": "J MCDONALD",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "x3822",
+              "horse": "LIVE",
+              "barrier": 8,
+              "trainer": "P SNOWDEN",
+              "jockey": "T SCHILLER",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "41",
+              "horse": "ARANTU",
+              "barrier": 1,
+              "trainer": "J DEAMER",
+              "jockey": "T CLARK",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "11",
+              "horse": "FOUR INTHE MORNING",
+              "barrier": 7,
+              "trainer": "B & G CAVANOUGH",
+              "jockey": "A COLLETT",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "1x064",
+              "horse": "ELSTEAD",
+              "barrier": 2,
+              "trainer": "C WALLER",
+              "jockey": "S GRIMA",
+              "weight_kg": 52,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 8,
+          "title": "3U BM94 ALM ON-PREMISE HANDICAP",
+          "distance_m": 1400,
+          "time": "16:45",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "0x372",
+              "horse": "KERGUELEN",
+              "barrier": 7,
+              "trainer": "J PRIDE",
+              "jockey": "C SCHOFIELD",
+              "weight_kg": 60.5,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "240x0",
+              "horse": "WHINCHAT",
+              "barrier": 2,
+              "trainer": "D PFIEFFER",
+              "jockey": "T SCHILLER",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "x9054",
+              "horse": "PALMETTO",
+              "barrier": 5,
+              "trainer": "J SARGENT",
+              "jockey": "MS C KEATINGS",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "15864",
+              "horse": "JUST PARTY",
+              "barrier": 4,
+              "trainer": "G RYAN & S ALEXIOU",
+              "jockey": "K MCEVOY",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "66666",
+              "horse": "DARK GLITTER",
+              "barrier": 1,
+              "trainer": "M GESTEL",
+              "jockey": "A ROPER",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "6x312",
+              "horse": "MAN OF WORTH",
+              "barrier": 3,
+              "trainer": "C WALLER",
+              "jockey": "J MCDONALD",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "0x902",
+              "horse": "WELL TIMED",
+              "barrier": 6,
+              "trainer": "K PARKER",
+              "jockey": "A ADKINS",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "1184x",
+              "horse": "EMIRATE",
+              "barrier": 9,
+              "trainer": "C WALLER",
+              "jockey": "Z LLOYD",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "42x20",
+              "horse": "HILLIER",
+              "barrier": 8,
+              "trainer": "A & R ARCHIBALD",
+              "jockey": "B NOCK",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "8431x",
+              "horse": "SLY BOOTS",
+              "barrier": 10,
+              "trainer": "G WATERHOUSE & A BOTT",
+              "jockey": "T CLARK",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "x1851",
+              "horse": "ERTIJAAJ",
+              "barrier": 6,
+              "trainer": "C WALLER",
+              "jockey": "S GRIMA",
+              "weight_kg": 52,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 9,
+          "title": "3U BM88 SCHWEPPES HANDICAP",
+          "distance_m": 1100,
+          "time": "17:20",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "547x9",
+              "horse": "MAJOR SHARE",
+              "barrier": 4,
+              "trainer": "A CHAMBERS",
+              "jockey": "T P MADDEN",
+              "weight_kg": 61.5,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "11x41",
+              "horse": "COMPENSATION",
+              "barrier": 3,
+              "trainer": "B BAKER",
+              "jockey": "J MCDONALD",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "2733x",
+              "horse": "MIDNIGHT OPAL",
+              "barrier": 8,
+              "trainer": "N DOYLE",
+              "jockey": "K MCEVOY",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "x9560",
+              "horse": "STORM THE RAMPARTS",
+              "barrier": 5,
+              "trainer": "W SEELIN",
+              "jockey": "S LLEWELLYN",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "2418x",
+              "horse": "BIG RED TEQUILA",
+              "barrier": 9,
+              "trainer": "J PRIDE",
+              "jockey": "A ADKINS",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "120x3",
+              "horse": "HEZDARNHOTTOO",
+              "barrier": 7,
+              "trainer": "B BAKER",
+              "jockey": "S CLIPPERTON",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "212x3",
+              "horse": "BENEVAC",
+              "barrier": 6,
+              "trainer": "C MAHER",
+              "jockey": "Z LLOYD",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "6x225",
+              "horse": "LULUMON",
+              "barrier": 10,
+              "trainer": "J COYLE",
+              "jockey": "T SCHILLER",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "0x311",
+              "horse": "PRIDE TO FOLLOW",
+              "barrier": 2,
+              "trainer": "B & G CAVANOUGH",
+              "jockey": "B NOCK",
+              "weight_kg": 53.5,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "x210x",
+              "horse": "SPICY MISS",
+              "barrier": 1,
+              "trainer": "C MAHER",
+              "jockey": "T CLARK",
+              "weight_kg": 53,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "50x33",
+              "horse": "CREPE MYRTLE",
+              "barrier": 1,
+              "trainer": "J PRIDE",
+              "jockey": "S GRIMA",
+              "weight_kg": 52.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 10,
+          "title": "3UCG BM78 TAB HANDICAP",
+          "distance_m": 1300,
+          "time": "17:55",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "x4059",
+              "horse": "IL PASSERO",
+              "barrier": 9,
+              "trainer": "R LITT",
+              "jockey": "C SCHOFIELD",
+              "weight_kg": 60.5,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "400x1",
+              "horse": "DUVANA",
+              "barrier": 1,
+              "trainer": "N DOYLE",
+              "jockey": "S LLEWELLYN",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "170x0",
+              "horse": "HIGH BLUE SEA",
+              "barrier": 5,
+              "trainer": "G RYAN & S ALEXIOU",
+              "jockey": "A ADKINS",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "221x1",
+              "horse": "SOCIABLE",
+              "barrier": 7,
+              "trainer": "C MAHER",
+              "jockey": "Z LLOYD",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "530x7",
+              "horse": "SEVEN'S",
+              "barrier": 8,
+              "trainer": "A & R ARCHIBALD",
+              "jockey": "B NOCK",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "13621",
+              "horse": "SHELSTEIN",
+              "barrier": 12,
+              "trainer": "A & R ARCHIBALD",
+              "jockey": "",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "3111x",
+              "horse": "FUNSHOW",
+              "barrier": 8,
+              "trainer": "N DOYLE",
+              "jockey": "T CLARK",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "27451",
+              "horse": "MONTE VEEBEE",
+              "barrier": 3,
+              "trainer": "R & L PRICE",
+              "jockey": "M FITZGERALD",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "5x623",
+              "horse": "NITRO",
+              "barrier": 6,
+              "trainer": "P SNOWDEN",
+              "jockey": "J MCDONALD",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "0x410",
+              "horse": "COMMON GOAL",
+              "barrier": 4,
+              "trainer": "J IBLE",
+              "jockey": "MS C KEATINGS",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "179x1",
+              "horse": "MENTHON",
+              "barrier": 10,
+              "trainer": "C WALLER",
+              "jockey": "S GRIMA",
+              "weight_kg": 53.5,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "05956",
+              "horse": "ATMOSPHERIC ROCK",
+              "barrier": 2,
+              "trainer": "D J WILLIAMS",
+              "jockey": "R JONES",
+              "weight_kg": 52,
+              "odds": "-"
+            }
+          ]
+        }
+      ]
     },
     {
       "meeting": "DOOMBEN",
       "source_url": "https://www.racingandsports.com.au/form-guide/thoroughbred/australia/doomben/2026-12-05/race-fields",
-      "race_count": 0,
-      "runner_count": 0,
-      "races": []
+      "race_count": 10,
+      "runner_count": 154,
+      "races": [
+        {
+          "race": 1,
+          "title": "BM90 MAGIC MILLIONS BENCHMARK 90 Handicap",
+          "distance_m": 2020,
+          "time": "12:18",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "x6064",
+              "horse": "OUR ANCHORAGE",
+              "barrier": 11,
+              "trainer": "C MAHER",
+              "jockey": "B THOMPSON",
+              "weight_kg": 61,
+              "odds": "$13"
+            },
+            {
+              "tab": 2,
+              "form": "47525",
+              "horse": "YET HE MOVES",
+              "barrier": 12,
+              "trainer": "C WALLER",
+              "jockey": "T MARSHALL",
+              "weight_kg": 60,
+              "odds": "$19"
+            },
+            {
+              "tab": 3,
+              "form": "0x507",
+              "horse": "DON DIEGO DE VEGA",
+              "barrier": 3,
+              "trainer": "A & R ARCHIBALD",
+              "jockey": "D GIBBONS",
+              "weight_kg": 59,
+              "odds": "$21"
+            },
+            {
+              "tab": 4,
+              "form": "x0436",
+              "horse": "DEMON DARB",
+              "barrier": 8,
+              "trainer": "R HEATHCOTE",
+              "jockey": "J R COLLETT",
+              "weight_kg": 58.5,
+              "odds": "$8"
+            },
+            {
+              "tab": 5,
+              "form": "17788",
+              "horse": "NOBLE CONQUEROR",
+              "barrier": 6,
+              "trainer": "C WALLER",
+              "jockey": "K WILSON-TAYLOR",
+              "weight_kg": 57,
+              "odds": "$41"
+            },
+            {
+              "tab": 6,
+              "form": "68754",
+              "horse": "PRINCE LEVI",
+              "barrier": 10,
+              "trainer": "W KROPP",
+              "jockey": "M HARLEY",
+              "weight_kg": 56,
+              "odds": "$6"
+            },
+            {
+              "tab": 7,
+              "form": "x1105",
+              "horse": "LIBERTY PARK",
+              "barrier": 4,
+              "trainer": "C WALLER",
+              "jockey": "A MALLYON",
+              "weight_kg": 55,
+              "odds": "$9"
+            },
+            {
+              "tab": 8,
+              "form": "60421",
+              "horse": "FIORSUM FRED",
+              "barrier": 5,
+              "trainer": "E COLLINS",
+              "jockey": "D MOOR",
+              "weight_kg": 54,
+              "odds": "$16"
+            },
+            {
+              "tab": 9,
+              "form": "43123",
+              "horse": "AWAYGOESTHEBUNNY",
+              "barrier": 7,
+              "trainer": "D MCCOLM",
+              "jockey": "C GRAHAM",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "11338",
+              "horse": "BECAMO",
+              "barrier": 1,
+              "trainer": "S DWYER",
+              "jockey": "A JONES",
+              "weight_kg": 52,
+              "odds": "$6"
+            },
+            {
+              "tab": 11,
+              "form": "22139",
+              "horse": "DEMARCAY",
+              "barrier": 9,
+              "trainer": "J DUNN",
+              "jockey": "T BROOKER",
+              "weight_kg": 52,
+              "odds": "$34"
+            },
+            {
+              "tab": 12,
+              "form": "40053",
+              "horse": "LUPINE",
+              "barrier": 7,
+              "trainer": "K CLARK-PEOPLES",
+              "jockey": "CODY COLLIS",
+              "weight_kg": 52,
+              "odds": "$41"
+            },
+            {
+              "tab": 13,
+              "form": "22124",
+              "horse": "TWISTED QUEEN",
+              "barrier": 2,
+              "trainer": "J BRUCE",
+              "jockey": "E LANG",
+              "weight_kg": 52,
+              "odds": "$2.8"
+            }
+          ]
+        },
+        {
+          "race": 2,
+          "title": "BM78 HKIR @ SHA TIN DEC 13 BENCHMARK 78 Handicap",
+          "distance_m": 1350,
+          "time": "12:53",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "00114",
+              "horse": "METAPHORICALLY",
+              "barrier": 7,
+              "trainer": "J DUNN",
+              "jockey": "C BAKER",
+              "weight_kg": 61,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "55652",
+              "horse": "POCKET FULL",
+              "barrier": 3,
+              "trainer": "S & B KENDRICK",
+              "jockey": "CODY COLLIS",
+              "weight_kg": 60.5,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "47385",
+              "horse": "HELL TO PAY",
+              "barrier": 15,
+              "trainer": "T GOLLAN",
+              "jockey": "D MOOR",
+              "weight_kg": 59.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "60274",
+              "horse": "MONEY TEAM",
+              "barrier": 2,
+              "trainer": "D PARSONS",
+              "jockey": "J NEWMAN",
+              "weight_kg": 59.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "35x52",
+              "horse": "GRAMMAR LAD",
+              "barrier": 12,
+              "trainer": "K SCHWEIDA",
+              "jockey": "K WILSON-TAYLOR",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "22540",
+              "horse": "TONNEOFGRIT",
+              "barrier": 14,
+              "trainer": "K CLARK-PEOPLES",
+              "jockey": "",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "58439",
+              "horse": "ESTRONDO",
+              "barrier": 5,
+              "trainer": "R HEATHCOTE",
+              "jockey": "M RODD",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "x3684",
+              "horse": "OUR MAGNUS",
+              "barrier": 8,
+              "trainer": "C & K GERAN",
+              "jockey": "G GERAN",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "01036",
+              "horse": "WORTHY ENUFF",
+              "barrier": 4,
+              "trainer": "M NOLAN",
+              "jockey": "R KING",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "x1411",
+              "horse": "ASTERN EFFORT",
+              "barrier": 14,
+              "trainer": "R LIPP",
+              "jockey": "A JONES",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "11266",
+              "horse": "CALL OUT",
+              "barrier": 15,
+              "trainer": "H FORSTER",
+              "jockey": "E LANG",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "7x151",
+              "horse": "DIVINE SOURCE",
+              "barrier": 1,
+              "trainer": "C & C MUNCE",
+              "jockey": "B THOMPSON",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "71377",
+              "horse": "SUPERALLOY",
+              "barrier": 10,
+              "trainer": "R LIPP",
+              "jockey": "C GRAHAM",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "3x945",
+              "horse": "SUPER DUCK",
+              "barrier": 6,
+              "trainer": "M HEMMINGS",
+              "jockey": "R THORBURN",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "6x447",
+              "horse": "YOSHINO",
+              "barrier": 13,
+              "trainer": "G HEINRICH & B RODGERS",
+              "jockey": "T MARSHALL",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 16,
+              "form": "9x163",
+              "horse": "CHAMPAGNE LANE",
+              "barrier": 11,
+              "trainer": "M HOYSTED",
+              "jockey": "D GIBBONS",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 17,
+              "form": "74362",
+              "horse": "GOOD LIEUTENANT",
+              "barrier": 9,
+              "trainer": "R WILLIAMS",
+              "jockey": "M PHILPOT",
+              "weight_kg": 54.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 3,
+          "title": "NMW XXXX COUNTRY STAMPEDE FINAL",
+          "distance_m": 1110,
+          "time": "13:28",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "31161",
+              "horse": "RED HOT LIZZIE",
+              "barrier": 20,
+              "trainer": "L MANZELMANN",
+              "jockey": "A HOLT",
+              "weight_kg": 63,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "0x211",
+              "horse": "REVOLT",
+              "barrier": 17,
+              "trainer": "J MORRIS",
+              "jockey": "K WILSON-TAYLOR",
+              "weight_kg": 61,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "x1151",
+              "horse": "MISSISSIPPI MORN",
+              "barrier": 4,
+              "trainer": "R WILLIAMS",
+              "jockey": "G SEMMENS",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "14154",
+              "horse": "SPIRIT MEISTER",
+              "barrier": 11,
+              "trainer": "R J MILLER",
+              "jockey": "M ABE",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "42331",
+              "horse": "ASTAPOR",
+              "barrier": 1,
+              "trainer": "R HAY",
+              "jockey": "L TILLEY",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "11x41",
+              "horse": "PENINSULA",
+              "barrier": 8,
+              "trainer": "R SIMPSON",
+              "jockey": "M RODD",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "32142",
+              "horse": "COCHRANE",
+              "barrier": 5,
+              "trainer": "L MANZELMANN",
+              "jockey": "R STEWART",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "12451",
+              "horse": "SAILOR'S RUM",
+              "barrier": 18,
+              "trainer": "A TAYLOR",
+              "jockey": "D MOOR",
+              "weight_kg": 53.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "12121",
+              "horse": "TRANSCELTIC",
+              "barrier": 14,
+              "trainer": "W PUGSLEY",
+              "jockey": "A JONES",
+              "weight_kg": 53.5,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "3x751",
+              "horse": "WARILLA GORILLA",
+              "barrier": 2,
+              "trainer": "N KEAL",
+              "jockey": "B THOMPSON",
+              "weight_kg": 53,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "61931",
+              "horse": "AIR WE GO",
+              "barrier": 7,
+              "trainer": "P WALLACE",
+              "jockey": "C GRAHAM",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "11181",
+              "horse": "BOOMROUX",
+              "barrier": 19,
+              "trainer": "T HALL",
+              "jockey": "Q KROGH",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "32234",
+              "horse": "I'M ZAC",
+              "barrier": 13,
+              "trainer": "H FORSTER",
+              "jockey": "T MARSHALL",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "89x26",
+              "horse": "READY AND MABEL",
+              "barrier": 10,
+              "trainer": "N HAHN",
+              "jockey": "T BROOKER",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "63121",
+              "horse": "DUSAN",
+              "barrier": 12,
+              "trainer": "J TAYLOR",
+              "jockey": "H RICHARDSON",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 16,
+              "form": "84122",
+              "horse": "MON PIERRE",
+              "barrier": 3,
+              "trainer": "ALISTAIR WEBB",
+              "jockey": "R DOLAN",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 17,
+              "form": "87862",
+              "horse": "KING JESTER",
+              "barrier": 15,
+              "trainer": "L MANZELMANN",
+              "jockey": "T FENLON",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 18,
+              "form": "48x42",
+              "horse": "ABLETT",
+              "barrier": 16,
+              "trainer": "R HAY",
+              "jockey": "",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 19,
+              "form": "31224",
+              "horse": "BORN FEARLESS",
+              "barrier": 6,
+              "trainer": "W BAKER",
+              "jockey": "",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 20,
+              "form": "13531",
+              "horse": "CONTEMPORARY",
+              "barrier": 9,
+              "trainer": "L MANZELMANN",
+              "jockey": "",
+              "weight_kg": 61.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 4,
+          "title": "3 OPEN CBT CITY TO SURF",
+          "distance_m": 1615,
+          "time": "14:03",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "9x112",
+              "horse": "KICKUP ROCKY",
+              "barrier": 3,
+              "trainer": "D FORSTER",
+              "jockey": "D MOOR",
+              "weight_kg": 61,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "60x77",
+              "horse": "SILKEN SALUTE",
+              "barrier": 6,
+              "trainer": "P SHAILER",
+              "jockey": "K WILSON-TAYLOR",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "9x954",
+              "horse": "MIGHTY SUCCESSFUL",
+              "barrier": 1,
+              "trainer": "W KING",
+              "jockey": "T FENLON",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "1x851",
+              "horse": "RULE THE NIGHT",
+              "barrier": 2,
+              "trainer": "M HOYSTED",
+              "jockey": "D GIBBONS",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "9x481",
+              "horse": "SPORT",
+              "barrier": 12,
+              "trainer": "J MORGAN",
+              "jockey": "R S OLIVERA",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "4x511",
+              "horse": "YOUR ATTITUDE",
+              "barrier": 9,
+              "trainer": "C WALLER",
+              "jockey": "A MALLYON",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "95x13",
+              "horse": "DANCING BY",
+              "barrier": 7,
+              "trainer": "A CAMPTON",
+              "jockey": "B THOMPSON",
+              "weight_kg": 53,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "1x064",
+              "horse": "ELSTEAD",
+              "barrier": 7,
+              "trainer": "C WALLER",
+              "jockey": "R KING",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "24",
+              "horse": "EQUINOX KING",
+              "barrier": 5,
+              "trainer": "J EDWARDS",
+              "jockey": "T MARSHALL",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "31",
+              "horse": "HOT'N'SMART",
+              "barrier": 1,
+              "trainer": "D VANDYKE",
+              "jockey": "A JONES",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "91",
+              "horse": "STAY SPENDING",
+              "barrier": 4,
+              "trainer": "M FREEDMAN",
+              "jockey": "R STEWART",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "80x68",
+              "horse": "THE AUTUMN AFFAIR",
+              "barrier": 8,
+              "trainer": "K SCHWEIDA",
+              "jockey": "C GRAHAM",
+              "weight_kg": 52,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 5,
+          "title": "NMW CENTURY POOLS COUNTRY CUPS CHALLENGE FINAL",
+          "distance_m": 1615,
+          "time": "14:38",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "72131",
+              "horse": "GRINZINGER KNIGHT",
+              "barrier": 3,
+              "trainer": "H RICHARDSON",
+              "jockey": "E LANG",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "29418",
+              "horse": "CHOIR BOY",
+              "barrier": 14,
+              "trainer": "J RYAN",
+              "jockey": "I FRY",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "20173",
+              "horse": "GREEN SHADOWS",
+              "barrier": 2,
+              "trainer": "T SCHOFIELD",
+              "jockey": "M RODD",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "19116",
+              "horse": "RAETIHI",
+              "barrier": 9,
+              "trainer": "L MANZELMANN",
+              "jockey": "T BROOKER",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "46x92",
+              "horse": "ACES UP",
+              "barrier": 3,
+              "trainer": "K AFFORD",
+              "jockey": "S TIERNEY",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "63261",
+              "horse": "DECIDUOUS",
+              "barrier": 8,
+              "trainer": "L BAKER",
+              "jockey": "R KING",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "58225",
+              "horse": "JUNE",
+              "barrier": 11,
+              "trainer": "R WILLIAMS",
+              "jockey": "G SEMMENS",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "21246",
+              "horse": "VILLADEN",
+              "barrier": 13,
+              "trainer": "R HAY",
+              "jockey": "L TILLEY",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "61814",
+              "horse": "CARDIOLOGIST",
+              "barrier": 5,
+              "trainer": "M KROPP",
+              "jockey": "D MOOR",
+              "weight_kg": 53.5,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "37621",
+              "horse": "LITTLE COINTREAU",
+              "barrier": 6,
+              "trainer": "C AUSTIN",
+              "jockey": "B THOMPSON",
+              "weight_kg": 53,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "88381",
+              "horse": "OUR MISSILE",
+              "barrier": 17,
+              "trainer": "L MANZELMANN",
+              "jockey": "T FENLON",
+              "weight_kg": 52.5,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "41545",
+              "horse": "THE EXTREME CAT",
+              "barrier": 16,
+              "trainer": "L MANZELMANN",
+              "jockey": "R STEWART",
+              "weight_kg": 52.5,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "84813",
+              "horse": "HYDE PARK",
+              "barrier": 18,
+              "trainer": "T BUTTON",
+              "jockey": "C GRAHAM",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "15154",
+              "horse": "PAPASITO",
+              "barrier": 20,
+              "trainer": "M SKILLINGTON",
+              "jockey": "N OLZARD",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "8x128",
+              "horse": "KORUTO",
+              "barrier": 4,
+              "trainer": "T DOUGALL",
+              "jockey": "A JONES",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 16,
+              "form": "13531",
+              "horse": "CONTEMPORARY",
+              "barrier": 1,
+              "trainer": "L MANZELMANN",
+              "jockey": "A HOLT",
+              "weight_kg": 61.5,
+              "odds": "-"
+            },
+            {
+              "tab": 17,
+              "form": "43292",
+              "horse": "TESTATOR SILENS",
+              "barrier": 10,
+              "trainer": "C AUSTIN",
+              "jockey": "J R COLLETT",
+              "weight_kg": 60.5,
+              "odds": "-"
+            },
+            {
+              "tab": 18,
+              "form": "74223",
+              "horse": "ACROPHOBIC",
+              "barrier": 7,
+              "trainer": "J MANZELMANN",
+              "jockey": "",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 19,
+              "form": "42125",
+              "horse": "DEFERENTIAL",
+              "barrier": 12,
+              "trainer": "T SCHOFIELD",
+              "jockey": "R DOLAN",
+              "weight_kg": 52,
+              "odds": "-"
+            },
+            {
+              "tab": 20,
+              "form": "x8462",
+              "horse": "SPOOKY SPIRIT",
+              "barrier": 15,
+              "trainer": "K KEMP",
+              "jockey": "",
+              "weight_kg": 52,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 6,
+          "title": "2 OPEN CRICKS HIGHWAY PHELAN READY",
+          "distance_m": 1110,
+          "time": "15:17",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "643",
+              "horse": "PROVERB",
+              "barrier": 12,
+              "trainer": "M FREEDMAN",
+              "jockey": "R KING",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "24",
+              "horse": "SWIM UP BAR",
+              "barrier": 11,
+              "trainer": "J MOORE",
+              "jockey": "B LERENA",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "",
+              "horse": "BOOMBOX BOY",
+              "barrier": 3,
+              "trainer": "S KIRKWOOD",
+              "jockey": "J MOLLOY",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "",
+              "horse": "CALUMET",
+              "barrier": 4,
+              "trainer": "C & C MUNCE",
+              "jockey": "M HARLEY",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "",
+              "horse": "INZAIRE",
+              "barrier": 6,
+              "trainer": "T EDMONDS",
+              "jockey": "K WILSON-TAYLOR",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "",
+              "horse": "LIFE WITH ARCHIE",
+              "barrier": 8,
+              "trainer": "C & C MUNCE",
+              "jockey": "B THOMPSON",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "",
+              "horse": "OLE GATOR",
+              "barrier": 5,
+              "trainer": "K SCHWEIDA",
+              "jockey": "CODY COLLIS",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "",
+              "horse": "TOUGH LOVE",
+              "barrier": 6,
+              "trainer": "K SCHWEIDA",
+              "jockey": "C GRAHAM",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "12",
+              "horse": "LA BELLA QUEEN",
+              "barrier": 2,
+              "trainer": "N HAHN",
+              "jockey": "T BROOKER",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "22",
+              "horse": "SHE HAD A PLAN",
+              "barrier": 1,
+              "trainer": "T GOLLAN",
+              "jockey": "A JONES",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "73",
+              "horse": "MISHANI JAZZ",
+              "barrier": 7,
+              "trainer": "D STANBRIDGE",
+              "jockey": "E LANG",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "",
+              "horse": "BLOCK PARTY",
+              "barrier": 10,
+              "trainer": "M HOYSTED",
+              "jockey": "R KING",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "",
+              "horse": "SPICY ANGEL",
+              "barrier": 9,
+              "trainer": "K LEES",
+              "jockey": "D GIBBONS",
+              "weight_kg": 55,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 7,
+          "title": "3CG OPEN CENTURY POOLS PIERATA PLATE",
+          "distance_m": 1200,
+          "time": "15:58",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "x112x",
+              "horse": "VANTORIX",
+              "barrier": 7,
+              "trainer": "J GRAHAM",
+              "jockey": "J R COLLETT",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "x234x",
+              "horse": "MARTIST",
+              "barrier": 6,
+              "trainer": "T GOLLAN",
+              "jockey": "D MOOR",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "x111x",
+              "horse": "TENGUN TOMMY",
+              "barrier": 1,
+              "trainer": "T GOLLAN",
+              "jockey": "B THOMPSON",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "15x11",
+              "horse": "PRIORY PARK",
+              "barrier": 6,
+              "trainer": "A & R ARCHIBALD",
+              "jockey": "D GIBBONS",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "23x26",
+              "horse": "LUCKY PAT",
+              "barrier": 8,
+              "trainer": "P WEBSTER",
+              "jockey": "R KING",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "1x54x",
+              "horse": "BOOMTOWNS",
+              "barrier": 4,
+              "trainer": "T GOLLAN",
+              "jockey": "A JONES",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "1x73x",
+              "horse": "HARD TO EXCEED",
+              "barrier": 5,
+              "trainer": "P ROBL",
+              "jockey": "C GRAHAM",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "8x16",
+              "horse": "MAKE ME GREAT",
+              "barrier": 9,
+              "trainer": "P WEBSTER",
+              "jockey": "",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "3416",
+              "horse": "INZAIN DRAGON",
+              "barrier": 2,
+              "trainer": "B AHRENS",
+              "jockey": "CODY COLLIS",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "6x4",
+              "horse": "ART TOU IT",
+              "barrier": 3,
+              "trainer": "M MORRISON",
+              "jockey": "B LERENA",
+              "weight_kg": 56.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 8,
+          "title": "OPEN LADBROKES GEORGE MOORE STAKES",
+          "distance_m": 1200,
+          "time": "16:32",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "844x1",
+              "horse": "HIDDEN WEALTH",
+              "barrier": 12,
+              "trainer": "T GOLLAN",
+              "jockey": "A JONES",
+              "weight_kg": 60.5,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "002x2",
+              "horse": "PAYLINE",
+              "barrier": 4,
+              "trainer": "C & C MUNCE",
+              "jockey": "A MALLYON",
+              "weight_kg": 59.5,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "x5879",
+              "horse": "ENRICHED",
+              "barrier": 6,
+              "trainer": "M FREEDMAN",
+              "jockey": "J R COLLETT",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "4x412",
+              "horse": "RESTONICA",
+              "barrier": 15,
+              "trainer": "P WEBSTER",
+              "jockey": "R KING",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "8322x",
+              "horse": "PEREILLE",
+              "barrier": 7,
+              "trainer": "T GOLLAN",
+              "jockey": "D MOOR",
+              "weight_kg": 56,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "400x0",
+              "horse": "TAVS",
+              "barrier": 13,
+              "trainer": "K CLARK-PEOPLES",
+              "jockey": "M RODD",
+              "weight_kg": 55.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "1411x",
+              "horse": "LET'SFACETHEMUSIC",
+              "barrier": 3,
+              "trainer": "C & K GERAN",
+              "jockey": "G GERAN",
+              "weight_kg": 54.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "0279x",
+              "horse": "HATCHET",
+              "barrier": 1,
+              "trainer": "R HEATHCOTE",
+              "jockey": "A MORGAN",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "4532x",
+              "horse": "KING KAPA",
+              "barrier": 9,
+              "trainer": "T GOLLAN",
+              "jockey": "C GRAHAM",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "35x34",
+              "horse": "ABOUT TO EXPLODE",
+              "barrier": 10,
+              "trainer": "T GOLLAN",
+              "jockey": "B THOMPSON",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "05471",
+              "horse": "BOOM TORQUE",
+              "barrier": 11,
+              "trainer": "M DUNN",
+              "jockey": "D THORNTON",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "6032x",
+              "horse": "COSMIC FIRE",
+              "barrier": 5,
+              "trainer": "B HEALEY",
+              "jockey": "D GIBBONS",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "4x111",
+              "horse": "KING OF MINTO",
+              "barrier": 14,
+              "trainer": "T EDMONDS",
+              "jockey": "T MARSHALL",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "x574x",
+              "horse": "JOHN RAMBO",
+              "barrier": 2,
+              "trainer": "T GOLLAN",
+              "jockey": "K WILSON-TAYLOR",
+              "weight_kg": 54,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "07x13",
+              "horse": "NOW IS THE HOUR",
+              "barrier": 8,
+              "trainer": "T GOLLAN",
+              "jockey": "E LANG",
+              "weight_kg": 54,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 9,
+          "title": "3F OPEN MORETON HIRE MODE STAKES",
+          "distance_m": 1200,
+          "time": "17:10",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "x210x",
+              "horse": "SPICY MISS",
+              "barrier": 7,
+              "trainer": "C MAHER",
+              "jockey": "A MORGAN",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "x6113",
+              "horse": "ESPERANZA",
+              "barrier": 11,
+              "trainer": "R LIPP",
+              "jockey": "A JONES",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "6117x",
+              "horse": "I AM DIRTY",
+              "barrier": 4,
+              "trainer": "B BAKER",
+              "jockey": "R KING",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "213x6",
+              "horse": "BOOMELLI",
+              "barrier": 6,
+              "trainer": "T GOLLAN",
+              "jockey": "C GRAHAM",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "211x1",
+              "horse": "QUEEN OLYMPIAS",
+              "barrier": 2,
+              "trainer": "C ANDERSON",
+              "jockey": "D MOOR",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "x2712",
+              "horse": "OLIVONI",
+              "barrier": 10,
+              "trainer": "C & C MUNCE",
+              "jockey": "M HARLEY",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "411x1",
+              "horse": "ZIA MARIA",
+              "barrier": 9,
+              "trainer": "B LOCKWOOD & E VINCENT",
+              "jockey": "",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "21x21",
+              "horse": "ELEVATING",
+              "barrier": 1,
+              "trainer": "R LAMING",
+              "jockey": "K WILSON-TAYLOR",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "11x",
+              "horse": "APEX PREDATOR",
+              "barrier": 5,
+              "trainer": "M HOYSTED",
+              "jockey": "J R COLLETT",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "8x532",
+              "horse": "PEARL OF DUBAI",
+              "barrier": 9,
+              "trainer": "P SNOWDEN",
+              "jockey": "D GIBBONS",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "20x1",
+              "horse": "INVINCIBLE CHASE",
+              "barrier": 3,
+              "trainer": "J BRUCE",
+              "jockey": "B THOMPSON",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "153x2",
+              "horse": "MY UTOPIA",
+              "barrier": 8,
+              "trainer": "G THORNTON",
+              "jockey": "D THORNTON",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "x3113",
+              "horse": "NIGHT MARKET",
+              "barrier": 12,
+              "trainer": "T GOLLAN",
+              "jockey": "J R COLLETT",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "19x",
+              "horse": "BOONIE BOOM",
+              "barrier": 11,
+              "trainer": "T GOLLAN",
+              "jockey": "E LANG",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "22x",
+              "horse": "HUGGIE",
+              "barrier": 8,
+              "trainer": "R HEATHCOTE",
+              "jockey": "T MARSHALL",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 16,
+              "form": "",
+              "horse": "TANGO'S DELIGHT",
+              "barrier": 12,
+              "trainer": "S DWYER",
+              "jockey": "M RODD",
+              "weight_kg": 56.5,
+              "odds": "-"
+            }
+          ]
+        },
+        {
+          "race": 10,
+          "title": "BM85 ALBION PARK #AFTERTHELAST BENCHMARK 85 Handicap",
+          "distance_m": 1110,
+          "time": "17:50",
+          "runners": [
+            {
+              "tab": 1,
+              "form": "3609x",
+              "horse": "IRON MAN",
+              "barrier": 11,
+              "trainer": "S OSLAND",
+              "jockey": "R STEWART",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 2,
+              "form": "7x071",
+              "horse": "ROYAL COMMODORE",
+              "barrier": 6,
+              "trainer": "M DUNN",
+              "jockey": "A MALLYON",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 3,
+              "form": "24010",
+              "horse": "THELWELL",
+              "barrier": 8,
+              "trainer": "S LIVINGSTONE",
+              "jockey": "M PHILPOT",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 4,
+              "form": "33462",
+              "horse": "ZOUBABY",
+              "barrier": 3,
+              "trainer": "T GOLLAN",
+              "jockey": "A JONES",
+              "weight_kg": 59,
+              "odds": "-"
+            },
+            {
+              "tab": 5,
+              "form": "x295x",
+              "horse": "JONNY DA WOLF",
+              "barrier": 5,
+              "trainer": "C & C MUNCE",
+              "jockey": "T FENLON",
+              "weight_kg": 58.5,
+              "odds": "-"
+            },
+            {
+              "tab": 6,
+              "form": "0x517",
+              "horse": "SHIRVINGTON",
+              "barrier": 1,
+              "trainer": "M FREEDMAN",
+              "jockey": "R KING",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 7,
+              "form": "4114x",
+              "horse": "SURPRISE HONEY",
+              "barrier": 13,
+              "trainer": "T GOLLAN",
+              "jockey": "D MOOR",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 8,
+              "form": "3323x",
+              "horse": "VIMINELE",
+              "barrier": 12,
+              "trainer": "L GOUGH",
+              "jockey": "T BROOKER",
+              "weight_kg": 58,
+              "odds": "-"
+            },
+            {
+              "tab": 9,
+              "form": "65132",
+              "horse": "TRUE AMOR",
+              "barrier": 2,
+              "trainer": "C & C MUNCE",
+              "jockey": "D THORNTON",
+              "weight_kg": 57.5,
+              "odds": "-"
+            },
+            {
+              "tab": 10,
+              "form": "369x4",
+              "horse": "BRERETON",
+              "barrier": 9,
+              "trainer": "T GOLLAN",
+              "jockey": "C GRAHAM",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 11,
+              "form": "11x54",
+              "horse": "LEAD ME ON",
+              "barrier": 13,
+              "trainer": "C & C MUNCE",
+              "jockey": "B THOMPSON",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 12,
+              "form": "68420",
+              "horse": "MOONHAVEN",
+              "barrier": 7,
+              "trainer": "K CLARK-PEOPLES",
+              "jockey": "CODY COLLIS",
+              "weight_kg": 57,
+              "odds": "-"
+            },
+            {
+              "tab": 13,
+              "form": "x99x4",
+              "horse": "LAYDOWNLILY",
+              "barrier": 16,
+              "trainer": "T MACKINNON",
+              "jockey": "E LANG",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 14,
+              "form": "27315",
+              "horse": "TEQUILA BABY",
+              "barrier": 6,
+              "trainer": "S & B KENDRICK",
+              "jockey": "M RODD",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 15,
+              "form": "7x657",
+              "horse": "TERMAGANT",
+              "barrier": 17,
+              "trainer": "A CAMPTON",
+              "jockey": "",
+              "weight_kg": 55,
+              "odds": "-"
+            },
+            {
+              "tab": 16,
+              "form": "90x21",
+              "horse": "STRAAND BEAUTY",
+              "barrier": 7,
+              "trainer": "L RUDDY",
+              "jockey": "M HARLEY",
+              "weight_kg": 56.5,
+              "odds": "-"
+            },
+            {
+              "tab": 17,
+              "form": "540x6",
+              "horse": "MILITARY TYCOON",
+              "barrier": 4,
+              "trainer": "C MAHER",
+              "jockey": "A MORGAN",
+              "weight_kg": 53.5,
+              "odds": "-"
+            },
+            {
+              "tab": 18,
+              "form": "12113",
+              "horse": "OOHLALOUVRE",
+              "barrier": 10,
+              "trainer": "J BRUCE",
+              "jockey": "T MARSHALL",
+              "weight_kg": 53.5,
+              "odds": "-"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
