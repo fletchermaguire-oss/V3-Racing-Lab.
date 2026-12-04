@@ -19,9 +19,9 @@
 | Meeting | Track scenario | Listed | Scratchings | Emergency entries excluded | Model included |
 |---|---|---:|---:|---:|---:|
 | Ascot | Good 4* | 110 | 2 | 0 | 108 |
-| Ballarat | Soft 5 | 146 | 19 | 4 | 123 |
-| Rosehill | Soft 5 | 121 | 23 | 2 | 96 |
-| Doomben | Soft 5 | 154 | 23 | 12 | 119 |
+| Ballarat | Soft 5 | 146 | 19 | 6 | 121 |
+| Rosehill | Soft 5 | 121 | 23 | 1 | 97 |
+| Doomben | Soft 5 | 154 | 23 | 11 | 120 |
 | **Total** | | **531** | **67** | **18 active emergency entries** | **446** |
 
 *Ascot has a source conflict: the official track profile reports Good 4 while Racing and Sports lists Soft 5. Both are retained in the audit; Good 4 is the working baseline.
