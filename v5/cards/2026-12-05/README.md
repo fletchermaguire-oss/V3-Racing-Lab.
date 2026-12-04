@@ -9,7 +9,7 @@
 - Full Racing and Sports Enhanced PDFs archived for all four meetings.
 - Historical dated form parsed by saddlecloth/emergency profile markers to avoid cross-runner contamination.
 - 2,414 dated historical race performances extracted.
-- 529 Enhanced PDF runner profiles; 514 with dated starts; 507 with career/course/distance/going statistics; 434 with historical 800m settling evidence.
+- 520 Enhanced PDF runner profiles; 505 with dated starts; 499 with career/course/distance/going statistics; 428 with historical 800m settling evidence.
 - Published speed maps archived for all 40 races; AES, AFS and jockey-rating metrics attached to runner records.
 - Scratchings and emergency markers reconciled into the separate dated research input.
 - Unchanged V5-L5 candidate model run across all 40 races. Every included field distribution passed the 100% whole-field check.
