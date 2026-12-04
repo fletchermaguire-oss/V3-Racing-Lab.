@@ -1907,7 +1907,7 @@
           "runners": [
             {
               "tab": 1,
-              "form": "214x4",
+              "form": "18/11/2026 SANDOWN-LAKESIDE 1200m (G), BM64: 4/5, PDF margin 1L\n4/7/2026 FLEMINGTON 1600m (S), Qlty Group LR: 4/8, PDF margin 1.8L\n20/6/2026 FLEMINGTON 1420m (H), OPEN: 1/14, PDF margin 0.8L\n5/6/2026 SWAN HILL 1300m (S), OPEN: 2/9, PDF margin 0.3L\n29/5/2026 PAKENHAM 1100m (H), MDN: 1/7, PDF margin 2.8L",
               "horse": "FONTEIN JEWEL",
               "barrier": 7,
               "trainer": "B BRISBOURNE",
@@ -1919,11 +1919,19 @@
                 "average_early_speed": 15.8,
                 "average_finishing_speed": 17.4,
                 "jockey_rating": 2.8
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 2-1-7; Distance 1-0-1",
+              "performance_stats": {
+                "Car": "2-1-7 29%-43%",
+                "Crs": "-",
+                "Dist": "1-0-1 100%-100%"
               }
             },
             {
               "tab": 2,
-              "form": "85901",
+              "form": "21/11/2026 CRANBOURNE 1400m (S), OPEN: 1/5, PDF margin 0.5L\n17/10/2026 CAULFIELD 1400m (G), OPEN Group LR: 12/14, PDF margin 6.1L\n27/9/2026 CAULFIELD 1600m (G), OPEN Group G2: 9/9, PDF margin 9.4L\n12/9/2026 FLEMINGTON 1400m (G), OPEN Group LR: 5/14, PDF margin 1.6L\n29/8/2026 CAULFIELD 1200m (S), OPEN Group G3: 8/10, PDF margin 5.5L",
               "horse": "OBAMBULATE",
               "barrier": 1,
               "trainer": "T BUSUTTIN & N YOUNG",
@@ -1935,11 +1943,19 @@
                 "average_early_speed": 16.3,
                 "average_finishing_speed": 17.5,
                 "jockey_rating": 3.1
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 3-0-8; Distance 1-0-3",
+              "performance_stats": {
+                "Car": "3-0-8",
+                "Crs": "-",
+                "Dist": "1-0-3"
               }
             },
             {
               "tab": 3,
-              "form": "131x3",
+              "form": "21/11/2026 CRANBOURNE 1200m (S), BM66: 3/8, PDF margin 0.8L\n8/8/2026 CAULFIELD HEATH 1200m (S), OPEN: 1/9, PDF margin 0.2L\n25/7/2026 CAULFIELD 1100m (S), OPEN: 3/9, PDF margin 1.8L\n5/7/2026 BENDIGO 1100m (H), MDN: 1/6, PDF margin 0.1L\n11/11/2026 BALLARAT 1400m (G), BM66: 1/10, PDF margin 0.3L\n7/10/2026 GEELONG 1247m (S), BM62: 4/10, PDF margin 2.2L\n21/9/2026 WARRNAMBOOL 1200m (G), MDN: 1/7, PDF margin 0.2L\n3/9/2026 WARRNAMBOOL 1200m (H), MDN: 4/7, PDF margin 7.5L\n15/5/2026 PAKENHAM 1200m (S), MDN: 3/10, PDF margin 1.3L\n21/11/2026 MORPHETTVILLE 1200m (G), OPEN: 1/10, PDF margin 1L\n14/11/2026 MORPHETTVILLE PARKS 1250m (S), BM70: 2/9, PDF margin 0.2L\n21/10/2026 STRATHALBYN 1350m (S), MDN: 1/11, PDF margin 0.9L\n7/10/2026 MT GAMBIER 1200m (S), MDN: 3/12, PDF margin 4L\n28/3/2026 MORPHETTVILLE 1050m (G), OPEN Group LR: 10/10, PDF margin 12.1L\n21/11/2026 MORPHETTVILLE 1200m (G), OPEN: 6/10, PDF margin 2.5L\n14/11/2026 MORPHETTVILLE PARKS 1250m (S), BM70: 1/9, PDF margin 0.2L\n18/7/2026 MORPHETTVILLE PARKS 1400m (S), OPEN Group G3: 8/11, PDF margin 6.4L\n4/7/2026 MURRAY BDGE 1200m (H), BM66: 2/8, PDF margin 0.7L\n27/6/2026 MORPHETTVILLE PARKS 1400m (S), OPEN Group LR: 4/14, PDF margin 2.4L",
               "horse": "STAKES",
               "barrier": 5,
               "trainer": "B, W & JD HAYES",
@@ -1951,6 +1967,14 @@
                 "average_early_speed": 16.3,
                 "average_finishing_speed": 16.7,
                 "jockey_rating": 3.9
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 19,
+              "statistics": "Career 2-2-4",
+              "performance_stats": {
+                "Car": "2-2-4 50%-100%",
+                "Crs": "-",
+                "Dist": "-"
               }
             },
             {
@@ -2003,7 +2027,7 @@
             },
             {
               "tab": 7,
-              "form": "33x01",
+              "form": "22/11/2026 KILMORE 1200m (S), MDN: 1/9, PDF margin 0.1L\n3/11/2026 FLEMINGTON 1000m (S), OPEN: 10/13, PDF margin 6.5L\n27/6/2026 CAULFIELD 1000m (S), OPEN: 3/12, PDF margin 1.4L\n13/6/2026 SANDOWN-HILLSIDE 1000m (S), OPEN: 3/7, PDF margin 1.6L\n24/5/2026 BALLARAT 1000m (S), MDN: 4/11, PDF margin 0.8L\n11/11/2026 BALLARAT 1100m (G), BM64: 2/9, PDF margin 0.1L\n27/6/2026 MORPHETTVILLE PARKS 1400m (S), OPEN Group LR: 7/14, PDF margin 5.2L\n5/6/2026 SWAN HILL 1300m (S), OPEN: 1/9, PDF margin 0.3L\n24/5/2026 BALLARAT 1000m (S), MDN: 3/11, PDF margin 0.6L\n18/11/2026 SANDOWN-LAKESIDE 1400m (G), MDN: 1/7, PDF margin 0.4L\n1/11/2026 MORNINGTON 1200m (G), MDN: 6/9, PDF margin 6.3L",
               "horse": "ASTON",
               "barrier": 6,
               "trainer": "A NOBLET",
@@ -2015,6 +2039,14 @@
                 "average_early_speed": 16,
                 "average_finishing_speed": 17,
                 "jockey_rating": 3.4
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 11,
+              "statistics": "Career 1-2-5; Course 0-0-1",
+              "performance_stats": {
+                "Car": "1-2-5",
+                "Crs": "0-0-1",
+                "Dist": "-"
               }
             },
             {
@@ -2148,7 +2180,7 @@
             },
             {
               "tab": 7,
-              "form": "x63x3",
+              "form": "15/11/2026 MOE 1000m (S), BM66: 3/10, PDF margin 1.3L\n14/3/2026 CAULFIELD 1400m (G), Qlty: 3/8, PDF margin 1.5L\n28/2/2026 FLEMINGTON 1200m (G), OPEN: 6/15, PDF margin 3.2L\n15/11/2025 CAULFIELD 1200m (G), OPEN Group G3: 7/16, PDF margin 3.6L\n1/11/2025 FLEMINGTON 1400m (G), OPEN Group G3: 2/12, PDF margin 1.8L",
               "horse": "TEINE AULELEI",
               "barrier": 7,
               "trainer": "L OLIVER",
@@ -2160,11 +2192,19 @@
                 "average_early_speed": 15,
                 "average_finishing_speed": 19,
                 "jockey_rating": 3.1
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 1-5-9; Distance 0-0-3",
+              "performance_stats": {
+                "Car": "1-5-9 11%-67%",
+                "Crs": "-",
+                "Dist": "0-0-3 0%-0%"
               }
             },
             {
               "tab": 8,
-              "form": "108x1",
+              "form": "11/11/2026 BALLARAT 1200m (G), BM62: 1/11, PDF margin 3.3L\n22/5/2026 GEELONG 1400m (S), BM62: 8/13, PDF margin 3.3L\n25/4/2026 FLEMINGTON 1400m (G), BM70: 11/12, PDF margin 13.4L\n5/4/2026 STAWELL 1300m (G), MDN: 1/9, PDF margin 0.4L\n20/3/2026 BALLARAT 1200m (G), MDN: 5/11, PDF margin 5.8L\n3/11/2026 FLEMINGTON 1000m (S), OPEN: 5/13, PDF margin 3.6L\n24/10/2026 FLEMINGTON 1200m (G), OPEN Group G3: 2/6, PDF margin 0.3L\n2/5/2026 BENDIGO 1100m (G), OPEN: 6/10, PDF margin 3.6L\n18/4/2026 MORNINGTON 1000m (G), OPEN: 1/7, PDF margin 0.3L",
               "horse": "SISTINE EXPRESS",
               "barrier": 8,
               "trainer": "A NOBLET",
@@ -2176,6 +2216,14 @@
                 "average_early_speed": 16.1,
                 "average_finishing_speed": 18,
                 "jockey_rating": 3.4
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 9,
+              "statistics": "Career 2-0-5; Course 1-0-2; Distance 1-0-2",
+              "performance_stats": {
+                "Car": "2-0-5",
+                "Crs": "1-0-2",
+                "Dist": "1-0-2"
               }
             },
             {
@@ -2239,7 +2287,7 @@
             },
             {
               "tab": 3,
-              "form": "86x84",
+              "form": "21/11/2026 CRANBOURNE 1200m (S), OPEN: 4/8, PDF margin 2.8L\n31/10/2026 FLEMINGTON 1100m (G), OPEN Group G3: 8/16, PDF margin 3.3L\n6/6/2026 FLEMINGTON 1200m (H), BM84: 6/11, PDF margin 6.9L\n16/5/2026 FLEMINGTON 1400m (G), BM78: 8/13, PDF margin 1.6L\n2/5/2026 BENDIGO 1300m (G), BM84: 2/11, PDF margin 0.1L\n1/11/2026 MORNINGTON 1200m (G), BM66: 1/8, PDF margin 0.8L\n17/6/2026 CAULFIELD HEATH 1200m (S), BM70: 8/12, PDF margin 4.7L\n9/5/2026 MORPHETTVILLE 1200m (S), OPEN Group G3: 5/12, PDF margin 4.8L\n19/2/2026 PAKENHAM 1200m (G), BM62: 1/9, PDF margin 1.5L\n12/10/2025 SEYMOUR 1300m (G), BM70: 6/12, PDF margin 2.8L",
               "horse": "XARPO",
               "barrier": 6,
               "trainer": "S ZAHRA",
@@ -2251,6 +2299,14 @@
                 "average_early_speed": 16.8,
                 "average_finishing_speed": 17.9,
                 "jockey_rating": 2.5
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 10,
+              "statistics": "Career 4-6-18; Distance 2-1-6",
+              "performance_stats": {
+                "Car": "4-6-18",
+                "Crs": "-",
+                "Dist": "2-1-6"
               }
             },
             {
@@ -2271,7 +2327,7 @@
             },
             {
               "tab": 5,
-              "form": "38x21",
+              "form": "15/11/2026 MOE 1000m (S), BM66: 1/10, PDF margin 0.5L\n25/10/2026 SALE 1000m (S), BM66: 2/12, PDF margin 1L\n3/10/2025 MOONEE VALLEY 1000m (G), BM74: 8/9, PDF margin 4.6L\n21/9/2025 FLEMINGTON 1100m (G), BM70: 3/13, PDF margin 0.8L\n27/8/2025 SANDOWN-HILLSIDE 1000m (S), BM70: 5/7, PDF margin 2.9L\n15/11/2026 DONALD 1200m (G), BM66: 1/6, PDF margin 0.1L\n2/11/2026 BALLARAT 1200m (H), BM62: 3/5, PDF margin 4L\n25/9/2026 CRANBOURNE 955m (G), BM66: 5/8, PDF margin 2.1L\n16/5/2026 FLEMINGTON 1200m (G), OPEN: 12/15, PDF margin 9.9L\n2/5/2026 BENDIGO 1100m (G), OPEN: 2/12, PDF margin 1.8L",
               "horse": "MCKEYLA",
               "barrier": 1,
               "trainer": "R GRIFFITHS",
@@ -2283,6 +2339,14 @@
                 "average_early_speed": null,
                 "average_finishing_speed": null,
                 "jockey_rating": 2.1
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 10,
+              "statistics": "Career 3-7-14; Distance 0-3-4",
+              "performance_stats": {
+                "Car": "3-7-14",
+                "Crs": "-",
+                "Dist": "0-3-4"
               }
             },
             {
@@ -2303,7 +2367,7 @@
             },
             {
               "tab": 7,
-              "form": "12x13",
+              "form": "21/11/2026 CRANBOURNE 1200m (S), OPEN: 3/8, PDF margin 2L\n6/11/2026 CRANBOURNE 1200m (G), BM0-66: 1/6, PDF margin 1.3L\n16/5/2026 FLEMINGTON 1200m (G), OPEN: 2/15, PDF margin 2L\n22/4/2026 GEELONG 1125m (G), MDN: 1/7, PDF margin 3.3L\n4/4/2026 CAULFIELD 1200m (G), OPEN: 2/12, PDF margin 1L",
               "horse": "MARSEPT",
               "barrier": 10,
               "trainer": "M, W & J HAWKES",
@@ -2315,18 +2379,34 @@
                 "average_early_speed": 16.9,
                 "average_finishing_speed": 18.2,
                 "jockey_rating": 2.1
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 2-4-8; Distance 1-3-6",
+              "performance_stats": {
+                "Car": "2-4-8",
+                "Crs": "-",
+                "Dist": "1-3-6"
               }
             },
             {
               "tab": 8,
-              "form": "x57x9",
+              "form": "24/1/2026 CAULFIELD 1200m (G), OPEN Group G3: 7/9, PDF margin 1.7L\n3/1/2026 GEELONG 1100m (G), OPEN: 5/9, PDF margin 4.5L\n7/6/2025 FLEMINGTON 1100m (S), OPEN: 1/10, PDF margin 0.2L\n24/5/2025 SANDOWN-HILLSIDE 1000m (S), OPEN: 1/8, PDF margin 0.8L\n8/7/2026 SANDOWN-LAKESIDE 1200m (H), BM64: 1/9, PDF margin 6L\n21/6/2026 CRANBOURNE 1200m (H), MDN: 1/9, PDF margin 3.8L\n13/11/2026 PAKENHAM 1200m (S), BM66: 7/11, PDF margin 1.6L\n28/10/2026 BENDIGO 1100m (G), BM66: 5/11, PDF margin 0.8L\n15/4/2026 SANDOWN-LAKESIDE 1400m (S), BM70: 6/13, PDF margin 4.6L\n1/4/2026 GEELONG 1300m (G), BM0-66: 1/11, PDF margin 0.1L\n4/3/2026 CAULFIELD HEATH 1200m (G), BM70: 4/6, PDF margin 3.7L\n21/11/2026 MORPHETTVILLE 1200m (G), BM70: 5/14, PDF margin 2.6L\n31/10/2026 MORPHETTVILLE 1200m (G), BM0-62: 1/9, PDF margin 2L\n10/10/2026 MORPHETTVILLE 1200m (G), BM0-64: 4/14, PDF margin 1.4L\n23/5/2026 MURRAY BDGE 1100m (S), BM68: 7/12, PDF margin 6.7L\n2/5/2026 MORPHETTVILLE 1050m (S), BM64: 1/11, PDF margin 0.5L\n29/11/2026 WARRNAMBOOL 1200m (S), BM70: 2/10, PDF margin 1L\n23/9/2026 GEELONG 1125m (G), BM66: 6/9, PDF margin 3.8L\n3/4/2026 BALLARAT 1200m (G), BM70: 12/12, PDF margin 37.1L\n9/3/2026 WARRNAMBOOL 1100m (G), BM66: 2/5, PDF margin 0.5L\n20/2/2026 SEYMOUR 1100m (G), BM66: 3/8, PDF margin 1.6L\n14/11/2026 DUNKELD 1200m (S), BM66: 4/5, PDF margin 3.5L\n27/10/2026 SWAN HILL 1200m (G), BM62: 6/13, PDF margin 3.1L\n4/10/2026 BENDIGO 1100m (S), BM66: 5/8, PDF margin 1.6L\n22/4/2026 GEELONG 1425m (G), BM70: 4/7, PDF margin 4.5L\n30/3/2026 ARARAT 1306m (G), BM62: 1/8, PDF margin 1.8L\n15/5/2026 KILMORE 1462m (S), BM56: 1/8, PDF margin 1.3L\n10/4/2026 GEELONG 1512m (S), BM56: 1/11, PDF margin 0.5L\n28/3/2026 KYNETON 1461m (S), BM0-56: 2/9, PDF margin 0.5L\n6/3/2026 KILMORE 1450m (G), BM56: 4/10, PDF margin 2.3L\n14/2/2026 BALLARAT 1400m (G), BM56: 10/14, PDF margin 7.1L",
               "horse": "MISS OLE",
               "barrier": 11,
               "trainer": "C MCDONALD",
               "jockey": "B ALLEN",
               "weight_kg": 58.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "SCRATCHED",
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 31,
+              "statistics": "Career 2-0-6; Distance 0-0-1",
+              "performance_stats": {
+                "Car": "2-0-6 33%-33%",
+                "Crs": "-",
+                "Dist": "0-0-1 0%-0%"
+              }
             },
             {
               "tab": 9,
@@ -2432,7 +2512,7 @@
           "runners": [
             {
               "tab": 1,
-              "form": "0x70x",
+              "form": "28/6/2025 SHA TIN 1000m (G), RST110-80: 7/8, PDF margin 8.25L\n23/2/2025 SHA TIN 1000m (G), RST100-75: 3/8, PDF margin 1.5L\n1/8/2026 MORPHETTVILLE PARKS 1400m (S), BM82: 5/10, PDF margin 4L\n17/7/2026 MILDURA 1400m (G), OPEN: 7/13, PDF margin 3.1L\n20/6/2026 FLEMINGTON 1420m (S), BM84: 7/14, PDF margin 7.8L\n23/5/2026 MURRAY BDGE 1400m (S), BM70: 1/15, PDF margin 0.6L\n2/5/2026 BENDIGO 1300m (G), BM84: 9/11, PDF margin 3.9L\n21/11/2026 CRANBOURNE 1000m (S), BM74: 2/10, PDF margin 2.3L\n23/10/2026 CRANBOURNE 955m (G), BM78: 3/9, PDF margin 3.2L\n2/5/2026 BENDIGO 1100m (G), BM84: 5/12, PDF margin 3.3L\n6/4/2026 SANDOWN-LAKESIDE 1000m (G), BM74: 3/13, PDF margin 0.4L\n6/12/2025 BALLARAT 1100m (S), BM74: 4/9, PDF margin 4.2L\n11/10/2026 SEYMOUR 1100m (S), BM74: 7/14, PDF margin 6.3L\n16/9/2026 CAULFIELD HEATH 1000m (G), BM78: 5/10, PDF margin 2.2L\n18/4/2026 MORNINGTON 1000m (G), BM74: 7/8, PDF margin 2.2L\n28/3/2026 FLEMINGTON 1100m (H), BM78: 10/12, PDF margin 3.8L\n21/2/2026 CAULFIELD 1100m (G), BM78: 3/9, PDF margin 1.3L\n13/11/2026 PAKENHAM 1200m (S), BM66: 1/11, PDF margin 0.2L\n7/6/2026 SWAN HILL 1300m (S), BM66: 3/14, PDF margin 1.3L\n13/5/2026 BENDIGO 1100m (G), BM66: 4/14, PDF margin 1.2L\n28/12/2025 SEYMOUR 1300m (G), BM62: 1/12, PDF margin 0.1L\n28/10/2026 BENDIGO 1100m (G), BM78: 7/9, PDF margin 4.6L\n14/10/2026 CAULFIELD 1100m (G), BM78: 10/13, PDF margin 2.8L\n2/5/2026 BENDIGO 1100m (G), BM84: 9/12, PDF margin 6.3L\n22/4/2026 GEELONG 1125m (G), BM70: 1/11, PDF margin 1.3L\n5/4/2026 STAWELL 1100m (G), BM66: 1/7, PDF margin 0.2L\n22/11/2025 CRANBOURNE 1500m (G), CL3: 3/9, PDF margin 1.7L\n6/11/2025 FLEMINGTON 1600m (G), BM80: 4/16, PDF margin 1.8L\n29/10/2025 BENDIGO 1400m (G), BM78: 2/13, PDF margin 1L\n11/10/2025 HAMILTON 1100m (S), BM70: 1/7, PDF margin 2.8L\n17/5/2025 FLEMINGTON 1400m (S), OPEN: 6/10, PDF margin 2.3L\n21/10/2026 GEELONG 1100m (G), BM66: 5/13, PDF margin 0.9L\n16/9/2026 CAULFIELD HEATH 1000m (G), BM78: 7/10, PDF margin 2.6L\n26/8/2026 BENDIGO 1000m (H), BM78: 3/8, PDF margin 1.8L\n1/8/2026 FLEMINGTON 1100m (G), BM78: 10/11, PDF margin 5.1L",
               "horse": "FULL CREDIT",
               "barrier": 1,
               "trainer": "T FITZSIMMONS",
@@ -2444,6 +2524,14 @@
                 "average_early_speed": null,
                 "average_finishing_speed": null,
                 "jockey_rating": 3.2
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 35,
+              "statistics": "Career 4-8-18",
+              "performance_stats": {
+                "Car": "4-8-18",
+                "Crs": "-",
+                "Dist": "-"
               }
             },
             {
@@ -2560,14 +2648,22 @@
             },
             {
               "tab": 9,
-              "form": "6x672",
+              "form": "21/11/2026 MORPHETTVILLE 1200m (G), OPEN: 2/16, PDF margin 1.1L\n31/10/2026 MORPHETTVILLE 1200m (G), BM70: 7/15, PDF margin 3L\n17/10/2026 MORPHETTVILLE 1050m (G), BM80: 6/13, PDF margin 2.1L\n7/3/2026 MURRAY BDGE 1200m (G), OPEN: 6/9, PDF margin 7.2L\n7/2/2026 MORPHETTVILLE 1050m (G), BM62: 1/5, PDF margin 0.3L\n25/7/2026 CAULFIELD 1400m (S), OPEN: 3/11, PDF margin 0.3L\n8/7/2026 SANDOWN-LAKESIDE 1200m (H), BM66: 1/10, PDF margin 2L\n11/6/2026 SEYMOUR 1000m (S), MDN: 1/7, PDF margin 3.3L\n5/2/2026 PAKENHAM 1200m (G), MDN: 3/7, PDF margin 2L\n13/11/2026 GEELONG 1135m (G), BM62: 1/10, PDF margin 0.4L\n28/10/2026 BENDIGO 1100m (G), BM66: 2/11, PDF margin 0.4L\n9/10/2026 BALLARAT 1200m (G), BM66: 4/11, PDF margin 0.1L\n23/9/2026 GEELONG 1125m (G), BM66: 3/9, PDF margin 1.3L\n2/9/2026 SANDOWN-HILLSIDE 1200m (S), BM74: 6/10, PDF margin 5.2L\n21/11/2026 CRANBOURNE 1200m (S), OPEN: 6/8, PDF margin 7.7L\n11/10/2026 SEYMOUR 1100m (S), BM74: 5/14, PDF margin 5L\n16/9/2026 CAULFIELD HEATH 1000m (G), BM78: 6/10, PDF margin 2.2L\n28/3/2026 FLEMINGTON 1100m (H), OPEN: 5/8, PDF margin 1.4L\n13/3/2026 CRANBOURNE 1200m (G), BM78: 5/9, PDF margin 4.9L",
               "horse": "VIOLET LOVEBUG",
               "barrier": 8,
               "trainer": "T DOUDLE",
               "jockey": "D BATES",
               "weight_kg": 58,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "SCRATCHED",
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 19,
+              "statistics": "Career 4-2-11; Distance 4-0-5",
+              "performance_stats": {
+                "Car": "4-2-11",
+                "Crs": "-",
+                "Dist": "4-0-5"
+              }
             },
             {
               "tab": 10,
@@ -2614,7 +2710,7 @@
             },
             {
               "tab": 13,
-              "form": "11",
+              "form": "28/10/2026 BENDIGO 1100m (G), BM66: 1/11, PDF margin 0.4L\n10/10/2026 MORPHETTVILLE 1050m (G), MDN: 1/11, PDF margin 0.6L\n14/11/2026 MORPHETTVILLE PARKS 1000m (S), BM70: 2/7, PDF margin 1.5L\n21/3/2026 MORPHETTVILLE PARKS 1000m (G), CL2: 1/6, PDF margin 0.5L\n9/3/2026 MORPHETTVILLE 1050m (G), BM0-62: 1/11, PDF margin 0.7L\n4/2/2026 MURRAY BDGE 900m (G), MDN: 1/10, PDF margin 3.1L\n27/3/2025 ARARAT 1106m (G), MDN: 2/6, PDF margin 0.5L\n11/4/2026 CAULFIELD 1200m (S), OPEN: 4/7, PDF margin 5L\n21/3/2026 CAULFIELD 1200m (G), OPEN Group G3: 4/9, PDF margin 2.4L\n11/10/2025 CAULFIELD 1200m (G), OPEN: 9/13, PDF margin 5.8L\n20/9/2025 CAULFIELD 1400m (G), OPEN Group LR: 5/11, PDF margin 2.8L\n3/9/2025 SANDOWN-HILLSIDE 1300m (G), BM64: 1/7, PDF margin 2.3L\n11/11/2026 BALLARAT 1000m (G), CL1: 2/8, PDF margin 0.1L\n18/10/2026 HORSHAM 1100m (G), BM62: 7/11, PDF margin 4.1L\n9/10/2026 BALLARAT 1000m (G), BM56: 3/9, PDF margin 1.1L\n14/9/2026 HAMILTON 1100m (S), BM56: 9/11, PDF margin 7.4L\n19/5/2026 HORSHAM 1100m (H), MDN: 1/7, PDF margin 1L",
               "horse": "PRESTIGE LUCKY",
               "barrier": 4,
               "trainer": "M JENKINS",
@@ -2626,6 +2722,14 @@
                 "average_early_speed": 16,
                 "average_finishing_speed": 18,
                 "jockey_rating": 2.9
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 17,
+              "statistics": "Career 2-0-2; Distance 2-0-2",
+              "performance_stats": {
+                "Car": "2-0-2 100%-100%",
+                "Crs": "-",
+                "Dist": "2-0-2 100%-100%"
               }
             },
             {
@@ -2764,7 +2868,7 @@
             },
             {
               "tab": 6,
-              "form": "00051",
+              "form": "15/11/2026 DONALD 1620m (G), BM66: 1/11, PDF margin 0.5L\n28/10/2026 BENDIGO 1600m (G), BM70: 5/12, PDF margin 2.8L\n10/10/2026 HAMILTON 1600m (S), BM70: 12/13, PDF margin 10.3L\n25/9/2026 CRANBOURNE 1400m (G), BM70: 12/12, PDF margin 4.6L\n9/9/2026 SANDOWN-HILLSIDE 1400m (S), BM78: 10/14, PDF margin 5.2L\n14/11/2026 SANDOWN-HILLSIDE 1300m (H), BM74: 6/7, PDF margin 3L\n6/11/2025 FLEMINGTON 2500m (G), OPEN Group G1: 11/13, PDF margin 19.7L\n18/10/2025 CAULFIELD 2000m (G), OPEN Group G3: 2/13, PDF margin 0.8L\n4/10/2025 FLEMINGTON 1600m (G), OPEN Group G2: 2/10, PDF margin 0.1L\n17/9/2025 CANTERBURY 1550m (G), BM72: 1/6, PDF margin 0.6L\n28/11/2026 SANDOWN-HILLSIDE 1600m (H), BM78: 9/11, PDF margin 8.4L\n7/11/2026 FLEMINGTON 1600m (G), BM84: 3/12, PDF margin 3.9L\n30/5/2026 EAGLE FARM 2400m (S), OPEN Group G1: 15/18, PDF margin 15.9L\n21/5/2026 IPSWICH 2180m (H), OPEN: 5/12, PDF margin 2.4L\n2/5/2026 EAGLE FARM 1600m (H), OPEN Group G2: 11/14, PDF margin 7.2L\n15/11/2026 STRATHALBYN 1350m (S), BM70: 3/14, PDF margin 1.1L\n13/12/2025 GAWLER 2100m (G), BM78: 6/9, PDF margin 4.6L\n6/12/2025 BALLARAT 2000m (S), BM84: 10/13, PDF margin 5.9L\n4/11/2025 FLEMINGTON 2000m (S), BM80: 1/13, PDF margin 0.2L\n11/10/2025 MURRAY BDGE 1400m (G), BM72: 8/16, PDF margin 2.6L",
               "horse": "BRUNG KING",
               "barrier": 8,
               "trainer": "H DWYER",
@@ -2776,6 +2880,14 @@
                 "average_early_speed": 16.7,
                 "average_finishing_speed": 17.4,
                 "jockey_rating": 1.7
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 20,
+              "statistics": "Career 8-8-35; Course 1-2-4; Distance 1-1-6",
+              "performance_stats": {
+                "Car": "8-8-35",
+                "Crs": "1-2-4",
+                "Dist": "1-1-6"
               }
             },
             {
@@ -2823,7 +2935,7 @@
             },
             {
               "tab": 10,
-              "form": "x13x5",
+              "form": "7/11/2026 GEELONG 1518m (S), BM78: 5/13, PDF margin 2.9L\n21/3/2026 CAULFIELD 1400m (G), BM84: 3/11, PDF margin 2.1L\n28/2/2026 WANGARATTA 1300m (G), BM70: 1/9, PDF margin 0.1L\n7/11/2026 GEELONG 1518m (S), BM78: 8/13, PDF margin 5.9L\n21/10/2026 GEELONG 1200m (G), BM84: 9/9, PDF margin 6.4L\n25/4/2026 MORPHETTVILLE 1600m (G), OPEN Group G2: 16/17, PDF margin 5.8L\n11/4/2026 MORPHETTVILLE 1529m (S), Qlty Group LR: 10/12, PDF margin 6L\n7/2/2026 MORPHETTVILLE 1600m (G), BM78: 1/9, PDF margin 0.4L",
               "horse": "TAUNG",
               "barrier": 11,
               "trainer": "M CUMANI",
@@ -2835,6 +2947,14 @@
                 "average_early_speed": 16,
                 "average_finishing_speed": 16.9,
                 "jockey_rating": 2
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 8,
+              "statistics": "Career 4-4-15; Distance 0-1-2",
+              "performance_stats": {
+                "Car": "4-4-15",
+                "Crs": "-",
+                "Dist": "0-1-2"
               }
             },
             {
@@ -2855,7 +2975,7 @@
             },
             {
               "tab": 12,
-              "form": "7x527",
+              "form": "4/11/2026 KYNETON 1454m (H), BM70: 7/8, PDF margin 6.6L\n21/10/2026 GEELONG 1300m (G), BM70: 2/8, PDF margin 2.8L\n30/9/2026 BALLARAT 1200m (G), BM66: 5/8, PDF margin 3.9L\n18/3/2026 CAULFIELD HEATH 1500m (G), BM66: 7/8, PDF margin 5.7L\n24/1/2026 CAULFIELD 1400m (G), BM70: 11/11, PDF margin 6.9L\n8/11/2026 ARARAT 1300m (G), OPEN: 4/11, PDF margin 2.8L\n24/10/2026 MORPHETTVILLE 1200m (S), BM84: 6/9, PDF margin 3.1L\n26/9/2026 MURRAY BDGE 1200m (G), BM68: 9/12, PDF margin 3.9L\n17/7/2026 MILDURA 1400m (G), OPEN: 13/13, PDF margin 26.4L\n27/6/2026 MORPHETTVILLE PARKS 1568m (S), BM78: 10/10, PDF margin 7L\n7/11/2026 GEELONG 1518m (S), BM78: 6/13, PDF margin 3.4L\n10/10/2026 HAMILTON 1600m (S), BM70: 11/13, PDF margin 6.8L\n26/9/2026 MURRAY BDGE 1600m (G), BM74: 7/10, PDF margin 2.3L\n9/9/2026 SANDOWN-HILLSIDE 1400m (S), BM70: 1/8, PDF margin 0.5L\n1/7/2026 SANDOWN-LAKESIDE 1600m (H), BM70: 6/12, PDF margin 3.1L\n18/11/2026 SANDOWN-LAKESIDE 1400m (G), BM66: 1/9, PDF margin 0.3L\n21/10/2026 GEELONG 1400m (G), BM66: 1/11, PDF margin 3L\n11/10/2026 SEYMOUR 1200m (S), BM70: 7/10, PDF margin 1.8L\n18/9/2026 BALLARAT 1200m (G), BM62: 10/12, PDF margin 5.6L\n3/4/2026 BALLARAT 1400m (G), CL3: 3/8, PDF margin 2L\n5/11/2026 FLEMINGTON 1700m (S), BM70: 15/16, PDF margin 14.9L\n21/10/2026 GEELONG 1700m (G), BM70: 5/12, PDF margin 2L\n25/9/2026 CRANBOURNE 1400m (G), BM70: 10/12, PDF margin 3.8L\n25/4/2026 MORPHETTVILLE 2000m (G), OPEN Group G1: 8/16, PDF margin 6.9L\n11/4/2026 MORPHETTVILLE 1800m (S), OPEN Group G3: 14/16, PDF margin 11L\n21/11/2026 CRANBOURNE 1600m (S), BM74: 4/8, PDF margin 7.3L\n7/11/2026 GEELONG 1518m (S), BM78: 4/13, PDF margin 2.2L\n21/10/2026 GEELONG 1300m (G), BM70: 7/8, PDF margin 6.1L\n23/5/2026 MURRAY BDGE 1600m (S), BM76: 2/9, PDF margin 0.2L\n26/4/2026 SEYMOUR 1600m (S), BM78: 1/10, PDF margin 0.5L\n27/11/2026 PAKENHAM 1600m (S), BM66: 1/6, PDF margin 0.5L\n11/11/2026 BALLARAT 1400m (G), BM66: 2/10, PDF margin 0.3L\n21/10/2026 GEELONG 1500m (G), BM78: 6/11, PDF margin 5.1L\n4/10/2026 BENDIGO 1600m (S), BM66: 3/12, PDF margin 1.4L\n20/9/2026 BENDIGO 1400m (G), BM66: 3/10, PDF margin 2.5L\n21/11/2026 CRANBOURNE 1400m (S), CL3: 3/8, PDF margin 2.3L\n5/11/2026 FLEMINGTON 1400m (S), BM90: 3/14, PDF margin 3.5L\n23/10/2026 CRANBOURNE 1200m (G), BM70: 7/9, PDF margin 7L\n13/6/2026 SANDOWN-HILLSIDE 1400m (H), BM74: 12/12, PDF margin 20.8L\n5/7/2025 FLEMINGTON 1600m (S), Qlty: 9/9, PDF margin 20.8L",
               "horse": "DELIVERING",
               "barrier": 7,
               "trainer": "C MAHER",
@@ -2867,6 +2987,14 @@
                 "average_early_speed": 16,
                 "average_finishing_speed": 16.5,
                 "jockey_rating": 4.3
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 40,
+              "statistics": "Career 6-11-30; Course 0-1-3",
+              "performance_stats": {
+                "Car": "6-11-30",
+                "Crs": "0-1-3",
+                "Dist": "-"
               }
             },
             {
@@ -2968,14 +3096,22 @@
             },
             {
               "tab": 20,
-              "form": "6x075",
+              "form": "27/11/2026 MT GAMBIER 1800m (G), BM66: 5/7, PDF margin 3.6L\n15/11/2026 DONALD 1620m (G), OPEN: 7/7, PDF margin 7.2L\n28/10/2026 BENDIGO 1400m (G), BM78: 13/14, PDF margin 10.1L\n22/5/2026 MT GAMBIER 2050m (S), OPEN: 6/8, PDF margin 17.6L\n5/5/2026 WARRNAMBOOL 1700m (H), OPEN: 2/12, PDF margin 0.8L",
               "horse": "VAN ROY",
               "barrier": 10,
               "trainer": "A PURCELL",
               "jockey": "",
               "weight_kg": 58,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "SCRATCHED",
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 9-17-57; Course 0-0-1; Distance 3-3-15",
+              "performance_stats": {
+                "Car": "9-17-57",
+                "Crs": "0-0-1",
+                "Dist": "3-3-15"
+              }
             }
           ],
           "active_runner_count": 14,
@@ -3022,7 +3158,7 @@
             },
             {
               "tab": 3,
-              "form": "2312",
+              "form": "14/11/2026 SANDOWN-HILLSIDE 1600m (H), OPEN Group G2: 2/11, PDF margin 4.3L\n7/11/2026 GEELONG 1318m (S), MDN: 1/10, PDF margin 5.8L\n27/10/2026 SWAN HILL 1200m (S), MDN: 3/8, PDF margin 0.8L\n10/10/2026 HAMILTON 1200m (S), MDN: 2/11, PDF margin 0.8L",
               "horse": "MAGNA SENTENTIA",
               "barrier": 6,
               "trainer": "T WEIR",
@@ -3034,11 +3170,19 @@
                 "average_early_speed": 16.1,
                 "average_finishing_speed": 17.9,
                 "jockey_rating": 3.5
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 4,
+              "statistics": "Career 1-3-4",
+              "performance_stats": {
+                "Car": "1-3-4",
+                "Crs": "-",
+                "Dist": "-"
               }
             },
             {
               "tab": 4,
-              "form": "6x261",
+              "form": "13/11/2026 GEELONG 1235m (G), MDN: 1/7, PDF margin 0.1L\n28/10/2026 BENDIGO 1000m (G), MDN: 6/7, PDF margin 1.5L\n6/6/2026 FLEMINGTON 1100m (H), OPEN: 6/6, PDF margin 3.9L\n16/5/2026 FLEMINGTON 1400m (G), OPEN: 7/11, PDF margin 6.3L",
               "horse": "RESONANT",
               "barrier": 11,
               "trainer": "B, W & JD HAYES",
@@ -3050,11 +3194,19 @@
                 "average_early_speed": 15.7,
                 "average_finishing_speed": 17.2,
                 "jockey_rating": 2.2
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 4,
+              "statistics": "Career 1-2-6; Distance 0-0-1",
+              "performance_stats": {
+                "Car": "1-2-6",
+                "Crs": "-",
+                "Dist": "0-0-1"
               }
             },
             {
               "tab": 5,
-              "form": "x3221",
+              "form": "25/11/2026 GEELONG 1300m (G), MDN: 1/9, PDF margin 2.8L\n12/11/2026 SEYMOUR 1411m (G), MDN: 2/11, PDF margin 0.1L\n27/10/2026 SWAN HILL 1200m (S), MDN: 2/8, PDF margin 0.5L\n11/10/2026 SEYMOUR 1200m (S), MDN: 3/14, PDF margin 5L\n30/5/2026 CAULFIELD 1200m (H), OPEN: 7/8, PDF margin 5.5L\n25/11/2026 GEELONG 1300m (G), MDN: 4/9, PDF margin 3.9L\n11/11/2026 BALLARAT 1200m (G), MDN: 6/10, PDF margin 2.1L\n3/11/2026 WANGARATTA 1300m (S), MDN: 4/8, PDF margin 3.4L\n26/10/2026 WANGARATTA 1300m (S), MDN: 6/12, PDF margin 4.1L\n11/10/2026 SEYMOUR 1600m (S), MDN: 9/10, PDF margin 10L\n11/11/2026 BALLARAT 1200m (G), MDN: 1/10, PDF margin 0.2L\n27/10/2026 SWAN HILL 1200m (S), MDN: 3/11, PDF margin 1.4L\n6/10/2026 MILDURA 1200m (G), MDN: 2/10, PDF margin 1.3L\n6/5/2026 WARRNAMBOOL 1200m (H), OPEN: 9/11, PDF margin 9.8L\n20/11/2026 SWAN HILL 1200m (G), MDN: 1/11, PDF margin 2.3L\n2/11/2026 BALLARAT 1200m (S), MDN: 4/10, PDF margin 1.3L\n13/11/2026 GEELONG 1235m (G), MDN: 2/7, PDF margin 0.1L\n30/10/2026 PAKENHAM 1000m (S), MDN: 3/11, PDF margin 2L\n19/6/2026 GEELONG 1125m (H), MDN: 2/11, PDF margin 0.1L\n4/11/2026 KYNETON 1203m (S), MDN: 1/9, PDF margin 1.3L\n16/10/2026 CRANBOURNE 1000m (G), MDN: 3/7, PDF margin 4.5L\n7/11/2026 GEELONG 1318m (S), MDN: 2/10, PDF margin 5.8L",
               "horse": "CARNEVALE",
               "barrier": 9,
               "trainer": "B, W & JD HAYES",
@@ -3066,6 +3218,14 @@
                 "average_early_speed": 16.1,
                 "average_finishing_speed": 18,
                 "jockey_rating": 3.3
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 22,
+              "statistics": "Career 1-3-6; Distance 0-1-1",
+              "performance_stats": {
+                "Car": "1-3-6",
+                "Crs": "-",
+                "Dist": "0-1-1"
               }
             },
             {
@@ -3166,7 +3326,7 @@
             },
             {
               "tab": 12,
-              "form": "8x223",
+              "form": "25/11/2026 GEELONG 1400m (G), MDN: 3/7, PDF margin 1.5L\n2/11/2026 BALLARAT 1200m (S), MDN: 2/10, PDF margin 0.4L\n17/10/2026 BENDIGO 1000m (G), MDN: 2/9, PDF margin 3L\n16/5/2026 FLEMINGTON 1400m (G), OPEN: 8/11, PDF margin 6.6L\n30/4/2026 BALLARAT 1200m (G), MDN: 3/9, PDF margin 1.4L",
               "horse": "BELLA BLAZE",
               "barrier": 10,
               "trainer": "M PAYNE",
@@ -3178,6 +3338,14 @@
                 "average_early_speed": 15.5,
                 "average_finishing_speed": 17.8,
                 "jockey_rating": 1.8
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 0-4-5; Course 0-2-2; Distance 0-1-2",
+              "performance_stats": {
+                "Car": "0-4-5 0%-80%",
+                "Crs": "0-2-2 0%-100%",
+                "Dist": "0-1-2 0%-50%"
               }
             }
           ],
@@ -3193,7 +3361,7 @@
           "runners": [
             {
               "tab": 1,
-              "form": "6x100",
+              "form": "21/11/2026 CRANBOURNE 1200m (S), OPEN: 11/14, PDF margin 4.1L\n31/10/2026 FLEMINGTON 1100m (G), OPEN Group G3: 14/16, PDF margin 9.8L\n17/10/2026 CAULFIELD 1100m (G), OPEN Group LR: 1/9, PDF margin 0.4L\n2/5/2026 BENDIGO 1100m (G), BM84: 6/12, PDF margin 4L\n18/4/2026 MORNINGTON 1200m (G), OPEN Group LR: 9/13, PDF margin 4.6L\n21/11/2026 CRANBOURNE 1200m (S), OPEN: 14/14, PDF margin 5.4L\n5/11/2026 FLEMINGTON 1000m (G), OPEN Group LR: 2/11, PDF margin 0.3L\n24/10/2026 FLEMINGTON 1000m (G), OPEN: 9/10, PDF margin 2.9L\n26/9/2026 MORNINGTON 1000m (S), BM84: 8/11, PDF margin 4.3L\n9/5/2026 CAULFIELD 1000m (S), BM84: 6/12, PDF margin 3.4L\n21/11/2026 MORPHETTVILLE 1200m (G), OPEN: 5/16, PDF margin 2.3L\n24/10/2026 MORPHETTVILLE 1200m (S), BM84: 1/9, PDF margin 0.8L\n17/10/2026 MORPHETTVILLE 1050m (G), BM80: 2/13, PDF margin 0.2L\n6/10/2026 MILDURA 1000m (G), BM62: 1/7, PDF margin 0.5L\n26/9/2026 MURRAY BDGE 1000m (G), BM74: 10/15, PDF margin 5.2L\n5/6/2026 SWAN HILL 1200m (S), OPEN: 5/11, PDF margin 2.7L\n6/5/2026 WARRNAMBOOL 1200m (H), OPEN Group LR: 9/11, PDF margin 7.9L\n3/4/2026 BALLARAT 1100m (G), OPEN: 13/14, PDF margin 9.8L\n7/3/2026 FLEMINGTON 1100m (G), BM84: 3/8, PDF margin 2.3L\n11/10/2025 MURRAY BDGE 1200m (G), OPEN: 5/6, PDF margin 3.9L\n14/11/2026 SANDOWN-HILLSIDE 1000m (S), OPEN Group LR: 2/8, PDF margin 1.3L\n24/10/2026 FLEMINGTON 1000m (G), OPEN: 2/10, PDF margin 0.1L\n10/10/2026 MORPHETTVILLE 1050m (G), BM0-68: 1/11, PDF margin 0.6L\n30/5/2026 CAULFIELD 1100m (H), OPEN: 9/10, PDF margin 7.2L\n9/5/2026 MORPHETTVILLE 1050m (S), BM64: 1/13, PDF margin 1L",
               "horse": "GENTLE STEEL",
               "barrier": 2,
               "trainer": "J SANDHU",
@@ -3205,6 +3373,17 @@
                 "average_early_speed": 17.4,
                 "average_finishing_speed": 17.9,
                 "jockey_rating": 1.9
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 25,
+              "statistics": "Career 6-0-14; Distance 2-0-4; Good 43%-43%",
+              "performance_stats": {
+                "Car": "6-0-14",
+                "Crs": "-",
+                "Dist": "2-0-4",
+                "Good": "43%-43%",
+                "Soft": null,
+                "Heavy": null
               }
             },
             {
@@ -3273,7 +3452,7 @@
             },
             {
               "tab": 6,
-              "form": "9x048",
+              "form": "5/11/2026 FLEMINGTON 1000m (G), OPEN Group LR: 8/11, PDF margin 1.7L\n24/10/2026 FLEMINGTON 1000m (G), OPEN: 4/10, PDF margin 0.7L\n26/9/2026 MORNINGTON 1000m (S), BM84: 10/11, PDF margin 5.9L\n16/5/2026 FLEMINGTON 1200m (G), OPEN Group LR: 9/14, PDF margin 4.7L\n3/4/2026 BALLARAT 1100m (G), OPEN: 4/14, PDF margin 3.6L\n9/5/2026 CAULFIELD 1000m (S), BM84: 10/12, PDF margin 5.3L\n3/4/2026 BALLARAT 1100m (G), OPEN: 11/14, PDF margin 9L\n13/3/2026 CRANBOURNE 955m (G), BM84: 1/6, PDF margin 0.8L\n6/2/2026 CRANBOURNE 955m (G), BM78: 1/7, PDF margin 0.4L\n3/1/2026 GEELONG 1100m (G), BM84: 4/8, PDF margin 1.9L\n7/11/2026 FLEMINGTON 1100m (G), BM80: 5/14, PDF margin 1.9L\n31/10/2026 FLEMINGTON 1200m (G), OPEN Group G3: 5/19, PDF margin 1.7L\n14/10/2026 CAULFIELD 1100m (G), BM78: 6/13, PDF margin 1.8L\n26/9/2026 MORNINGTON 1200m (S), BM84: 6/10, PDF margin 2.4L\n6/6/2026 EAGLE FARM 1200m (S), BM85: 5/11, PDF margin 2L",
               "horse": "PHILOSOPHER",
               "barrier": 8,
               "trainer": "E JUSUFOVIC",
@@ -3285,6 +3464,17 @@
                 "average_early_speed": 16.8,
                 "average_finishing_speed": 18.7,
                 "jockey_rating": 1.6
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 15,
+              "statistics": "Career 7-6-37; Course 0-0-2; Distance 7-4-29; Good 17%-17%; Soft 19%-35%",
+              "performance_stats": {
+                "Car": "7-6-37",
+                "Crs": "0-0-2",
+                "Dist": "7-4-29",
+                "Good": "17%-17%",
+                "Soft": "19%-35%",
+                "Heavy": null
               }
             },
             {
@@ -3321,7 +3511,7 @@
             },
             {
               "tab": 9,
-              "form": "0x070",
+              "form": "21/11/2026 CRANBOURNE 1000m (S), BM74: 10/10, PDF margin 13.8L\n14/11/2026 SANDOWN-HILLSIDE 1000m (S), OPEN Group LR: 7/8, PDF margin 7.1L\n24/10/2026 FLEMINGTON 1000m (G), OPEN: 10/10, PDF margin 7.4L\n13/6/2026 SANDOWN-HILLSIDE 1000m (S), BM84: 10/12, PDF margin 11L\n9/5/2026 GOLD COAST 1000m (G), Qlty: 9/10, PDF margin 7.1L\n14/11/2026 SANDOWN-HILLSIDE 1000m (S), OPEN Group LR: 4/8, PDF margin 4L\n23/10/2026 CRANBOURNE 955m (G), BM78: 1/9, PDF margin 3L\n19/9/2026 MORPHETTVILLE PARKS 1000m (G), CL2: 1/6, PDF margin 2.7L",
               "horse": "UNFLINCHING",
               "barrier": 1,
               "trainer": "S MATHRICK",
@@ -3333,6 +3523,14 @@
                 "average_early_speed": 17.1,
                 "average_finishing_speed": 17.9,
                 "jockey_rating": 1.7
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 8,
+              "statistics": "Career 7-7-28; Distance 7-7-26",
+              "performance_stats": {
+                "Car": "7-7-28",
+                "Crs": "-",
+                "Dist": "7-7-26"
               }
             },
             {
@@ -3498,7 +3696,7 @@
             },
             {
               "tab": 10,
-              "form": "21131",
+              "form": "3/11/2026 FLEMINGTON 2000m (S), BM80: 1/18, PDF margin 2.8L\n14/10/2026 CAULFIELD 2000m (G), BM78: 3/13, PDF margin 0.4L\n30/9/2026 BALLARAT 1600m (G), BM66: 1/12, PDF margin 0.3L\n10/9/2026 SEYMOUR 1600m (S), BM62: 1/10, PDF margin 4.3L\n28/8/2026 GEELONG 1347m (S), BM62: 2/9, PDF margin 1.8L\n18/11/2026 SANDOWN-LAKESIDE 2100m (G), BM70: 1/7, PDF margin 2L\n31/10/2026 MORTLAKE 2000m (S), BM78: 2/9, PDF margin 4.8L\n10/10/2026 HAMILTON 1600m (S), BM70: 7/13, PDF margin 4.3L\n13/6/2026 MURRAY BDGE 2000m (S), BM78: 6/11, PDF margin 4.3L\n24/5/2026 BALLARAT 2024m (G), BM66: 1/12, PDF margin 0.2L\n5/11/2026 FLEMINGTON 1800m (G), BM90: 7/13, PDF margin 6.3L\n23/10/2026 CRANBOURNE 1600m (G), BM78: 8/10, PDF margin 7.2L\n13/6/2026 EAGLE FARM 3200m (H), Qlty Group G2: 8/10, PDF margin 18.2L\n30/5/2026 EAGLE FARM 2400m (S), Qlty Group G3: 9/14, PDF margin 10.3L\n16/5/2026 FLEMINGTON 1800m (G), BM84: 4/10, PDF margin 2.4L\n5/11/2026 FLEMINGTON 1700m (S), BM70: 1/16, PDF margin 0.1L\n25/4/2026 FLEMINGTON 1800m (G), BM74: 7/14, PDF margin 5.5L\n4/4/2026 CAULFIELD 1600m (G), BM78: 4/7, PDF margin 2.4L\n11/3/2026 SANDOWN-HILLSIDE 1600m (G), BM70: 3/7, PDF margin 3.5L\n12/2/2026 PAKENHAM 1400m (G), BM66: 4/8, PDF margin 2.9L\n14/11/2026 SANDOWN-HILLSIDE 1800m (H), BM74: 3/10, PDF margin 0.8L\n23/10/2026 CRANBOURNE 1600m (G), BM78: 2/10, PDF margin 0.8L\n2/5/2026 MORPHETTVILLE 2518m (S), OPEN Group G1: 15/16, PDF margin 13.5L\n28/3/2026 TRENTHAM 2100m (S), SW Group G3: 1/11, PDF margin 1.52L\n7/3/2026 ELLERSLIE 2400m (G), SW Group G1: 3/16, PDF margin 1.64L\n7/11/2026 FLEMINGTON 1600m (G), BM84: 9/12, PDF margin 6.5L\n6/6/2026 EAGLE FARM 2200m (G), OPEN Group G1: 15/18, PDF margin 8.3L\n2/5/2026 MORPHETTVILLE 2518m (S), OPEN Group G1: 10/16, PDF margin 8.2L\n25/4/2026 FLEMINGTON 2800m (G), OPEN Group LR: 1/17, PDF margin 3.5L\n14/4/2026 DONALD 2200m (G), BM62: 1/9, PDF margin 1.3L\n21/11/2026 CRANBOURNE 1600m (S), BM74: 1/8, PDF margin 2.5L\n31/10/2026 FLEMINGTON 1600m (G), OPEN Group G1: 8/11, PDF margin 9.2L\n19/9/2026 CAULFIELD 1800m (G), BM74: 2/13, PDF margin 0.5L\n29/8/2026 CAULFIELD 1800m (S), BM78: 2/14, PDF margin 1L\n8/8/2026 CAULFIELD HEATH 1600m (S), BM74: 2/11, PDF margin 0.1L\n14/11/2026 SANDOWN-HILLSIDE 1800m (H), BM74: 4/10, PDF margin 1.1L\n28/10/2026 BENDIGO 1600m (G), BM70: 6/12, PDF margin 3.3L\n16/5/2026 FLEMINGTON 1800m (G), BM84: 10/10, PDF margin 6.5L\n2/5/2026 BENDIGO 1600m (G), BM74: 10/14, PDF margin 5.5L\n18/4/2026 MORNINGTON 1600m (G), BM84: 8/9, PDF margin 3.2L\n10/10/2026 HAMILTON 1600m (S), BM70: 5/13, PDF margin 3.3L\n9/9/2026 SANDOWN-HILLSIDE 1600m (S), BM84: 9/13, PDF margin 4.9L\n19/8/2026 SANDOWN-LAKESIDE 1400m (S), BM66: 14/14, PDF margin 9.4L\n5/11/2025 KYNETON 2006m (H), OPEN: 2/8, PDF margin 0.3L",
               "horse": "YAUSON",
               "barrier": 14,
               "trainer": "G WATERHOUSE & A BOTT",
@@ -3510,6 +3708,14 @@
                 "average_early_speed": 16,
                 "average_finishing_speed": 17.4,
                 "jockey_rating": 3.2
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 44,
+              "statistics": "Career 4-2-8; Course 1-0-2; Distance 1-1-3",
+              "performance_stats": {
+                "Car": "4-2-8",
+                "Crs": "1-0-2",
+                "Dist": "1-1-3"
               }
             },
             {
@@ -3642,7 +3848,7 @@
             },
             {
               "tab": 19,
-              "form": "28128",
+              "form": "14/11/2026 SANDOWN-HILLSIDE 1800m (H), BM74: 8/10, PDF margin 3.9L\n23/9/2026 GEELONG 2440m (G), BM78: 2/7, PDF margin 0.8L\n8/8/2026 CAULFIELD HEATH 1800m (S), BM74: 8/12, PDF margin 7.9L\n8/7/2026 SANDOWN-LAKESIDE 2125m (H), BM70: 2/15, PDF margin 0.1L\n15/11/2026 MOE 2050m (S), OPEN: 6/8, PDF margin 2.3L\n5/11/2026 FLEMINGTON 1800m (G), BM90: 5/13, PDF margin 5.3L\n11/10/2026 SEYMOUR 1600m (S), OPEN Group LR: 5/13, PDF margin 2.1L\n19/9/2026 CAULFIELD 1800m (G), BM74: 12/13, PDF margin 8.4L\n29/8/2026 CAULFIELD 1400m (S), BM84: 8/16, PDF margin 5.3L",
               "horse": "DRAGOON",
               "barrier": 7,
               "trainer": "G EURELL",
@@ -3654,6 +3860,14 @@
                 "average_early_speed": 15.5,
                 "average_finishing_speed": 17,
                 "jockey_rating": 0
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 9,
+              "statistics": "Career 5-8-27; Distance 0-1-1",
+              "performance_stats": {
+                "Car": "5-8-27",
+                "Crs": "-",
+                "Dist": "0-1-1"
               }
             },
             {
@@ -3717,7 +3931,7 @@
             },
             {
               "tab": 3,
-              "form": "00426",
+              "form": "7/11/2026 FLEMINGTON 2600m (G), Qlty Group G3: 6/10, PDF margin 4.3L\n28/10/2026 BENDIGO 2400m (G), OPEN Group G3: 2/13, PDF margin 0.8L\n21/10/2026 GEELONG 2400m (G), OPEN Group G3: 4/13, PDF margin 4.3L\n3/10/2026 FLEMINGTON 2520m (H), OPEN Group G3: 10/13, PDF margin 8.7L\n19/9/2026 CAULFIELD 2000m (G), Qlty Group G3: 10/16, PDF margin 2.7L\n14/11/2026 SANDOWN-HILLSIDE 2400m (S), OPEN Group G2: 8/11, PDF margin 7.7L\n31/10/2026 RANDWICK 2000m (G), Qlty Group LR: 1/11, PDF margin 0.6L\n19/9/2026 RANDWICK 2000m (G), OPEN Group G2: 7/14, PDF margin 3.6L\n5/9/2026 RANDWICK 1600m (G), OPEN Group G2: 5/9, PDF margin 2.9L\n23/8/2026 GOULBURN 1400m (G), OPEN: 9/16, PDF margin 3.3L\n28/11/2026 ROSEHILL 2000m (G), Qlty Group LR: 4/13, PDF margin 1.7L\n3/11/2026 RANDWICK 1600m (G), Qlty Group LR: 13/20, PDF margin 4.8L\n10/10/2026 CAULFIELD 1400m (G), OPEN Group LR: 7/14, PDF margin 3.3L\n6/6/2026 FLEMINGTON 2000m (H), BM100: 5/14, PDF margin 1.5L\n1/5/2026 WAGGA 2000m (G), OPEN Group LR: 1/14, PDF margin 1L\n5/11/2026 FLEMINGTON 1600m (S), OPEN Group LR: 3/10, PDF margin 1.1L\n18/10/2025 CAULFIELD 2400m (G), OPEN Group G1: 17/18, PDF margin 12.9L\n4/10/2025 FLEMINGTON 2520m (G), OPEN Group G3: 7/16, PDF margin 6.8L\n13/9/2025 FLEMINGTON 2500m (G), Qlty Group G3: 1/12, PDF margin 0.4L\n30/8/2025 CAULFIELD 2000m (S), Qlty: 1/14, PDF margin 0.4L\n14/11/2026 SANDOWN-HILLSIDE 2400m (S), OPEN Group G2: 4/11, PDF margin 2.6L\n7/11/2026 FLEMINGTON 2600m (G), Qlty Group G3: 3/10, PDF margin 3.8L\n24/10/2026 FLEMINGTON 2500m (G), OPEN Group G2: 12/16, PDF margin 4.3L\n10/10/2026 CAULFIELD 2000m (G), OPEN Group G1: 6/6, PDF margin 11.5L\n27/9/2026 CAULFIELD 2000m (G), Qlty Group G3: 10/13, PDF margin 8.9L\n24/10/2026 FLEMINGTON 2500m (G), OPEN Group G2: 15/16, PDF margin 6.1L\n3/10/2026 RANDWICK 2400m (S), OPEN Group G2: 8/9, PDF margin 7.4L\n19/9/2026 CAULFIELD 2000m (G), Qlty Group G3: 8/16, PDF margin 2L\n29/8/2026 CAULFIELD 1700m (S), OPEN Group LR: 3/16, PDF margin 1.2L\n9/5/2026 MORPHETTVILLE 1600m (S), OPEN Group G3: 5/12, PDF margin 3.3L",
               "horse": "BERKELEY SQUARE",
               "barrier": 16,
               "trainer": "D O'SULLIVAN",
@@ -3729,6 +3943,17 @@
                 "average_early_speed": 15.9,
                 "average_finishing_speed": 17.5,
                 "jockey_rating": 1.7
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 30,
+              "statistics": "Career 10-11-47; Course 2-0-2; Distance 4-3-17; Good 25%-37%; Soft 40%-60%; Heavy 21%-44%",
+              "performance_stats": {
+                "Car": "10-11-47",
+                "Crs": "2-0-2",
+                "Dist": "4-3-17",
+                "Good": "25%-37%",
+                "Soft": "40%-60%",
+                "Heavy": "21%-44%"
               }
             },
             {
@@ -3813,7 +4038,7 @@
             },
             {
               "tab": 9,
-              "form": "38824",
+              "form": "22/11/2026 KILMORE 2000m (S), OPEN Group LR: 4/12, PDF margin 4L\n7/11/2026 FLEMINGTON 2000m (G), OPEN Group G2: 2/16, PDF margin 0.8L\n24/10/2026 FLEMINGTON 2040m (G), OPEN Group G3: 8/15, PDF margin 2.5L\n10/10/2026 CAULFIELD 1600m (G), OPEN Group G1: 8/15, PDF margin 3L\n27/9/2026 CAULFIELD 1600m (G), OPEN Group G2: 3/9, PDF margin 2.3L\n28/11/2026 SANDOWN-HILLSIDE 1800m (H), Qlty Group G3: 4/9, PDF margin 3.4L\n3/11/2026 FLEMINGTON 1800m (S), OPEN Group LR: 8/10, PDF margin 6.5L\n11/10/2026 SEYMOUR 1600m (S), OPEN Group LR: 1/13, PDF margin 0.3L\n18/9/2026 BALLARAT 1600m (G), OPEN: 3/14, PDF margin 3L\n18/4/2026 MORNINGTON 2400m (G), OPEN Group LR: 12/14, PDF margin 9.8L\n22/11/2026 KILMORE 2000m (S), OPEN Group LR: 1/12, PDF margin 1.5L\n7/11/2026 FLEMINGTON 2000m (G), OPEN Group G2: 5/16, PDF margin 1.5L\n24/10/2026 FLEMINGTON 2040m (G), OPEN Group G3: 5/15, PDF margin 0.7L\n10/10/2026 CAULFIELD 1600m (G), OPEN Group G3: 8/12, PDF margin 7L\n19/9/2026 CAULFIELD 1400m (G), BM84: 11/12, PDF margin 4.1L\n22/11/2026 KILMORE 2000m (S), OPEN Group LR: 9/12, PDF margin 5.6L\n3/11/2026 FLEMINGTON 2000m (S), BM80: 3/18, PDF margin 2.8L\n14/10/2026 CAULFIELD 2000m (G), OPEN Group G3: 7/12, PDF margin 4.3L\n6/6/2026 GB - EPSOM DOWNS 2414m (S), HCP: 7/13, PDF margin 19.6L\n15/11/2026 DONALD 1620m (G), OPEN: 3/7, PDF margin 3.8L\n1/5/2026 WAGGA 2000m (G), OPEN Group LR: 14/14, PDF margin 21L\n4/4/2026 CAULFIELD 2000m (G), OPEN Group G3: 4/14, PDF margin 1.9L\n21/3/2026 ROSEHILL 1900m (S), OPEN Group G3: 4/14, PDF margin 2.6L\n7/3/2026 RANDWICK 1600m (G), Qlty Group G3: 6/12, PDF margin 3.2L\n22/11/2026 KILMORE 2000m (S), OPEN Group LR: 2/12, PDF margin 1.5L\n5/11/2026 FLEMINGTON 1800m (G), BM90: 9/13, PDF margin 7.2L\n11/10/2026 SEYMOUR 1600m (S), OPEN Group LR: 9/13, PDF margin 3.7L\n18/4/2026 MORNINGTON 2400m (G), OPEN Group LR: 14/14, PDF margin 35.2L\n21/3/2026 ROSEHILL 2400m (S), Qlty Group G3: 13/14, PDF margin 10.3L\n22/11/2026 KILMORE 2000m (S), OPEN Group LR: 7/12, PDF margin 5.1L\n5/11/2026 FLEMINGTON 1800m (G), BM90: 12/13, PDF margin 17.7L\n2/5/2026 MORPHETTVILLE 2518m (S), OPEN Group G1: 4/16, PDF margin 1.3L\n11/4/2026 CAULFIELD 2400m (S), OPEN Group LR: 1/14, PDF margin 1.3L\n21/3/2026 CAULFIELD 2000m (G), OPEN Group G2: 5/12, PDF margin 2.5L\n3/11/2026 FLEMINGTON 2800m (S), BM96: 13/18, PDF margin 8L\n17/10/2026 RANDWICK 2600m (S), OPEN Group G3: 2/10, PDF margin 0.9L\n22/8/2026 SANDOWN-HILLSIDE 2400m (H), OPEN: 3/10, PDF margin 3.3L\n1/8/2026 FLEMINGTON 2520m (G), BM84: 6/7, PDF margin 6L\n18/7/2026 FLEMINGTON 2800m (S), OPEN: 3/10, PDF margin 0.3L\n22/11/2026 KILMORE 2000m (S), OPEN Group LR: 11/12, PDF margin 9.1L\n4/11/2026 KYNETON 2006m (H), OPEN: 1/8, PDF margin 3L\n25/9/2026 COLERAINE 1800m (G), OPEN: 3/11, PDF margin 0.9L\n29/8/2026 CAULFIELD 1800m (S), BM78: 5/14, PDF margin 2.8L\n18/7/2026 FLEMINGTON 2800m (S), OPEN: 10/10, PDF margin 8.2L\n21/11/2026 PENSHURST 2000m (S), BM78: 1/10, PDF margin 1.3L\n8/11/2026 ARARAT 2200m (G), OPEN: 4/12, PDF margin 0.6L\n31/10/2026 MORTLAKE 2000m (S), BM78: 1/9, PDF margin 4.8L\n24/10/2026 ST ARNAUD 2000m (G), OPEN: 1/8, PDF margin 2.3L\n18/10/2026 HORSHAM 2100m (G), OPEN: 2/9, PDF margin 1.3L\n15/11/2026 MOE 2050m (S), OPEN: 6/8, PDF margin 2.3L\n5/11/2026 FLEMINGTON 1800m (G), BM90: 5/13, PDF margin 5.3L\n11/10/2026 SEYMOUR 1600m (S), OPEN Group LR: 5/13, PDF margin 2.1L\n19/9/2026 CAULFIELD 1800m (G), BM74: 12/13, PDF margin 8.4L\n29/8/2026 CAULFIELD 1400m (S), BM84: 8/16, PDF margin 5.3L\n21/11/2026 PENSHURST 2000m (S), BM78: 7/10, PDF margin 8.7L\n8/11/2026 ARARAT 2200m (G), OPEN: 6/12, PDF margin 2.8L\n28/10/2026 BENDIGO 2400m (G), OPEN Group G3: 13/13, PDF margin 12.8L\n18/10/2026 HORSHAM 2100m (G), OPEN: 3/9, PDF margin 1.7L\n19/9/2026 CAULFIELD 1800m (G), BM74: 10/13, PDF margin 8.2L",
               "horse": "TOO DARN DISCREET",
               "barrier": 2,
               "trainer": "D O'SULLIVAN",
@@ -3825,6 +4050,17 @@
                 "average_early_speed": 15.5,
                 "average_finishing_speed": 17.9,
                 "jockey_rating": 3.4
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 59,
+              "statistics": "Career 7-5-23; Course 1-0-1; Distance 3-1-6; Good 40%-50%; Soft 30%-52%",
+              "performance_stats": {
+                "Car": "7-5-23",
+                "Crs": "1-0-1",
+                "Dist": "3-1-6",
+                "Good": "40%-50%",
+                "Soft": "30%-52%",
+                "Heavy": null
               }
             },
             {
@@ -4070,7 +4306,7 @@
             },
             {
               "tab": 5,
-              "form": "3x438",
+              "form": "3/11/2026 FLEMINGTON 1400m (G), BM90: 8/12, PDF margin 4.4L\n21/10/2026 GEELONG 1200m (G), BM84: 3/9, PDF margin 0.9L\n26/9/2026 MORNINGTON 1200m (S), BM84: 4/10, PDF margin 1.9L\n22/11/2025 CRANBOURNE 1400m (G), OPEN: 3/8, PDF margin 1.5L\n6/11/2025 FLEMINGTON 1600m (G), OPEN: 3/9, PDF margin 1.2L\n15/11/2025 DUNKELD 1800m (S), OPEN: 1/9, PDF margin 2L\n6/11/2025 FLEMINGTON 1400m (G), BM90: 8/12, PDF margin 4.5L\n15/10/2025 CAULFIELD 1440m (G), BM84: 9/12, PDF margin 4.6L\n17/5/2025 FLEMINGTON 1800m (H), BM84: 4/15, PDF margin 3.8L\n26/4/2025 MOONEE VALLEY 1600m (H), BM78: 4/7, PDF margin 3.1L",
               "horse": "KEEP YOUR COOL",
               "barrier": 3,
               "trainer": "C MAHER",
@@ -4082,6 +4318,14 @@
                 "average_early_speed": 16.3,
                 "average_finishing_speed": 17.4,
                 "jockey_rating": 2.4
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 10,
+              "statistics": "Career 6-10-24; Course 0-0-1; Distance 2-4-8",
+              "performance_stats": {
+                "Car": "6-10-24",
+                "Crs": "0-0-1",
+                "Dist": "2-4-8"
               }
             },
             {
@@ -4102,7 +4346,7 @@
             },
             {
               "tab": 7,
-              "form": "x2616",
+              "form": "14/11/2026 SANDOWN-HILLSIDE 1400m (H), BM88: 6/7, PDF margin 7L\n14/10/2026 CAULFIELD 1440m (G), BM70: 1/11, PDF margin 0.8L\n19/9/2026 CAULFIELD 1400m (G), BM84: 6/12, PDF margin 1.4L\n29/8/2026 CAULFIELD 1400m (S), BM84: 2/16, PDF margin 0.2L\n4/4/2026 CAULFIELD 1400m (G), BM84: 5/11, PDF margin 2.2L\n7/11/2026 FLEMINGTON 1600m (G), BM84: 2/12, PDF margin 3.5L\n3/11/2026 FLEMINGTON 1400m (G), BM90: 6/12, PDF margin 3.5L\n14/10/2026 CAULFIELD 1440m (G), BM84: 3/12, PDF margin 1.5L\n19/9/2026 CAULFIELD 1400m (G), BM84: 2/12, PDF margin 0.2L\n15/8/2026 CAULFIELD 1400m (S), BM90: 7/10, PDF margin 3.5L\n14/11/2026 SANDOWN-HILLSIDE 1400m (H), BM88: 4/7, PDF margin 5.3L\n3/11/2026 FLEMINGTON 1400m (G), BM90: 5/12, PDF margin 2.8L\n17/10/2026 CAULFIELD 1400m (G), OPEN Group G2: 11/11, PDF margin 9.5L\n26/9/2026 MORNINGTON 1200m (S), BM84: 3/10, PDF margin 1.2L\n9/5/2026 MORPHETTVILLE 1200m (S), OPEN Group G3: 11/12, PDF margin 7.6L\n15/11/2026 STRATHALBYN 1350m (S), BM70: 6/14, PDF margin 1.5L\n4/7/2026 MURRAY BDGE 1800m (H), BM74: 6/10, PDF margin 8.4L\n13/6/2026 MURRAY BDGE 2000m (S), BM78: 4/11, PDF margin 1.9L\n23/5/2026 MURRAY BDGE 2000m (S), BM78: 3/7, PDF margin 0.7L\n2/5/2026 MORPHETTVILLE 1600m (S), BM74: 6/14, PDF margin 3L\n3/11/2026 FLEMINGTON 1400m (G), BM90: 12/12, PDF margin 5.6L\n21/10/2026 GEELONG 1200m (G), BM84: 4/9, PDF margin 1.2L\n25/4/2026 FLEMINGTON 1400m (G), BM78: 5/15, PDF margin 2.6L\n11/3/2026 SANDOWN-HILLSIDE 1400m (G), BM78: 1/7, PDF margin 0.5L\n18/2/2026 CAULFIELD HEATH 1600m (G), BM74: 3/10, PDF margin 1L\n21/11/2026 MORPHETTVILLE 1600m (G), OPEN: 2/15, PDF margin 0.9L\n31/10/2026 MORPHETTVILLE 1600m (G), BM72: 2/10, PDF margin 1.2L\n10/10/2026 MORPHETTVILLE 1522m (G), BM72: 2/13, PDF margin 0.3L\n19/9/2026 MORPHETTVILLE PARKS 1400m (G), BM72: 2/10, PDF margin 0.2L\n5/9/2026 MORPHETTVILLE PARKS 1000m (S), BM74: 5/7, PDF margin 6.6L\n16/9/2026 CAULFIELD HEATH 1500m (G), BM70: 7/9, PDF margin 3.9L\n8/8/2026 CAULFIELD HEATH 1500m (S), BM84: 9/9, PDF margin 11.5L\n15/7/2026 SANDOWN-HILLSIDE 1400m (H), BM78: 12/14, PDF margin 8.8L\n29/6/2025 IRE - CURRAGH 1609m (G), OPEN Group LR: 3/8, PDF margin 4L\n5/6/2025 IRE - LEOPARDSTOWN 1810m (G), OPEN Group LR: 2/7, PDF margin 0.5L\n21/11/2026 CRANBOURNE 1200m (S), BM80: 6/10, PDF margin 2.8L\n11/7/2026 CAULFIELD 1700m (S), BM84: 7/11, PDF margin 4.7L\n27/6/2026 CAULFIELD 1700m (S), BM78: 3/15, PDF margin 0.8L\n6/6/2026 FLEMINGTON 1600m (H), BM78: 7/13, PDF margin 1.6L\n23/5/2026 SANDOWN-HILLSIDE 1400m (S), BM84: 2/11, PDF margin 2.3L\n11/7/2026 BELMONT PARK 2200m (G), BM66+: 7/13, PDF margin 8.6L\n28/6/2026 BUNBURY 2213m (S), OPEN Group LR: 4/10, PDF margin 3.2L\n13/6/2026 BELMONT PARK 2200m (S), BM66+: 6/10, PDF margin 2.8L\n1/6/2026 NORTHAM 1600m (S), BM66+: 6/13, PDF margin 3.5L\n16/5/2026 BELMONT PARK 1600m (S), BM72+: 3/9, PDF margin 0.5L\n15/11/2026 MOE 1200m (S), BM66: 1/8, PDF margin 0.3L\n17/6/2026 CAULFIELD HEATH 1500m (S), BM66: 8/12, PDF margin 1.6L\n20/5/2026 CAULFIELD HEATH 1500m (S), BM70: 6/10, PDF margin 0.9L\n29/4/2026 CAULFIELD HEATH 1500m (G), BM0-66: 1/8, PDF margin 0.8L\n15/4/2026 SANDOWN-LAKESIDE 1600m (S), BM66: 2/9, PDF margin 0.1L",
               "horse": "PORTER",
               "barrier": 5,
               "trainer": "D O'BRIEN",
@@ -4114,6 +4358,14 @@
                 "average_early_speed": 17.1,
                 "average_finishing_speed": 17.3,
                 "jockey_rating": 3.9
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 50,
+              "statistics": "Career 7-12-34; Course 1-1-3; Distance 7-5-22",
+              "performance_stats": {
+                "Car": "7-12-34",
+                "Crs": "1-1-3",
+                "Dist": "7-5-22"
               }
             },
             {
@@ -6444,7 +6696,7 @@
             },
             {
               "tab": 2,
-              "form": "47525",
+              "form": "21/11/2026 SUNSHINE COAST 1600m (S), OPEN: 5/14, PDF margin 1.4L\n7/11/2026 EAGLE FARM 1815m (G), OPEN: 2/9, PDF margin 0.1L\n24/10/2026 EAGLE FARM 1600m (H), OPEN: 5/12, PDF margin 7.9L\n3/10/2026 EAGLE FARM 1600m (G), OPEN: 7/8, PDF margin 10L\n12/9/2026 DOOMBEN 1615m (G), OPEN: 4/8, PDF margin 0.5L\n14/11/2026 NEWCASTLE 2300m (G), OPEN Group LR: 7/10, PDF margin 8.5L\n31/10/2026 RANDWICK 2000m (G), Qlty Group LR: 10/11, PDF margin 6.2L\n9/10/2026 PORT MACQUARIE 2000m (G), Qlty: 5/12, PDF margin 0.8L\n2/5/2026 EAGLE FARM 1825m (H), BM90: 12/12, PDF margin 9.9L\n21/3/2026 ROSEHILL 2400m (S), Qlty Group G3: 11/14, PDF margin 7.1L\n21/11/2026 SUNSHINE COAST 1600m (S), OPEN: 6/14, PDF margin 1.6L\n7/11/2026 EAGLE FARM 1815m (G), OPEN: 3/9, PDF margin 0.5L\n24/10/2026 EAGLE FARM 1600m (H), OPEN: 4/12, PDF margin 7.9L\n10/10/2026 EAGLE FARM 1400m (S), OPEN Group LR: 10/13, PDF margin 3.7L\n30/5/2026 EAGLE FARM 1800m (S), OPEN Group G3: 11/13, PDF margin 6.4L",
               "horse": "YET HE MOVES",
               "barrier": 12,
               "trainer": "C WALLER",
@@ -6456,6 +6708,14 @@
                 "average_early_speed": 14.8,
                 "average_finishing_speed": 18.1,
                 "jockey_rating": 1.5
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 15,
+              "statistics": "Career 8-15-50; Course 4-3-15; Distance 2-3-7",
+              "performance_stats": {
+                "Car": "8-15-50",
+                "Crs": "4-3-15",
+                "Dist": "2-3-7"
               }
             },
             {
@@ -6492,7 +6752,7 @@
             },
             {
               "tab": 5,
-              "form": "17788",
+              "form": "7/11/2026 EAGLE FARM 1815m (G), OPEN: 8/9, PDF margin 4.6L\n3/10/2026 EAGLE FARM 1600m (G), OPEN: 8/8, PDF margin 10L\n12/9/2026 DOOMBEN 1615m (G), OPEN: 7/8, PDF margin 2.2L\n22/8/2026 DOOMBEN 1600m (G), OPEN: 7/9, PDF margin 3.6L\n1/8/2026 DOOMBEN 1350m (G), BM85: 1/9, PDF margin 0.3L\n28/11/2026 DOOMBEN 1600m (S), BM85: 4/9, PDF margin 0.8L\n31/10/2026 DOOMBEN 2020m (S), BM85: 5/9, PDF margin 3.2L\n10/10/2026 EAGLE FARM 2400m (S), OPEN Group LR: 7/12, PDF margin 2.8L\n26/9/2026 TOOWOOMBA 2000m (G), Qlty: 8/14, PDF margin 5.5L\n12/9/2026 DOOMBEN 1615m (G), OPEN: 6/8, PDF margin 1.1L\n7/11/2026 EAGLE FARM 1815m (G), OPEN: 5/9, PDF margin 1.8L\n24/10/2026 EAGLE FARM 1600m (H), OPEN: 12/12, PDF margin 22.1L\n3/10/2026 EAGLE FARM 1600m (S), BM78: 1/7, PDF margin 0.5L\n12/9/2026 DOOMBEN 1615m (G), BM78: 1/8, PDF margin 0.3L\n18/4/2026 EAGLE FARM 2406m (S), BM80: 1/13, PDF margin 0.8L\n20/11/2026 GOLD COAST 1800m (G), BM60: 1/10, PDF margin 1.3L\n31/10/2026 GOLD COAST 1800m (S), BM65: 2/7, PDF margin 0.3L\n17/10/2026 TOOWOOMBA 1640m (S), BM60: 4/8, PDF margin 0.3L\n25/9/2026 LISMORE 1526m (S), OPEN: 11/12, PDF margin 10.5L\n14/8/2026 IPSWICH 1350m (G), BM65: 6/12, PDF margin 1.8L",
               "horse": "NOBLE CONQUEROR",
               "barrier": 6,
               "trainer": "C WALLER",
@@ -6504,6 +6764,14 @@
                 "average_early_speed": 15.4,
                 "average_finishing_speed": 18,
                 "jockey_rating": 2
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 20,
+              "statistics": "Career 7-9-46; Course 1-2-9; Distance 0-0-1",
+              "performance_stats": {
+                "Car": "7-9-46",
+                "Crs": "1-2-9",
+                "Dist": "0-0-1"
               }
             },
             {
@@ -6556,14 +6824,22 @@
             },
             {
               "tab": 9,
-              "form": "43123",
+              "form": "21/11/2026 BEAUDESERT 1650m (G), BM78: 3/12, PDF margin 4.1L\n31/10/2026 DOOMBEN 2020m (S), BM85: 2/9, PDF margin 1.4L\n17/10/2026 GOLD COAST 1800m (S), OPEN: 1/7, PDF margin 1.3L\n26/9/2026 GOLD COAST 1400m (S), OPEN: 4/8, PDF margin 2L\n21/11/2026 SUNSHINE COAST 1600m (S), OPEN: 8/14, PDF margin 3.3L\n31/10/2026 DOOMBEN 2020m (S), BM85: 3/9, PDF margin 1.9L\n10/10/2026 EAGLE FARM 1800m (S), BM78: 3/9, PDF margin 2.6L\n23/9/2026 EAGLE FARM 1800m (G), BM78: 1/9, PDF margin 0.7L\n11/9/2026 SUNSHINE COAST 1600m (S), BM70: 1/9, PDF margin 0.7L\n10/10/2026 EAGLE FARM 2400m (S), OPEN Group LR: 9/12, PDF margin 3.3L\n3/10/2026 EAGLE FARM 2218m (S), BM78: 3/8, PDF margin 3.2L\n19/9/2026 GOLD COAST 2200m (G), BM78: 1/10, PDF margin 0.1L\n6/9/2026 SUNSHINE COAST 2200m (G), BM65: 2/11, PDF margin 1.8L\n21/8/2026 BEAUDESERT 2450m (G), BM60: 2/6, PDF margin 1.3L\n29/11/2026 SUNSHINE COAST 1600m (S), OPEN: 3/7, PDF margin 2L\n14/11/2026 IPSWICH 1350m (H), OPEN: 5/9, PDF margin 2.3L\n7/11/2026 EAGLE FARM 1600m (G), BM78: 11/12, PDF margin 8.6L\n9/10/2026 SUNSHINE COAST 1800m (G), BM70: 99/10, PDF margin 99L\n26/9/2026 TOOWOOMBA 1625m (G), BM85: 4/7, PDF margin 4.3L",
               "horse": "AWAYGOESTHEBUNNY",
               "barrier": 7,
               "trainer": "D MCCOLM",
               "jockey": "C GRAHAM",
               "weight_kg": 52,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "SCRATCHED",
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 19,
+              "statistics": "Career 6-8-30; Course 0-1-2; Distance 0-1-1",
+              "performance_stats": {
+                "Car": "6-8-30",
+                "Crs": "0-1-2",
+                "Dist": "0-1-1"
+              }
             },
             {
               "tab": 10,
@@ -6615,7 +6891,7 @@
             },
             {
               "tab": 13,
-              "form": "22124",
+              "form": "28/11/2026 DOOMBEN 1600m (S), BM72: 4/12, PDF margin 0.8L\n7/11/2026 EAGLE FARM 1600m (G), BM78: 2/12, PDF margin 0.6L\n24/10/2026 EAGLE FARM 1600m (H), BM78: 1/12, PDF margin 0.8L\n17/10/2026 DOOMBEN 1600m (S), 1MW: 2/7, PDF margin 0.9L\n30/9/2026 DOOMBEN 1650m (G), CL4: 2/5, PDF margin 2.4L",
               "horse": "TWISTED QUEEN",
               "barrier": 2,
               "trainer": "J BRUCE",
@@ -6627,6 +6903,14 @@
                 "average_early_speed": null,
                 "average_finishing_speed": null,
                 "jockey_rating": 2.6
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 4-6-18; Course 0-3-4",
+              "performance_stats": {
+                "Car": "4-6-18",
+                "Crs": "0-3-4",
+                "Dist": "-"
               }
             }
           ],
@@ -6642,7 +6926,7 @@
           "runners": [
             {
               "tab": 1,
-              "form": "00114",
+              "form": "17/10/2026 DOOMBEN 1350m (G), CL6: 4/12, PDF margin 2L\n19/9/2026 GOLD COAST 1400m (G), BM78: 1/11, PDF margin 0.5L\n2/9/2026 IPSWICH 1350m (S), CL2: 1/9, PDF margin 3.3L\n15/7/2026 EAGLE FARM 1200m (G), BM70: 10/11, PDF margin 9.3L\n3/6/2026 WARWICK FARM 1300m (S), BM72: 11/11, PDF margin 10.9L\n21/11/2026 SUNSHINE COAST 1400m (S), BM85: 5/11, PDF margin 1.9L\n7/11/2026 EAGLE FARM 1400m (G), OPEN: 6/9, PDF margin 3.6L\n31/10/2026 DOOMBEN 1110m (S), OPEN: 5/11, PDF margin 2.8L\n17/10/2026 DOOMBEN 1200m (G), OPEN: 5/9, PDF margin 2.7L\n25/7/2026 EAGLE FARM 1200m (G), BM85: 6/11, PDF margin 2.4L\n13/11/2026 SUNSHINE COAST 1400m (G), CL4: 5/8, PDF margin 3.6L\n24/10/2026 EAGLE FARM 1600m (H), BM78: 8/12, PDF margin 9.3L\n17/10/2026 DOOMBEN 1350m (G), CL6: 3/12, PDF margin 1.7L\n3/10/2026 EAGLE FARM 1400m (G), 1MW: 7/10, PDF margin 3.4L\n12/9/2026 DOOMBEN 1350m (G), BM85: 4/10, PDF margin 1.6L\n20/11/2026 GOLD COAST 1200m (G), OPEN: 4/9, PDF margin 2.1L\n21/10/2026 WARWICK FARM 1400m (G), BM78: 7/8, PDF margin 5L\n7/10/2026 RANDWICK-KENSINGTON 1250m (S), BM78: 2/7, PDF margin 0.7L\n19/9/2026 RANDWICK 1400m (G), BM78: 11/11, PDF margin 11.5L\n29/8/2026 ROSEHILL 1200m (G), BM94: 6/8, PDF margin 6.1L\n21/11/2026 SUNSHINE COAST 1200m (S), BM78: 2/12, PDF margin 1.2L\n7/11/2026 EAGLE FARM 1200m (G), BM85: 5/11, PDF margin 3.6L\n22/5/2026 GOLD COAST 1400m (S), BM78: 5/12, PDF margin 2.4L\n2/5/2026 EAGLE FARM 1400m (H), BM85: 3/12, PDF margin 2.3L\n11/4/2026 DOOMBEN 1350m (G), BM78: 1/13, PDF margin 1.1L\n21/11/2026 SUNSHINE COAST 1200m (S), BM78: 10/12, PDF margin 4.8L\n2/11/2026 BALLINA 1300m (S), BM82: 4/6, PDF margin 2.6L\n17/10/2026 DOOMBEN 1200m (G), BM78: 5/11, PDF margin 4.1L\n26/9/2026 TOOWOOMBA 1200m (G), BM80: 2/11, PDF margin 0.1L\n11/9/2026 SUNSHINE COAST 1000m (S), CL5: 2/7, PDF margin 0.3L",
               "horse": "METAPHORICALLY",
               "barrier": 7,
               "trainer": "J DUNN",
@@ -6654,6 +6938,14 @@
                 "average_early_speed": 16.9,
                 "average_finishing_speed": 17.4,
                 "jockey_rating": 2.7
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 30,
+              "statistics": "Career 4-4-15; Course 0-0-1; Distance 3-1-8",
+              "performance_stats": {
+                "Car": "4-4-15",
+                "Crs": "0-0-1",
+                "Dist": "3-1-8"
               }
             },
             {
@@ -6718,7 +7010,7 @@
             },
             {
               "tab": 7,
-              "form": "58439",
+              "form": "21/11/2026 SUNSHINE COAST 1200m (S), BM78: 9/12, PDF margin 4.5L\n5/11/2026 IPSWICH 1200m (G), CL5: 3/7, PDF margin 1.4L\n17/10/2026 DOOMBEN 1200m (G), BM78: 4/11, PDF margin 4L\n26/9/2026 TOOWOOMBA 1200m (G), BM80: 8/11, PDF margin 3.8L\n6/9/2026 SUNSHINE COAST 1000m (G), CL4: 5/10, PDF margin 4.8L\n21/11/2026 SUNSHINE COAST 1400m (S), BM70: 4/14, PDF margin 2.9L\n7/11/2026 EAGLE FARM 1300m (G), BM78: 8/8, PDF margin 7.2L\n10/10/2026 EAGLE FARM 1400m (S), BM78: 6/8, PDF margin 4.8L\n26/9/2026 TOOWOOMBA 1200m (G), BM80: 3/11, PDF margin 0.6L\n9/7/2026 ROCKHAMPTON 1300m (G), Qlty: 8/14, PDF margin 2.3L",
               "horse": "ESTRONDO",
               "barrier": 5,
               "trainer": "R HEATHCOTE",
@@ -6730,6 +7022,14 @@
                 "average_early_speed": 16.5,
                 "average_finishing_speed": 18.1,
                 "jockey_rating": 4.4
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 10,
+              "statistics": "Career 4-7-32; Course 1-3-13; Distance 0-3-6",
+              "performance_stats": {
+                "Car": "4-7-32",
+                "Crs": "1-3-13",
+                "Dist": "0-3-6"
               }
             },
             {
@@ -6750,7 +7050,7 @@
             },
             {
               "tab": 9,
-              "form": "01036",
+              "form": "14/11/2026 DOOMBEN 1600m (S), BM85: 6/9, PDF margin 3.8L\n31/10/2026 DOOMBEN 1615m (S), CL6: 3/10, PDF margin 2.7L\n17/10/2026 DOOMBEN 1350m (G), CL6: 10/12, PDF margin 4.1L\n26/9/2026 TOOWOOMBA 1300m (G), CL6: 1/7, PDF margin 0.1L\n12/9/2026 TOOWOOMBA 1200m (G), BM70: 10/10, PDF margin 29.8L\n21/11/2026 SUNSHINE COAST 1400m (S), BM70: 1/14, PDF margin 2.5L\n5/11/2026 IPSWICH 1350m (G), CL1: 1/5, PDF margin 3.5L\n24/10/2026 EAGLE FARM 1300m (H), BM0-65: 4/10, PDF margin 1.7L\n5/10/2026 DOOMBEN 1200m (G), MDN: 1/10, PDF margin 1.9L\n8/4/2026 EAGLE FARM 1400m (G), MDN: 3/7, PDF margin 3.4L\n23/11/2026 BARCALDINE 1600m (S), OPEN: 6/9, PDF margin 5.4L\n24/10/2026 ISISFORD 1400m (G), OPEN: 6/7, PDF margin 6.2L\n3/10/2026 JUNDAH 1400m (G), OPEN: 2/8, PDF margin 0.6L\n19/9/2026 WINTON 1400m (G), OPEN: 1/9, PDF margin 0.8L\n22/8/2026 ARAMAC 1400m (G), OPEN: 1/7, PDF margin 0.2L\n18/11/2026 DOOMBEN 1200m (G), BM68: 1/9, PDF margin 1.3L\n24/10/2026 EAGLE FARM 1000m (H), CL6: 5/7, PDF margin 3.7L\n5/10/2026 DOOMBEN 1110m (G), BM0-65: 1/8, PDF margin 0.6L\n29/4/2026 IPSWICH 1350m (S), CL3: 7/9, PDF margin 6L\n1/4/2026 DOOMBEN 1630m (S), BM70: 6/10, PDF margin 3.3L\n21/11/2026 SUNSHINE COAST 1400m (S), BM70: 7/14, PDF margin 4.6L\n7/11/2026 EAGLE FARM 1300m (G), BM78: 7/8, PDF margin 7.1L\n10/10/2026 EAGLE FARM 1400m (S), BM78: 3/8, PDF margin 2.5L\n26/9/2026 TOOWOOMBA 1300m (G), BM72: 1/9, PDF margin 1.2L\n12/9/2026 DOOMBEN 1350m (G), BM72: 7/13, PDF margin 2.7L\n25/11/2026 IPSWICH 1350m (G), BM65: 5/11, PDF margin 1.7L\n14/11/2026 IPSWICH 1350m (H), OPEN: 4/9, PDF margin 0.3L\n31/10/2026 DOOMBEN 1110m (S), OPEN: 9/11, PDF margin 5L\n23/4/2026 IPSWICH 1350m (S), BM70: 5/12, PDF margin 2.4L\n21/11/2026 SUNSHINE COAST 1200m (S), BM78: 7/12, PDF margin 3.9L\n5/11/2026 IPSWICH 1200m (G), CL5: 4/7, PDF margin 1.8L\n13/6/2026 GOLD COAST 1400m (H), OPEN: 6/6, PDF margin 8L\n22/5/2026 GOLD COAST 1400m (S), BM78: 7/12, PDF margin 3.4L\n21/11/2026 SUNSHINE COAST 1200m (S), BM78: 3/11, PDF margin 0.9L\n10/10/2026 EAGLE FARM 1200m (S), CL3: 6/9, PDF margin 3.4L\n26/9/2026 GOLD COAST 1200m (G), CL2: 1/9, PDF margin 0.9L\n6/6/2026 EAGLE FARM 1200m (G), OPEN Group LR: 9/17, PDF margin 2.9L\n2/5/2026 EAGLE FARM 1200m (H), BM70: 10/12, PDF margin 4.1L\n26/11/2026 ROCKHAMPTON 1300m (S), OPEN: 2/6, PDF margin 0.5L\n3/11/2026 KUMBIA 1000m (S), OPEN: 6/6, PDF margin 4.6L\n16/10/2026 SUNSHINE COAST 1200m (H), BM65: 3/9, PDF margin 3.1L",
               "horse": "WORTHY ENUFF",
               "barrier": 4,
               "trainer": "M NOLAN",
@@ -6762,6 +7062,14 @@
                 "average_early_speed": 16.1,
                 "average_finishing_speed": 17.4,
                 "jockey_rating": 4.1
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 41,
+              "statistics": "Career 5-5-18; Course 1-3-8; Distance 2-1-6",
+              "performance_stats": {
+                "Car": "5-5-18",
+                "Crs": "1-3-8",
+                "Dist": "2-1-6"
               }
             },
             {
@@ -6921,7 +7229,7 @@
             },
             {
               "tab": 2,
-              "form": "0x211",
+              "form": "20/10/2026 MT ISA 1200m (G), OPEN: 1/6, PDF margin 2.3L\n26/9/2026 MT ISA 1000m (G), OPEN: 1/5, PDF margin 0.1L\n4/9/2026 BIRDSVILLE 1000m (G), Qlty: 2/8, PDF margin 0.4L\n27/6/2026 EAGLE FARM 1200m (S), Qlty: 11/16, PDF margin 9.4L\n23/5/2026 MT ISA 1200m (G), OPEN: 1/4, PDF margin 0.3L\n14/11/2026 CLERMONT 1000m (G), OPEN: 1/5, PDF margin 6.9L\n3/11/2026 KUMBIA 1000m (S), OPEN: 5/6, PDF margin 4L\n10/10/2026 EMERALD 1000m (S), OPEN: 1/11, PDF margin 0.6L\n22/9/2026 EMERALD 1000m (G), OPEN: 1/8, PDF margin 3.2L\n4/4/2026 EMERALD 1000m (G), OPEN: 1/4, PDF margin 1.2L\n22/11/2026 CAIRNS 950m (G), OPEN: 4/9, PDF margin 3.8L\n31/10/2026 ATHERTON 1000m (G), OPEN: 5/8, PDF margin 1L\n17/10/2026 INNISFAIL 1200m (G), OPEN: 1/9, PDF margin 0.8L\n11/10/2026 CAIRNS 1250m (G), OPEN: 4/5, PDF margin 3L\n19/9/2026 ATHERTON 1400m (G), OPEN: 1/11, PDF margin 2.1L\n21/11/2026 ROMA 1200m (G), CL5: 1/9, PDF margin 1.9L\n7/11/2026 CHINCHILLA 1070m (G), OPEN: 3/8, PDF margin 4.5L\n3/11/2026 KUMBIA 1000m (S), OPEN: 3/6, PDF margin 3.6L\n24/10/2026 TOOWOOMBA 1100m (H), CL4: 2/7, PDF margin 1.3L\n22/9/2026 EMERALD 1200m (G), CL6: 4/8, PDF margin 1.7L\n31/10/2026 BARCALDINE 1100m (S), OPEN: 1/9, PDF margin 1L\n26/9/2026 LONGREACH 1200m (G), OPEN: 4/7, PDF margin 3L\n25/7/2026 LONGREACH 1200m (G), OPEN: 1/7, PDF margin 0.1L\n27/6/2026 ALPHA 1200m (G), CL6: 1/7, PDF margin 0.1L\n15/6/2026 LONGREACH 1100m (G), CL5: 2/10, PDF margin 1.2L",
               "horse": "REVOLT",
               "barrier": 17,
               "trainer": "J MORRIS",
@@ -6933,6 +7241,14 @@
                 "average_early_speed": 17.5,
                 "average_finishing_speed": 17.9,
                 "jockey_rating": 2.1
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 25,
+              "statistics": "Career 12-1-20; Course 0-0-2; Distance 1-0-3",
+              "performance_stats": {
+                "Car": "12-1-20",
+                "Crs": "0-0-2",
+                "Dist": "1-0-3"
               }
             },
             {
@@ -7001,7 +7317,7 @@
             },
             {
               "tab": 7,
-              "form": "32142",
+              "form": "19/11/2026 MACKAY 1200m (S), OPEN: 2/7, PDF margin 1.2L\n23/10/2026 MACKAY 1300m (S), OPEN: 4/10, PDF margin 1.2L\n9/10/2026 CLONCURRY 1000m (G), OPEN: 1/9, PDF margin 1.1L\n25/9/2026 EWAN 1000m (G), Qlty: 2/9, PDF margin 0.6L\n4/9/2026 BIRDSVILLE 1000m (G), Qlty: 3/8, PDF margin 2.1L",
               "horse": "COCHRANE",
               "barrier": 5,
               "trainer": "L MANZELMANN",
@@ -7013,11 +7329,22 @@
                 "average_early_speed": 18.7,
                 "average_finishing_speed": 18.4,
                 "jockey_rating": 2.1
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 14-35-91; Course 0-0-3; Distance 2-7-21",
+              "performance_stats": {
+                "Car": "14-35-91",
+                "Crs": "0-0-3",
+                "Dist": "2-7-21",
+                "Good": null,
+                "Soft": null,
+                "Heavy": null
               }
             },
             {
               "tab": 8,
-              "form": "12451",
+              "form": "31/10/2026 ROCKHAMPTON 1050m (S), OPEN: 1/8, PDF margin 2.6L\n22/9/2026 EMERALD 1000m (G), OPEN: 5/8, PDF margin 5L\n12/9/2026 MACKAY 1050m (G), CL6: 4/5, PDF margin 2.3L\n6/7/2026 BARCALDINE 1000m (G), CL5: 1/9, PDF margin 0.1L\n3/11/2026 CHARLEVILLE 1200m (S), OPEN: 1/8, PDF margin 1.7L\n24/10/2026 CHARLEVILLE 1000m (S), BM65: 2/6, PDF margin 1L\n4/10/2026 CHARLEVILLE 1200m (G), OPEN: 1/9, PDF margin 1.8L\n15/8/2026 ROMA 1200m (G), BM70: 2/9, PDF margin 0.2L\n1/8/2026 TAMBO 1200m (G), BM60: 1/5, PDF margin 3.2L\n7/11/2026 ESK 1200m (G), OPEN: 1/9, PDF margin 2.9L\n31/10/2026 DALBY 1200m (S), OPEN: 5/8, PDF margin 2.9L\n17/10/2026 STANTHORPE 1000m (G), OPEN: 7/10, PDF margin 3.4L\n18/7/2026 GOONDIWINDI 1400m (G), OPEN: 3/9, PDF margin 0.8L\n11/7/2026 ESK 1200m (G), OPEN: 1/7, PDF margin 0.5L\n7/11/2026 CHINCHILLA 1070m (G), OPEN: 1/8, PDF margin 4.4L\n31/10/2026 DALBY 1200m (S), OPEN: 3/8, PDF margin 1.6L\n17/10/2026 STANTHORPE 1000m (G), OPEN: 9/10, PDF margin 5.1L\n10/10/2026 GYMPIE 1030m (G), BM70: 1/3, PDF margin 16.8L\n26/9/2026 TOOWOOMBA 1000m (G), BM70: 6/9, PDF margin 2.3L\n23/11/2026 BARCALDINE 1000m (S), OPEN: 1/10, PDF margin 1.5L\n31/10/2026 BARCALDINE 1100m (S), OPEN: 8/9, PDF margin 4.6L\n24/10/2026 ISISFORD 1000m (G), OPEN: 1/5, PDF margin 0.8L\n26/9/2026 LONGREACH 1000m (G), BM65: 1/7, PDF margin 3.5L\n15/8/2026 LONGREACH 1000m (G), BM55: 1/8, PDF margin 0.7L\n23/11/2026 BARCALDINE 1000m (S), OPEN: 4/10, PDF margin 1.7L\n7/11/2026 LONGREACH 1200m (G), OPEN: 3/11, PDF margin 3.9L\n24/10/2026 ISISFORD 1000m (G), OPEN: 2/5, PDF margin 0.8L\n9/10/2026 CLONCURRY 1000m (G), OPEN: 2/9, PDF margin 1.1L\n26/9/2026 LONGREACH 1200m (G), OPEN: 3/7, PDF margin 0.9L",
               "horse": "SAILOR'S RUM",
               "barrier": 18,
               "trainer": "A TAYLOR",
@@ -7029,6 +7356,17 @@
                 "average_early_speed": 17.9,
                 "average_finishing_speed": 18.3,
                 "jockey_rating": 1.9
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 29,
+              "statistics": "Career 7-8-27; Distance 0-4-5; Good 0%-33%; Soft 29%-58%",
+              "performance_stats": {
+                "Car": "7-8-27",
+                "Crs": "-",
+                "Dist": "0-4-5",
+                "Good": "0%-33%",
+                "Soft": "29%-58%",
+                "Heavy": null
               }
             },
             {
@@ -7113,7 +7451,7 @@
             },
             {
               "tab": 14,
-              "form": "89x26",
+              "form": "7/11/2026 CHINCHILLA 1070m (G), OPEN: 6/8, PDF margin 6.2L\n17/10/2026 STANTHORPE 1000m (G), OPEN: 2/10, PDF margin 0.5L\n27/6/2026 EAGLE FARM 1200m (S), Qlty: 9/16, PDF margin 7.1L\n23/5/2026 NANANGO 1200m (G), OPEN: 8/11, PDF margin 8.2L\n18/4/2026 GOONDIWINDI 1200m (G), OPEN: 1/8, PDF margin 0.5L\n21/11/2026 ROMA 1000m (G), OPEN: 1/10, PDF margin 3L\n7/11/2026 CHINCHILLA 1070m (G), OPEN: 2/8, PDF margin 4.4L\n24/10/2026 CHARLEVILLE 1000m (S), BM65: 1/6, PDF margin 1L\n19/9/2026 MORVEN 1200m (G), BM65: 3/7, PDF margin 1.5L\n5/9/2026 BIRDSVILLE 1000m (G), BM65: 6/6, PDF margin 4.5L\n23/11/2026 BARCALDINE 1000m (S), OPEN: 2/10, PDF margin 1.5L\n24/10/2026 CHARLEVILLE 1000m (S), OPEN: 2/4, PDF margin 2.7L\n19/9/2026 ENNGONIA 1000m (G), OPEN: 1/6, PDF margin 0.9L\n4/9/2026 BIRDSVILLE 1000m (G), Qlty: 4/8, PDF margin 2.5L\n22/8/2026 CHARLEVILLE 1200m (S), OPEN: 8/8, PDF margin 15.2L\n19/11/2026 MACKAY 1100m (G), OPEN: 2/5, PDF margin 0.3L\n31/10/2026 ROCKHAMPTON 1050m (S), OPEN: 6/8, PDF margin 5.3L\n18/10/2026 TOWNSVILLE 1000m (G), BM70: 8/10, PDF margin 5.2L\n26/9/2026 TOOWOOMBA 1000m (G), BM70: 7/9, PDF margin 4.2L\n12/9/2026 TOOWOOMBA 1200m (G), BM70: 8/10, PDF margin 6.6L\n21/11/2026 ROMA 1000m (G), OPEN: 2/10, PDF margin 3L\n3/11/2026 KUMBIA 1000m (S), OPEN: 4/6, PDF margin 3.7L\n11/7/2026 ROMA 1000m (G), OPEN: 8/9, PDF margin 9.9L\n20/6/2026 ROMA 1200m (G), OPEN: 4/8, PDF margin 7.2L\n30/5/2026 WONDAI 1100m (S), OPEN: 1/9, PDF margin 0.8L\n21/11/2026 ROMA 1000m (G), OPEN: 4/10, PDF margin 3.5L\n3/11/2026 CHARLEVILLE 1200m (S), OPEN: 2/8, PDF margin 1.7L\n10/10/2026 CUNNAMULLA 1000m (G), BM65: 2/7, PDF margin 0.6L\n26/9/2026 ST GEORGE 1000m (G), OPEN: 1/7, PDF margin 2.3L\n15/8/2026 ROMA 1200m (G), BM70: 3/9, PDF margin 3.7L\n19/11/2026 MACKAY 1200m (S), OPEN: 1/7, PDF margin 1.2L\n31/10/2026 ROCKHAMPTON 1050m (S), OPEN: 3/8, PDF margin 2.7L\n9/10/2026 CLONCURRY 1000m (G), OPEN: 5/9, PDF margin 4.3L\n26/9/2026 MT ISA 1450m (G), Qlty: 3/5, PDF margin 10.7L\n12/9/2026 MACKAY 1050m (G), CL6: 1/5, PDF margin 1.6L",
               "horse": "READY AND MABEL",
               "barrier": 10,
               "trainer": "N HAHN",
@@ -7125,6 +7463,14 @@
                 "average_early_speed": 17.7,
                 "average_finishing_speed": 16.8,
                 "jockey_rating": 3.4
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 35,
+              "statistics": "Career 5-5-16; Course 0-0-1; Distance 1-0-3",
+              "performance_stats": {
+                "Car": "5-5-16",
+                "Crs": "0-0-1",
+                "Dist": "1-0-3"
               }
             },
             {
@@ -7268,7 +7614,7 @@
             },
             {
               "tab": 3,
-              "form": "9x954",
+              "form": "21/11/2026 BEAUDESERT 1650m (S), MDN: 4/9, PDF margin 5.6L\n7/11/2026 GOLD COAST 1400m (G), MDN: 5/11, PDF margin 2.4L\n10/10/2026 GOLD COAST 1400m (G), MDN: 9/11, PDF margin 10.2L\n11/4/2026 DOOMBEN 1110m (G), OPEN: 9/9, PDF margin 14.5L",
               "horse": "MIGHTY SUCCESSFUL",
               "barrier": 1,
               "trainer": "W KING",
@@ -7280,11 +7626,19 @@
                 "average_early_speed": 16.4,
                 "average_finishing_speed": 16.7,
                 "jockey_rating": 3.5
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 4,
+              "statistics": "Career 0-0-4; Course 0-0-1; Distance 0-0-1",
+              "performance_stats": {
+                "Car": "0-0-4",
+                "Crs": "0-0-1",
+                "Dist": "0-0-1"
               }
             },
             {
               "tab": 4,
-              "form": "1x851",
+              "form": "21/11/2026 SUNSHINE COAST 1400m (S), OPEN: 1/10, PDF margin 0.6L\n24/10/2026 EAGLE FARM 1300m (H), BM0-65: 5/10, PDF margin 3.3L\n10/10/2026 EAGLE FARM 1300m (S), OPEN: 8/9, PDF margin 8.6L\n13/6/2026 GOLD COAST 1400m (H), MDN: 1/10, PDF margin 0.3L\n27/5/2026 DOOMBEN 1200m (S), MDN: 2/11, PDF margin 0.8L",
               "horse": "RULE THE NIGHT",
               "barrier": 2,
               "trainer": "M HOYSTED",
@@ -7296,22 +7650,38 @@
                 "average_early_speed": 15.3,
                 "average_finishing_speed": 16.9,
                 "jockey_rating": 3.8
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 2-1-5; Course 0-1-1",
+              "performance_stats": {
+                "Car": "2-1-5 40%-60%",
+                "Crs": "0-1-1 0%-100%",
+                "Dist": "-"
               }
             },
             {
               "tab": 5,
-              "form": "9x481",
+              "form": "26/11/2026 ROCKHAMPTON 1300m (S), BM0-55: 1/8, PDF margin 0.7L\n19/11/2026 MACKAY 1300m (S), CL3: 8/9, PDF margin 8.8L\n27/10/2026 ROCKHAMPTON 1200m (S), OPEN: 4/6, PDF margin 4.9L\n6/6/2026 TOWNSVILLE 1200m (G), OPEN: 9/14, PDF margin 8L\n5/5/2026 ROCKHAMPTON 1200m (G), MDN: 1/7, PDF margin 0.4L",
               "horse": "SPORT",
               "barrier": 12,
               "trainer": "J MORGAN",
               "jockey": "R S OLIVERA",
               "weight_kg": 54,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "SCRATCHED",
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 2-3-10",
+              "performance_stats": {
+                "Car": "2-3-10",
+                "Crs": "-",
+                "Dist": "-"
+              }
             },
             {
               "tab": 6,
-              "form": "4x511",
+              "form": "31/10/2026 DOOMBEN 2020m (S), OPEN: 1/4, PDF margin 2.1L\n15/10/2026 HAWKESBURY 1600m (S), MDN: 1/8, PDF margin 0.4L\n30/9/2026 ROSEHILL 1400m (G), MDN: 5/10, PDF margin 2L\n13/5/2026 RANDWICK-KENSINGTON 1400m (G), OPEN: 4/7, PDF margin 4.8L\n29/4/2026 KEMBLA GRANGE 1300m (G), MDN: 8/10, PDF margin 6.4L",
               "horse": "YOUR ATTITUDE",
               "barrier": 9,
               "trainer": "C WALLER",
@@ -7323,11 +7693,19 @@
                 "average_early_speed": 15.7,
                 "average_finishing_speed": 17.5,
                 "jockey_rating": 3
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 2-0-5; Course 1-0-1; Distance 1-0-1",
+              "performance_stats": {
+                "Car": "2-0-5 40%-40%",
+                "Crs": "1-0-1 100%-100% %",
+                "Dist": "1-0-1 100%-100% %"
               }
             },
             {
               "tab": 7,
-              "form": "95x13",
+              "form": "21/11/2026 SUNSHINE COAST 1400m (S), OPEN: 3/10, PDF margin 0.7L\n7/11/2026 GOLD COAST 1400m (G), MDN: 1/11, PDF margin 1.4L\n13/6/2026 GOLD COAST 1400m (H), MDN: 5/10, PDF margin 5.2L\n3/6/2026 DOOMBEN 1110m (G), OPEN: 9/12, PDF margin 11.4L",
               "horse": "DANCING BY",
               "barrier": 7,
               "trainer": "A CAMPTON",
@@ -7339,22 +7717,38 @@
                 "average_early_speed": 15.6,
                 "average_finishing_speed": 17.3,
                 "jockey_rating": 4.6
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 4,
+              "statistics": "Career 1-1-4; Course 0-0-1",
+              "performance_stats": {
+                "Car": "1-1-4",
+                "Crs": "0-0-1",
+                "Dist": "-"
               }
             },
             {
               "tab": 8,
-              "form": "1x064",
+              "form": "18/11/2026 WARWICK FARM 1600m (S), BM68: 4/7, PDF margin 3.6L\n21/10/2026 WARWICK FARM 1400m (G), BM68: 6/7, PDF margin 5.8L\n23/9/2026 WARWICK FARM 1200m (S), BM68: 10/10, PDF margin 5.1L\n11/7/2026 NEWCASTLE 1200m (S), MDN: 1/11, PDF margin 1.1L",
               "horse": "ELSTEAD",
               "barrier": 7,
               "trainer": "C WALLER",
               "jockey": "R KING",
               "weight_kg": 52,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "SCRATCHED",
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 4,
+              "statistics": "Career 1-0-4; Distance 0-0-1",
+              "performance_stats": {
+                "Car": "1-0-4",
+                "Crs": "-",
+                "Dist": "0-0-1"
+              }
             },
             {
               "tab": 9,
-              "form": "24",
+              "form": "21/11/2026 SUNSHINE COAST 1400m (S), OPEN: 4/10, PDF margin 1.3L\n31/10/2026 DOOMBEN 1350m (S), OPEN: 2/9, PDF margin 1.6L\n27/11/2026 SUNSHINE COAST 1400m (G), MDN: 1/14, PDF margin 0.7L\n8/11/2026 SUNSHINE COAST 1400m (S), MDN: 3/9, PDF margin 2L\n23/11/2026 BALLINA 1600m (G), MDN: 1/12, PDF margin 0.5L\n31/10/2026 NEWCASTLE 1300m (G), MDN: 9/10, PDF margin 5.3L",
               "horse": "EQUINOX KING",
               "barrier": 5,
               "trainer": "J EDWARDS",
@@ -7366,6 +7760,14 @@
                 "average_early_speed": 16,
                 "average_finishing_speed": 17,
                 "jockey_rating": 1.7
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 6,
+              "statistics": "Career 0-1-2; Course 0-1-1",
+              "performance_stats": {
+                "Car": "0-1-2 0%-50%",
+                "Crs": "0-1-1 0%-100%",
+                "Dist": "-"
               }
             },
             {
@@ -7397,7 +7799,7 @@
             },
             {
               "tab": 12,
-              "form": "80x68",
+              "form": "21/11/2026 SUNSHINE COAST 1400m (S), OPEN: 8/10, PDF margin 3.4L\n7/11/2026 EAGLE FARM 1200m (G), OPEN: 6/12, PDF margin 4.4L\n30/5/2026 EAGLE FARM 1400m (S), OPEN Group G2: 15/16, PDF margin 8.3L\n16/5/2026 DOOMBEN 1200m (S), OPEN Group G2: 8/12, PDF margin 3.4L\n25/4/2026 EAGLE FARM 1200m (H), OPEN Group LR: 3/12, PDF margin 2.9L",
               "horse": "THE AUTUMN AFFAIR",
               "barrier": 8,
               "trainer": "K SCHWEIDA",
@@ -7409,6 +7811,14 @@
                 "average_early_speed": 15.6,
                 "average_finishing_speed": 16.7,
                 "jockey_rating": 1.9
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 1-1-7; Course 0-0-1",
+              "performance_stats": {
+                "Car": "1-1-7",
+                "Crs": "0-0-1",
+                "Dist": "-"
               }
             }
           ],
@@ -7424,14 +7834,25 @@
           "runners": [
             {
               "tab": 1,
-              "form": "72131",
+              "form": "31/10/2026 DALBY 1400m (S), OPEN: 1/10, PDF margin 0.1L\n8/8/2026 NANANGO 1600m (G), OPEN: 1/8, PDF margin 4.1L\n18/7/2026 GOONDIWINDI 1400m (G), OPEN: 2/9, PDF margin 0.6L\n1/7/2026 EAGLE FARM 1600m (S), BM78: 7/7, PDF margin 23.6L\n22/11/2026 CAIRNS 950m (G), OPEN: 8/9, PDF margin 7.9L\n7/11/2026 COOKTOWN 1760m (G), OPEN: 1/7, PDF margin 1.8L\n31/10/2026 ATHERTON 1000m (G), OPEN: 4/8, PDF margin 0.9L\n17/10/2026 INNISFAIL 1200m (G), OPEN: 9/9, PDF margin 5.4L\n3/10/2026 GORDONVALE 1800m (G), OPEN: 2/6, PDF margin 0.3L\n23/11/2026 BARCALDINE 1600m (S), OPEN: 3/9, PDF margin 3.3L\n31/10/2026 BARCALDINE 1100m (S), OPEN: 7/9, PDF margin 3.9L\n26/9/2026 LONGREACH 1600m (G), OPEN: 1/10, PDF margin 0.9L\n5/9/2026 BIRDSVILLE 1600m (G), OPEN: 10/12, PDF margin 7.9L\n22/8/2026 ARAMAC 1400m (G), OPEN: 2/7, PDF margin 0.2L\n19/11/2026 MACKAY 1200m (S), OPEN: 6/7, PDF margin 3.4L\n23/10/2026 MACKAY 1300m (S), OPEN: 1/10, PDF margin 0.4L\n9/10/2026 CLONCURRY 1600m (G), OPEN: 1/7, PDF margin 0.6L\n19/9/2026 ATHERTON 1400m (G), OPEN: 9/11, PDF margin 6.4L\n5/9/2026 BIRDSVILLE 1600m (G), OPEN: 1/12, PDF margin 2.7L\n21/11/2026 GYMPIE 1600m (G), OPEN: 2/10, PDF margin 3.8L\n31/10/2026 DALBY 1400m (S), OPEN: 9/10, PDF margin 6.5L\n22/8/2026 GYMPIE 1470m (G), OPEN: 6/9, PDF margin 16.4L\n8/8/2026 NANANGO 1600m (G), OPEN: 4/8, PDF margin 4.6L\n25/7/2026 BUNDABERG 1380m (G), OPEN: 3/9, PDF margin 8L\n21/11/2026 ROMA 1640m (G), OPEN: 1/10, PDF margin 0.4L\n3/11/2026 CHARLEVILLE 1625m (S), OPEN: 6/10, PDF margin 9.6L\n24/10/2026 CHARLEVILLE 1400m (S), OPEN: 2/5, PDF margin 4.4L\n10/10/2026 CUNNAMULLA 1800m (G), OPEN: 3/8, PDF margin 0.8L\n3/10/2026 JUNDAH 1400m (G), OPEN: 6/8, PDF margin 6.9L\n21/11/2026 GYMPIE 1600m (G), OPEN: 5/10, PDF margin 11.5L\n31/10/2026 ROCKHAMPTON 1400m (S), OPEN: 2/7, PDF margin 1.1L\n10/10/2026 EMERALD 1850m (S), OPEN: 2/10, PDF margin 1.4L\n26/9/2026 LONGREACH 1600m (G), OPEN: 8/10, PDF margin 8.5L\n11/9/2026 SUNSHINE COAST 1600m (S), BM70: 5/9, PDF margin 4L\n21/11/2026 ROMA 1640m (G), OPEN: 6/10, PDF margin 7L\n3/11/2026 KUMBIA 1400m (S), OPEN: 4/5, PDF margin 6.3L\n26/9/2026 TAROOM 1400m (G), Qlty: 1/6, PDF margin 0.5L\n5/9/2026 GOONDIWINDI 1400m (G), OPEN: 2/8, PDF margin 2.4L",
               "horse": "GRINZINGER KNIGHT",
               "barrier": 3,
               "trainer": "H RICHARDSON",
               "jockey": "E LANG",
               "weight_kg": 59,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "SCRATCHED",
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 38,
+              "statistics": "Career 12-12-50; Course 1-1-7; Distance 2-4-11; Good 22%-44%",
+              "performance_stats": {
+                "Car": "12-12-50",
+                "Crs": "1-1-7",
+                "Dist": "2-4-11",
+                "Good": "22%-44%",
+                "Soft": null,
+                "Heavy": null
+              }
             },
             {
               "tab": 2,
@@ -7547,7 +7968,7 @@
             },
             {
               "tab": 9,
-              "form": "61814",
+              "form": "21/11/2026 ROMA 1640m (G), OPEN: 4/10, PDF margin 2.3L\n3/11/2026 CHARLEVILLE 1625m (S), OPEN: 1/10, PDF margin 0.5L\n31/10/2026 DALBY 1400m (S), OPEN: 8/10, PDF margin 6.3L\n4/10/2026 CHARLEVILLE 1625m (G), OPEN: 1/8, PDF margin 4.6L\n27/9/2026 SUNSHINE COAST 1600m (G), CL3: 6/7, PDF margin 3.9L\n23/11/2026 BARCALDINE 1600m (S), OPEN: 1/9, PDF margin 0.3L\n24/10/2026 ISISFORD 1400m (G), OPEN: 2/7, PDF margin 0.4L\n26/9/2026 LONGREACH 1600m (G), OPEN: 6/10, PDF margin 5.5L\n5/9/2026 BIRDSVILLE 1600m (G), OPEN: 7/12, PDF margin 5.7L\n22/8/2026 ARAMAC 1400m (G), OPEN: 3/7, PDF margin 0.6L\n19/11/2026 MACKAY 1560m (S), OPEN: 1/8, PDF margin 2.6L\n31/10/2026 HOME HILL 1460m (H), OPEN: 8/9, PDF margin 11.9L\n23/10/2026 MACKAY 1300m (S), OPEN: 3/10, PDF margin 0.6L\n19/9/2026 ATHERTON 1400m (G), OPEN: 8/11, PDF margin 5.3L\n5/9/2026 BIRDSVILLE 1600m (G), OPEN: 8/12, PDF margin 6.1L",
               "horse": "CARDIOLOGIST",
               "barrier": 5,
               "trainer": "M KROPP",
@@ -7559,6 +7980,17 @@
                 "average_early_speed": 17,
                 "average_finishing_speed": 17.2,
                 "jockey_rating": 2.1
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 15,
+              "statistics": "Career 5-12-33; Distance 2-1-6; Good 11%-47%",
+              "performance_stats": {
+                "Car": "5-12-33",
+                "Crs": "-",
+                "Dist": "2-1-6",
+                "Good": "11%-47%",
+                "Soft": null,
+                "Heavy": null
               }
             },
             {
@@ -7595,7 +8027,7 @@
             },
             {
               "tab": 12,
-              "form": "41545",
+              "form": "19/11/2026 MACKAY 1200m (S), OPEN: 5/7, PDF margin 2.5L\n31/10/2026 HOME HILL 1460m (H), OPEN: 4/9, PDF margin 5.9L\n23/10/2026 MACKAY 1300m (S), OPEN: 5/10, PDF margin 2.1L\n10/10/2026 EMERALD 1850m (S), OPEN: 1/10, PDF margin 1.4L\n26/9/2026 TWIN HILLS 1570m (G), OPEN: 4/7, PDF margin 7.1L\n19/11/2026 MACKAY 1560m (S), OPEN: 3/8, PDF margin 2.8L\n31/10/2026 HOME HILL 1460m (H), OPEN: 1/9, PDF margin 2.9L\n17/10/2026 INNISFAIL 1200m (G), OPEN: 8/9, PDF margin 4.5L\n4/10/2026 TOWNSVILLE 1400m (S), CL6: 4/9, PDF margin 2.3L\n15/8/2026 BOWEN 1470m (G), BM65: 8/8, PDF margin 7.8L\n21/11/2026 EMERALD 1280m (G), BM70: 4/5, PDF margin 6L\n19/11/2026 MACKAY 1100m (G), OPEN: 5/5, PDF margin 2.6L\n31/10/2026 ROCKHAMPTON 1400m (S), OPEN: 1/7, PDF margin 1.1L\n14/11/2026 IPSWICH 1350m (H), OPEN: 8/9, PDF margin 9L\n31/10/2026 DALBY 1200m (S), OPEN: 2/8, PDF margin 1.3L\n11/7/2026 DOOMBEN 1600m (G), BM78: 8/11, PDF margin 2.9L\n20/6/2026 IPSWICH 1666m (S), BM78: 4/10, PDF margin 3.6L\n19/11/2026 MACKAY 1200m (S), OPEN: 1/7, PDF margin 1.2L\n31/10/2026 ROCKHAMPTON 1050m (S), OPEN: 3/8, PDF margin 2.7L\n9/10/2026 CLONCURRY 1000m (G), OPEN: 5/9, PDF margin 4.3L\n26/9/2026 MT ISA 1450m (G), Qlty: 3/5, PDF margin 10.7L\n12/9/2026 MACKAY 1050m (G), CL6: 1/5, PDF margin 1.6L",
               "horse": "THE EXTREME CAT",
               "barrier": 16,
               "trainer": "L MANZELMANN",
@@ -7607,6 +8039,14 @@
                 "average_early_speed": 17,
                 "average_finishing_speed": 17,
                 "jockey_rating": 2.2
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 22,
+              "statistics": "Career 8-7-36; Course 0-0-1; Distance 0-0-1",
+              "performance_stats": {
+                "Car": "8-7-36",
+                "Crs": "0-0-1",
+                "Dist": "0-0-1"
               }
             },
             {
@@ -7670,7 +8110,7 @@
             },
             {
               "tab": 17,
-              "form": "43292",
+              "form": "10/10/2026 EMERALD 1850m (S), OPEN: 9/10, PDF margin 16.5L\n26/9/2026 LONGREACH 1600m (G), OPEN: 2/10, PDF margin 0.9L\n5/9/2026 BIRDSVILLE 1600m (G), OPEN: 3/12, PDF margin 2.7L\n22/8/2026 ARAMAC 1400m (G), OPEN: 4/7, PDF margin 1.1L",
               "horse": "TESTATOR SILENS",
               "barrier": 10,
               "trainer": "C AUSTIN",
@@ -7682,11 +8122,19 @@
                 "average_early_speed": 17.2,
                 "average_finishing_speed": 17.4,
                 "jockey_rating": 2.5
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 4,
+              "statistics": "Career 9-12-47; Distance 1-4-6",
+              "performance_stats": {
+                "Car": "9-12-47",
+                "Crs": "-",
+                "Dist": "1-4-6"
               }
             },
             {
               "tab": 18,
-              "form": "74223",
+              "form": "1/12/2026 MACKAY 1560m (G), OPEN: 3/7, PDF margin 1.2L\n19/11/2026 MACKAY 1560m (S), OPEN: 2/8, PDF margin 2.6L\n31/10/2026 HOME HILL 1460m (H), OPEN: 2/9, PDF margin 2.9L\n10/10/2026 EMERALD 1850m (S), OPEN: 4/10, PDF margin 2.9L\n26/9/2026 TWIN HILLS 1570m (G), OPEN: 7/7, PDF margin 13.2L\n23/11/2026 BARCALDINE 1600m (S), OPEN: 5/9, PDF margin 4.9L\n3/11/2026 CHARLEVILLE 1625m (S), OPEN: 2/10, PDF margin 0.5L\n24/10/2026 RICHMOND QLD 1400m (G), OPEN: 1/5, PDF margin 4.3L\n9/10/2026 CLONCURRY 1600m (G), OPEN: 2/7, PDF margin 0.6L\n26/9/2026 LONGREACH 1300m (G), CL5: 4/9, PDF margin 4.2L",
               "horse": "ACROPHOBIC",
               "barrier": 7,
               "trainer": "J MANZELMANN",
@@ -7698,6 +8146,17 @@
                 "average_early_speed": 15.8,
                 "average_finishing_speed": 17.9,
                 "jockey_rating": 0
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 10,
+              "statistics": "Career 10-15-65; Course 0-0-3; Distance 0-1-11; Good 0%-40%; Soft 16%-39%",
+              "performance_stats": {
+                "Car": "10-15-65",
+                "Crs": "0-0-3",
+                "Dist": "0-1-11",
+                "Good": "0%-40%",
+                "Soft": "16%-39%",
+                "Heavy": null
               }
             },
             {
@@ -7718,7 +8177,7 @@
             },
             {
               "tab": 20,
-              "form": "x8462",
+              "form": "21/11/2026 ROMA 1640m (G), OPEN: 2/10, PDF margin 0.4L\n31/10/2026 DALBY 1400m (S), OPEN: 6/10, PDF margin 4.9L\n26/9/2026 GOLD COAST 1400m (S), OPEN: 8/8, PDF margin 9.1L\n28/3/2026 ROMA 1640m (G), BM60: 5/10, PDF margin 15.4L",
               "horse": "SPOOKY SPIRIT",
               "barrier": 15,
               "trainer": "K KEMP",
@@ -7730,6 +8189,17 @@
                 "average_early_speed": 16.8,
                 "average_finishing_speed": 17.3,
                 "jockey_rating": 0
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 4,
+              "statistics": "Career 9-11-51; Course 0-1-6; Distance 2-2-10; Good 14%-34%",
+              "performance_stats": {
+                "Car": "9-11-51",
+                "Crs": "0-1-6",
+                "Dist": "2-2-10",
+                "Good": "14%-34%",
+                "Soft": null,
+                "Heavy": null
               }
             }
           ],
@@ -7745,14 +8215,22 @@
           "runners": [
             {
               "tab": 1,
-              "form": "643",
+              "form": "3/12/2026 GOSFORD 1000m (G), MDN: 3/7, PDF margin 2.1L\n7/11/2026 ROSEHILL 1100m (G), OPEN Group LR: 4/13, PDF margin 4.7L\n3/10/2026 FLEMINGTON 1000m (H), OPEN Group LR: 6/6, PDF margin 9L\n21/11/2026 SUNSHINE COAST 1000m (S), OPEN: 4/10, PDF margin 1.7L\n8/11/2026 SUNSHINE COAST 1000m (S), MDN: 2/6, PDF margin 0.1L",
               "horse": "PROVERB",
               "barrier": 12,
               "trainer": "M FREEDMAN",
               "jockey": "R KING",
               "weight_kg": 57,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "SCRATCHED",
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 0-1-3; Distance 0-0-1",
+              "performance_stats": {
+                "Car": "0-1-3",
+                "Crs": "-",
+                "Dist": "0-0-1"
+              }
             },
             {
               "tab": 2,
@@ -7800,7 +8278,9 @@
                 "average_early_speed": null,
                 "average_finishing_speed": null,
                 "jockey_rating": 2.6
-              }
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 0
             },
             {
               "tab": 5,
@@ -7811,7 +8291,9 @@
               "jockey": "K WILSON-TAYLOR",
               "weight_kg": 57,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "SCRATCHED",
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 0
             },
             {
               "tab": 6,
@@ -7827,7 +8309,9 @@
                 "average_early_speed": null,
                 "average_finishing_speed": null,
                 "jockey_rating": 4.6
-              }
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 0
             },
             {
               "tab": 7,
@@ -7843,7 +8327,9 @@
                 "average_early_speed": null,
                 "average_finishing_speed": null,
                 "jockey_rating": 3.1
-              }
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 0
             },
             {
               "tab": 8,
@@ -7859,11 +8345,13 @@
                 "average_early_speed": null,
                 "average_finishing_speed": null,
                 "jockey_rating": 2.1
-              }
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 0
             },
             {
               "tab": 9,
-              "form": "12",
+              "form": "14/11/2026 DOOMBEN 1110m (S), OPEN: 2/6, PDF margin 0.2L\n31/10/2026 DOOMBEN 1050m (S), OPEN: 1/8, PDF margin 1.8L\n21/11/2026 SUNSHINE COAST 1000m (S), OPEN: 2/10, PDF margin 0.5L\n24/10/2026 EAGLE FARM 1000m (H), OPEN: 2/6, PDF margin 0.1L\n8/11/2026 SUNSHINE COAST 1000m (S), MDN: 3/6, PDF margin 2.9L\n10/10/2026 EAGLE FARM 1000m (S), OPEN: 7/7, PDF margin 21.5L",
               "horse": "LA BELLA QUEEN",
               "barrier": 2,
               "trainer": "N HAHN",
@@ -7875,6 +8363,14 @@
                 "average_early_speed": 16.9,
                 "average_finishing_speed": 17.4,
                 "jockey_rating": 3.4
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 6,
+              "statistics": "Career 1-1-2; Course 1-1-2; Distance 0-1-1",
+              "performance_stats": {
+                "Car": "1-1-2",
+                "Crs": "1-1-2",
+                "Dist": "0-1-1"
               }
             },
             {
@@ -7923,7 +8419,9 @@
                 "average_early_speed": null,
                 "average_finishing_speed": null,
                 "jockey_rating": 4.4
-              }
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 0
             },
             {
               "tab": 13,
@@ -7939,7 +8437,9 @@
                 "average_early_speed": null,
                 "average_finishing_speed": null,
                 "jockey_rating": 3.2
-              }
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 0
             }
           ],
           "active_runner_count": 11,
@@ -8013,7 +8513,7 @@
             },
             {
               "tab": 5,
-              "form": "23x26",
+              "form": "21/11/2026 SUNSHINE COAST 1000m (S), OPEN: 6/9, PDF margin 3.2L\n10/10/2026 EAGLE FARM 1000m (S), OPEN: 2/11, PDF margin 3.4L\n22/5/2026 GOLD COAST 1000m (S), OPEN: 3/12, PDF margin 2.4L\n2/5/2026 EAGLE FARM 1000m (H), OPEN Group LR: 2/10, PDF margin 2.9L\n23/4/2026 IPSWICH 800m (S), OPEN: 1/7, PDF margin 1.9L\n16/5/2026 DOOMBEN 1200m (S), OPEN Group G2: 4/12, PDF margin 0.5L\n2/5/2026 EAGLE FARM 1000m (H), OPEN Group LR: 5/10, PDF margin 6.2L\n28/2/2026 EAGLE FARM 1000m (S), OPEN: 1/8, PDF margin 0.1L",
               "horse": "LUCKY PAT",
               "barrier": 8,
               "trainer": "P WEBSTER",
@@ -8025,6 +8525,15 @@
                 "average_early_speed": null,
                 "average_finishing_speed": null,
                 "jockey_rating": 4.1
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 8,
+              "statistics": "Career 2-3-6",
+              "performance_stats": {
+                "Car": "2-3-6",
+                "Crs": "-",
+                "Dist": "-",
+                "Heavy": null
               }
             },
             {
@@ -8045,7 +8554,7 @@
             },
             {
               "tab": 7,
-              "form": "1x73x",
+              "form": "27/6/2026 EAGLE FARM 1400m (S), OPEN Group LR: 3/12, PDF margin 1.2L\n13/6/2026 EAGLE FARM 1200m (H), OPEN Group LR: 7/14, PDF margin 2.8L\n4/3/2026 DOOMBEN 1110m (G), MDN: 1/8, PDF margin 3.1L\n4/12/2026 SUNSHINE COAST 1000m (G), CL1: 6/11, PDF margin 5.4L\n14/11/2026 TOOWOOMBA 1000m (S), MDN: 1/10, PDF margin 7.4L\n4/7/2026 SUNSHINE COAST 1000m (S), OPEN: 8/13, PDF margin 5.2L\n20/11/2026 GOLD COAST 1200m (G), CL1: 6/9, PDF margin 1.4L\n17/10/2026 GOLD COAST 1200m (S), MDN: 4/11, PDF margin 4.3L\n3/10/2026 GOLD COAST 1000m (G), MDN: 3/7, PDF margin 0.8L\n25/11/2026 IPSWICH 1100m (S), MDN: 4/8, PDF margin 3.2L\n26/7/2026 WODONGA 1200m (H), OPEN: 6/8, PDF margin 13.1L",
               "horse": "HARD TO EXCEED",
               "barrier": 5,
               "trainer": "P ROBL",
@@ -8057,6 +8566,14 @@
                 "average_early_speed": 15.8,
                 "average_finishing_speed": 17.3,
                 "jockey_rating": 1.7
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 11,
+              "statistics": "Career 1-1-3; Course 1-0-1; Distance 0-0-1",
+              "performance_stats": {
+                "Car": "1-1-3 33%-66%",
+                "Crs": "1-0-1 100%-100% %",
+                "Dist": "0-0-1 0%-0%"
               }
             },
             {
@@ -8115,7 +8632,7 @@
           "runners": [
             {
               "tab": 1,
-              "form": "844x1",
+              "form": "21/11/2026 SUNSHINE COAST 1000m (S), OPEN Group LR: 1/14, PDF margin 0.7L\n27/6/2026 EAGLE FARM 1200m (S), Qlty Group G3: 4/13, PDF margin 0.8L\n6/6/2026 EAGLE FARM 1200m (G), OPEN Group G2: 4/11, PDF margin 1.7L\n23/5/2026 DOOMBEN 1110m (S), Qlty Group LR: 8/12, PDF margin 3.1L\n9/5/2026 GOLD COAST 1200m (G), Qlty Group LR: 4/11, PDF margin 0.7L",
               "horse": "HIDDEN WEALTH",
               "barrier": 12,
               "trainer": "T GOLLAN",
@@ -8127,11 +8644,22 @@
                 "average_early_speed": 16.9,
                 "average_finishing_speed": 18,
                 "jockey_rating": 4.2
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 12-4-31; Course 2-0-5; Distance 5-1-16; Good 38%-76%; Soft 50%-50%; Heavy 39%-52%",
+              "performance_stats": {
+                "Car": "12-4-31",
+                "Crs": "2-0-5",
+                "Dist": "5-1-16",
+                "Good": "38%-76%",
+                "Soft": "50%-50%",
+                "Heavy": "39%-52%"
               }
             },
             {
               "tab": 2,
-              "form": "002x2",
+              "form": "21/11/2026 SUNSHINE COAST 1000m (S), OPEN Group LR: 2/14, PDF margin 0.7L\n27/6/2026 EAGLE FARM 1200m (S), Qlty Group G3: 2/13, PDF margin 0.2L\n13/6/2026 EAGLE FARM 1200m (H), Qlty Group LR: 10/11, PDF margin 4.1L\n16/5/2026 DOOMBEN 1200m (S), OPEN Group G1: 10/15, PDF margin 4.3L\n2/5/2026 EAGLE FARM 1200m (H), OPEN Group G2: 2/10, PDF margin 1.7L",
               "horse": "PAYLINE",
               "barrier": 4,
               "trainer": "C & C MUNCE",
@@ -8143,11 +8671,19 @@
                 "average_early_speed": 16.2,
                 "average_finishing_speed": 18.4,
                 "jockey_rating": 2.8
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 5-14-35; Course 2-1-4; Distance 0-7-15",
+              "performance_stats": {
+                "Car": "5-14-35",
+                "Crs": "2-1-4",
+                "Dist": "0-7-15"
               }
             },
             {
               "tab": 3,
-              "form": "x5879",
+              "form": "21/11/2026 SUNSHINE COAST 1000m (S), OPEN Group LR: 9/14, PDF margin 3.3L\n3/10/2026 FLEMINGTON 1200m (H), OPEN Group G2: 7/10, PDF margin 5.3L\n12/9/2026 FLEMINGTON 1200m (G), Qlty Group G2: 8/14, PDF margin 2.2L\n22/8/2026 RANDWICK 1200m (S), Qlty Group G3: 5/8, PDF margin 2.2L\n9/5/2026 MORPHETTVILLE 1200m (S), OPEN Group G1: 13/14, PDF margin 3.2L",
               "horse": "ENRICHED",
               "barrier": 6,
               "trainer": "M FREEDMAN",
@@ -8159,11 +8695,19 @@
                 "average_early_speed": 16.5,
                 "average_finishing_speed": 18.3,
                 "jockey_rating": 1.9
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 3-4-17; Distance 1-1-8",
+              "performance_stats": {
+                "Car": "3-4-17",
+                "Crs": "-",
+                "Dist": "1-1-8"
               }
             },
             {
               "tab": 4,
-              "form": "4x412",
+              "form": "14/11/2026 DOOMBEN 1200m (S), OPEN Group LR: 2/7, PDF margin 2.1L\n17/10/2026 DOOMBEN 1200m (G), OPEN: 1/9, PDF margin 0.6L\n26/9/2026 TOOWOOMBA 1200m (G), Qlty Group LR: 4/12, PDF margin 2.3L\n25/7/2026 EAGLE FARM 1400m (G), OPEN: 4/9, PDF margin 1.5L\n11/7/2026 DOOMBEN 1200m (G), OPEN: 1/9, PDF margin 1.2L",
               "horse": "RESTONICA",
               "barrier": 15,
               "trainer": "P WEBSTER",
@@ -8175,11 +8719,19 @@
                 "average_early_speed": 17,
                 "average_finishing_speed": 18.1,
                 "jockey_rating": 4.1
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 9-7-26; Course 4-1-5; Distance 5-5-15",
+              "performance_stats": {
+                "Car": "9-7-26",
+                "Crs": "4-1-5",
+                "Dist": "5-5-15"
               }
             },
             {
               "tab": 5,
-              "form": "8322x",
+              "form": "15/8/2026 DOOMBEN 1200m (G), OPEN: 2/12, PDF margin 0.5L\n15/7/2026 GRAFTON 1200m (G), Qlty Group LR: 2/15, PDF margin 1.2L\n27/6/2026 EAGLE FARM 1200m (S), Qlty Group G3: 3/13, PDF margin 0.6L\n13/6/2026 EAGLE FARM 1200m (H), Qlty Group LR: 8/11, PDF margin 2.4L\n23/5/2026 DOOMBEN 1110m (S), Qlty Group LR: 3/12, PDF margin 0.7L\n21/11/2026 SUNSHINE COAST 1000m (S), OPEN Group LR: 12/14, PDF margin 3.5L\n6/6/2026 EAGLE FARM 1500m (G), Qlty Group LR: 10/11, PDF margin 5.8L\n23/5/2026 DOOMBEN 1350m (G), Qlty Group G3: 16/16, PDF margin 5.8L\n5/5/2026 ROCKHAMPTON 1300m (G), OPEN: 4/11, PDF margin 1.4L\n3/1/2026 EAGLE FARM 1400m (G), OPEN: 10/11, PDF margin 6.1L\n26/9/2026 TOOWOOMBA 1200m (G), Qlty Group LR: 1/12, PDF margin 1.8L\n22/8/2026 DOOMBEN 1110m (G), CL6: 1/8, PDF margin 1.3L\n1/8/2026 DOOMBEN 1110m (G), OPEN: 4/11, PDF margin 0.4L\n11/7/2026 DOOMBEN 1110m (G), CL3: 1/9, PDF margin 3.3L\n6/6/2026 EAGLE FARM 1000m (S), Qlty Group LR: 5/11, PDF margin 2.3L\n15/8/2026 DOOMBEN 1200m (G), OPEN: 9/12, PDF margin 5L\n1/8/2026 DOOMBEN 1110m (G), OPEN: 7/11, PDF margin 1.5L\n11/7/2026 DOOMBEN 1200m (G), OPEN: 2/9, PDF margin 1.2L\n27/6/2026 EAGLE FARM 1200m (S), Qlty Group G3: 10/13, PDF margin 3.5L\n13/6/2026 EAGLE FARM 1200m (H), Qlty Group LR: 6/11, PDF margin 2.2L",
               "horse": "PEREILLE",
               "barrier": 7,
               "trainer": "T GOLLAN",
@@ -8191,6 +8743,14 @@
                 "average_early_speed": 16.3,
                 "average_finishing_speed": 18.5,
                 "jockey_rating": 2.6
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 20,
+              "statistics": "Career 5-23-38; Course 0-4-4; Distance 5-19-30",
+              "performance_stats": {
+                "Car": "5-23-38",
+                "Crs": "0-4-4",
+                "Dist": "5-19-30"
               }
             },
             {
@@ -8243,7 +8803,7 @@
             },
             {
               "tab": 9,
-              "form": "4532x",
+              "form": "5/9/2026 EAGLE FARM 1200m (S), 1MW-LY: 2/11, PDF margin 0.1L\n15/8/2026 DOOMBEN 1200m (G), OPEN: 3/12, PDF margin 0.7L\n1/8/2026 DOOMBEN 1110m (G), OPEN: 5/11, PDF margin 0.5L\n11/7/2026 DOOMBEN 1200m (G), OPEN: 4/9, PDF margin 1.8L\n27/6/2026 EAGLE FARM 1200m (S), Qlty Group G3: 12/13, PDF margin 5.9L\n14/11/2026 DOOMBEN 1200m (S), OPEN Group LR: 4/7, PDF margin 4.6L\n31/10/2026 DOOMBEN 1110m (S), OPEN: 3/11, PDF margin 2.6L\n27/6/2026 EAGLE FARM 1200m (S), Qlty Group G3: 5/13, PDF margin 1.3L\n13/6/2026 EAGLE FARM 1200m (H), Qlty Group LR: 3/11, PDF margin 0.3L\n23/5/2026 DOOMBEN 1110m (S), Qlty Group LR: 7/12, PDF margin 3L\n3/11/2026 RANDWICK 1300m (G), OPEN: 1/15, PDF margin 0.2L\n10/10/2026 EAGLE FARM 1400m (S), OPEN Group LR: 7/13, PDF margin 2L\n19/9/2026 GOLD COAST 1400m (G), OPEN: 4/9, PDF margin 0.8L\n12/9/2026 DOOMBEN 1350m (G), BM85: 5/10, PDF margin 1.6L\n21/8/2026 MURWILLUMBAH 1550m (S), OPEN: 10/14, PDF margin 10.7L",
               "horse": "KING KAPA",
               "barrier": 9,
               "trainer": "T GOLLAN",
@@ -8255,6 +8815,17 @@
                 "average_early_speed": 16.8,
                 "average_finishing_speed": 18,
                 "jockey_rating": 1.7
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 15,
+              "statistics": "Career 8-11-47; Course 3-4-12; Distance 4-5-20; Good 0%-50%; Soft 17%-40%",
+              "performance_stats": {
+                "Car": "8-11-47",
+                "Crs": "3-4-12",
+                "Dist": "4-5-20",
+                "Good": "0%-50%",
+                "Soft": "17%-40%",
+                "Heavy": null
               }
             },
             {
@@ -8291,7 +8862,7 @@
             },
             {
               "tab": 12,
-              "form": "6032x",
+              "form": "26/9/2026 TOOWOOMBA 1200m (G), Qlty Group LR: 2/12, PDF margin 1.8L\n29/8/2026 ROSEHILL 1200m (G), BM94: 3/8, PDF margin 3L\n1/8/2026 DOOMBEN 1110m (G), OPEN: 11/11, PDF margin 2.6L\n15/7/2026 GRAFTON 1200m (G), Qlty Group LR: 6/15, PDF margin 2.2L\n27/12/2025 EAGLE FARM 1200m (S), Qlty Group LR: 15/15, PDF margin 14.2L\n14/11/2026 DOOMBEN 1200m (S), OPEN Group LR: 1/7, PDF margin 2.1L\n14/3/2026 GOLD COAST 1200m (S), CL3: 8/10, PDF margin 8.4L",
               "horse": "COSMIC FIRE",
               "barrier": 5,
               "trainer": "B HEALEY",
@@ -8303,6 +8874,14 @@
                 "average_early_speed": 17.2,
                 "average_finishing_speed": 18.2,
                 "jockey_rating": 3.3
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 7,
+              "statistics": "Career 4-4-16; Course 0-1-2; Distance 1-3-7",
+              "performance_stats": {
+                "Car": "4-4-16",
+                "Crs": "0-1-2",
+                "Dist": "1-3-7"
               }
             },
             {
@@ -8323,7 +8902,7 @@
             },
             {
               "tab": 14,
-              "form": "x574x",
+              "form": "18/7/2026 DOOMBEN 1350m (S), CL6: 4/8, PDF margin 0.3L\n4/7/2026 SUNSHINE COAST 1400m (S), Qlty Group LR: 7/17, PDF margin 2.4L\n20/6/2026 IPSWICH 1350m (S), Qlty Group LR: 5/16, PDF margin 2L\n14/3/2026 GOLD COAST 1400m (S), Qlty: 1/12, PDF margin 3L\n28/2/2026 EAGLE FARM 1400m (S), BM85: 2/13, PDF margin 0.2L",
               "horse": "JOHN RAMBO",
               "barrier": 2,
               "trainer": "T GOLLAN",
@@ -8335,11 +8914,19 @@
                 "average_early_speed": 16.3,
                 "average_finishing_speed": 17.9,
                 "jockey_rating": 2.1
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 6-11-31; Course 3-3-11; Distance 5-7-19",
+              "performance_stats": {
+                "Car": "6-11-31",
+                "Crs": "3-3-11",
+                "Dist": "5-7-19"
               }
             },
             {
               "tab": 15,
-              "form": "07x13",
+              "form": "14/11/2026 DOOMBEN 1200m (S), OPEN Group LR: 3/7, PDF margin 2.9L\n31/10/2026 DOOMBEN 1110m (S), OPEN: 1/11, PDF margin 2.3L\n27/6/2026 EAGLE FARM 1200m (S), BM85: 7/12, PDF margin 3.5L\n6/6/2026 EAGLE FARM 1200m (S), BM85: 11/11, PDF margin 8.5L\n23/5/2026 DOOMBEN 1200m (S), CL6: 2/12, PDF margin 1.6L",
               "horse": "NOW IS THE HOUR",
               "barrier": 8,
               "trainer": "T GOLLAN",
@@ -8351,6 +8938,14 @@
                 "average_early_speed": 17.6,
                 "average_finishing_speed": 17.8,
                 "jockey_rating": 3.5
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 5-6-18; Course 2-3-5; Distance 3-5-12",
+              "performance_stats": {
+                "Car": "5-6-18",
+                "Crs": "2-3-5",
+                "Dist": "3-5-12"
               }
             }
           ],
@@ -8398,7 +8993,7 @@
             },
             {
               "tab": 3,
-              "form": "6117x",
+              "form": "30/5/2026 EAGLE FARM 1400m (S), OPEN Group G2: 7/16, PDF margin 3.3L\n23/5/2026 DOOMBEN 1350m (S), OPEN Group LR: 1/8, PDF margin 2.1L\n9/5/2026 GOSFORD 1200m (G), OPEN: 1/7, PDF margin 2L\n25/4/2026 RANDWICK 1100m (G), OPEN: 6/10, PDF margin 4.3L",
               "horse": "I AM DIRTY",
               "barrier": 4,
               "trainer": "B BAKER",
@@ -8410,11 +9005,22 @@
                 "average_early_speed": 15.9,
                 "average_finishing_speed": 17.6,
                 "jockey_rating": 4.1
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 4,
+              "statistics": "Career 2-0-4; Course 1-0-1; Distance 1-0-1",
+              "performance_stats": {
+                "Car": "2-0-4",
+                "Crs": "1-0-1",
+                "Dist": "1-0-1",
+                "Good": null,
+                "Soft": null,
+                "Heavy": null
               }
             },
             {
               "tab": 4,
-              "form": "213x6",
+              "form": "10/10/2026 EAGLE FARM 1000m (S), OPEN: 6/11, PDF margin 5.1L\n9/5/2026 GOLD COAST 1200m (G), OPEN Group G3: 3/8, PDF margin 4.9L\n25/4/2026 EAGLE FARM 1200m (H), OPEN Group LR: 1/12, PDF margin 1.7L\n27/3/2026 TOOWOOMBA 1200m (G), OPEN: 2/6, PDF margin 0.2L\n7/3/2026 TOOWOOMBA 1000m (G), OPEN: 1/4, PDF margin 0.8L",
               "horse": "BOOMELLI",
               "barrier": 6,
               "trainer": "T GOLLAN",
@@ -8426,11 +9032,19 @@
                 "average_early_speed": 16.7,
                 "average_finishing_speed": 17,
                 "jockey_rating": 1.7
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 3-2-7; Course 0-0-1; Distance 1-2-4",
+              "performance_stats": {
+                "Car": "3-2-7",
+                "Crs": "0-0-1",
+                "Dist": "1-2-4"
               }
             },
             {
               "tab": 5,
-              "form": "211x1",
+              "form": "21/11/2026 SUNSHINE COAST 1000m (S), OPEN: 1/9, PDF margin 0.4L\n8/8/2026 EAGLE FARM 1000m (G), OPEN: 1/11, PDF margin 0.6L\n25/7/2026 GOLD COAST 1000m (S), MDN: 1/10, PDF margin 0.2L\n8/7/2026 IPSWICH 800m (S), OPEN: 2/10, PDF margin 1.5L\n21/11/2026 SUNSHINE COAST 1000m (S), OPEN: 2/9, PDF margin 0.4L\n3/11/2026 DOOMBEN 1200m (G), CL1: 1/8, PDF margin 1.8L\n10/10/2026 EAGLE FARM 1000m (S), OPEN: 7/11, PDF margin 6.2L\n19/9/2026 EAGLE FARM 1000m (S), CL1: 2/7, PDF margin 0.3L\n25/4/2026 EAGLE FARM 1200m (H), OPEN Group LR: 4/12, PDF margin 3L\n14/11/2026 IPSWICH 1100m (H), BM65: 1/7, PDF margin 0.6L\n21/6/2026 SUNSHINE COAST 1000m (S), OPEN: 1/7, PDF margin 0.9L\n4/6/2026 IPSWICH 800m (S), OPEN: 1/9, PDF margin 1.4L\n29/4/2026 IPSWICH 1200m (S), MDN: 4/9, PDF margin 1.3L\n7/11/2026 EAGLE FARM 1200m (G), OPEN: 1/12, PDF margin 1.7L\n24/10/2026 EAGLE FARM 1200m (H), OPEN: 2/8, PDF margin 0.2L\n25/6/2026 IPSWICH 1350m (S), MDN: 1/8, PDF margin 1.1L\n13/6/2026 GOLD COAST 1400m (H), MDN: 2/10, PDF margin 0.3L\n24/5/2026 SUNSHINE COAST 1000m (S), MDN: 4/12, PDF margin 3.6L",
               "horse": "QUEEN OLYMPIAS",
               "barrier": 2,
               "trainer": "C ANDERSON",
@@ -8442,6 +9056,14 @@
                 "average_early_speed": null,
                 "average_finishing_speed": null,
                 "jockey_rating": 2.6
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 18,
+              "statistics": "Career 3-1-4",
+              "performance_stats": {
+                "Car": "3-1-4",
+                "Crs": "-",
+                "Dist": "-"
               }
             },
             {
@@ -8489,7 +9111,7 @@
             },
             {
               "tab": 9,
-              "form": "11x",
+              "form": "11/7/2026 DOOMBEN 1350m (G), OPEN: 1/8, PDF margin 0.8L\n17/6/2026 DOOMBEN 1200m (S), MDN: 1/9, PDF margin 0.5L\n26/11/2026 HAWKESBURY 1300m (S), MDN: 2/7, PDF margin 0.1L\n5/11/2026 GOSFORD 1200m (G), MDN: 3/8, PDF margin 2.9L\n14/10/2026 ROSEHILL 1200m (S), MDN: 5/10, PDF margin 5.7L\n27/6/2026 EAGLE FARM 1400m (S), OPEN Group LR: 8/12, PDF margin 3.2L\n13/6/2026 EAGLE FARM 1200m (H), OPEN Group LR: 5/14, PDF margin 1.9L\n12/11/2026 EAGLE FARM 1000m (S), MDN: 1/5, PDF margin 3.5L\n13/6/2026 EAGLE FARM 1200m (H), OPEN Group LR: 10/14, PDF margin 5.5L\n3/6/2026 DOOMBEN 1110m (G), OPEN: 2/12, PDF margin 0.6L\n14/11/2026 IPSWICH 1100m (H), BM65: 2/7, PDF margin 0.6L\n11/7/2026 DOOMBEN 1350m (G), OPEN: 3/8, PDF margin 0.9L\n4/7/2026 SUNSHINE COAST 1000m (S), OPEN: 5/13, PDF margin 2.8L\n20/6/2026 GOLD COAST 1000m (S), MDN: 1/11, PDF margin 1.5L\n7/11/2026 EAGLE FARM 1200m (G), OPEN: 3/12, PDF margin 2.2L\n15/10/2026 IPSWICH 1100m (G), BM60: 1/10, PDF margin 1.1L\n24/9/2026 WARWICK 800m (G), MDN: 1/12, PDF margin 4L\n23/8/2026 KILCOY 800m (G), MDN: 3/9, PDF margin 4L\n21/3/2026 EAGLE FARM 1000m (S), OPEN: 6/8, PDF margin 4.3L",
               "horse": "APEX PREDATOR",
               "barrier": 5,
               "trainer": "M HOYSTED",
@@ -8501,6 +9123,17 @@
                 "average_early_speed": 16.3,
                 "average_finishing_speed": 17.1,
                 "jockey_rating": 1.9
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 19,
+              "statistics": "Career 2-0-2; Course 2-0-2; Distance 1-0-1",
+              "performance_stats": {
+                "Car": "2-0-2",
+                "Crs": "2-0-2",
+                "Dist": "1-0-1",
+                "Good": null,
+                "Soft": null,
+                "Heavy": null
               }
             },
             {
@@ -8564,25 +9197,41 @@
             },
             {
               "tab": 14,
-              "form": "19x",
+              "form": "8/8/2026 EAGLE FARM 1000m (G), OPEN: 9/11, PDF margin 4.6L\n15/7/2026 EAGLE FARM 1000m (G), MDN: 1/10, PDF margin 1.1L",
               "horse": "BOONIE BOOM",
               "barrier": 11,
               "trainer": "T GOLLAN",
               "jockey": "E LANG",
               "weight_kg": 56.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "SCRATCHED",
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 2,
+              "statistics": "Career 1-0-2",
+              "performance_stats": {
+                "Car": "1-0-2 50%-50%",
+                "Crs": "-",
+                "Dist": "-"
+              }
             },
             {
               "tab": 15,
-              "form": "22x",
+              "form": "12/9/2026 DOOMBEN 1110m (G), OPEN: 2/11, PDF margin 1.3L\n22/8/2026 DOOMBEN 1200m (G), OPEN: 2/11, PDF margin 1L",
               "horse": "HUGGIE",
               "barrier": 8,
               "trainer": "R HEATHCOTE",
               "jockey": "T MARSHALL",
               "weight_kg": 56.5,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "SCRATCHED",
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 2,
+              "statistics": "Career 0-2-2; Course 0-2-2; Distance 0-1-1",
+              "performance_stats": {
+                "Car": "0-2-2 0%-100%",
+                "Crs": "0-2-2 0%-100%",
+                "Dist": "0-1-1 0%-100%"
+              }
             },
             {
               "tab": 16,
@@ -8693,7 +9342,7 @@
             },
             {
               "tab": 6,
-              "form": "0x517",
+              "form": "20/11/2026 GOLD COAST 1200m (G), OPEN: 7/9, PDF margin 4L\n7/11/2026 GOLD COAST 1000m (G), OPEN: 1/7, PDF margin 0.1L\n14/10/2026 EAGLE FARM 1000m (G), CL5: 5/8, PDF margin 4.9L\n9/5/2026 GOSFORD 1200m (G), BM78: 12/12, PDF margin 5.4L\n18/4/2026 RANDWICK 1200m (G), BM88: 10/11, PDF margin 6.8L\n19/9/2026 GOLD COAST 1200m (G), BM85: 4/6, PDF margin 1.1L\n29/8/2026 EAGLE FARM 1200m (G), BM85: 1/10, PDF margin 2.8L\n8/8/2026 EAGLE FARM 1200m (G), CL6: 1/10, PDF margin 2.2L\n18/7/2026 DOOMBEN 1200m (S), 1MW: 4/10, PDF margin 1.9L\n20/6/2026 IPSWICH 1200m (S), BM78: 5/11, PDF margin 4L",
               "horse": "SHIRVINGTON",
               "barrier": 1,
               "trainer": "M FREEDMAN",
@@ -8705,6 +9354,17 @@
                 "average_early_speed": 17.1,
                 "average_finishing_speed": 18.2,
                 "jockey_rating": 4.4
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 10,
+              "statistics": "Career 6-0-14; Distance 2-0-2",
+              "performance_stats": {
+                "Car": "6-0-14",
+                "Crs": "-",
+                "Dist": "2-0-2",
+                "Good": null,
+                "Soft": null,
+                "Heavy": null
               }
             },
             {
@@ -8725,7 +9385,7 @@
             },
             {
               "tab": 8,
-              "form": "3323x",
+              "form": "29/8/2026 EAGLE FARM 1600m (S), BM85: 3/10, PDF margin 1.1L\n8/8/2026 EAGLE FARM 1600m (G), BM78: 2/10, PDF margin 0.1L\n25/7/2026 EAGLE FARM 1600m (G), BM80: 3/11, PDF margin 1.1L\n11/7/2026 DOOMBEN 1600m (G), BM78: 3/11, PDF margin 1.6L\n13/6/2026 EAGLE FARM 1600m (H), OPEN Group LR: 8/11, PDF margin 8L",
               "horse": "VIMINELE",
               "barrier": 12,
               "trainer": "L GOUGH",
@@ -8737,11 +9397,22 @@
                 "average_early_speed": 16,
                 "average_finishing_speed": 18,
                 "jockey_rating": 3.4
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 6-10-37; Course 3-1-11; Good 16%-43%",
+              "performance_stats": {
+                "Car": "6-10-37",
+                "Crs": "3-1-11",
+                "Dist": "-",
+                "Good": "16%-43%",
+                "Soft": null,
+                "Heavy": null
               }
             },
             {
               "tab": 9,
-              "form": "65132",
+              "form": "20/11/2026 GOLD COAST 1200m (G), OPEN: 2/9, PDF margin 0.1L\n31/10/2026 DOOMBEN 1200m (S), NMW: 3/12, PDF margin 1.6L\n17/10/2026 GOLD COAST 1200m (S), CL4: 1/11, PDF margin 2.1L\n26/9/2026 TOOWOOMBA 1300m (G), BM72: 5/9, PDF margin 2.6L\n2/9/2026 IPSWICH 1200m (S), CL5: 6/9, PDF margin 2.9L",
               "horse": "TRUE AMOR",
               "barrier": 2,
               "trainer": "C & C MUNCE",
@@ -8753,11 +9424,19 @@
                 "average_early_speed": 17.3,
                 "average_finishing_speed": 18.1,
                 "jockey_rating": 1.9
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 5-5-22; Course 1-1-5; Distance 0-0-2",
+              "performance_stats": {
+                "Car": "5-5-22",
+                "Crs": "1-1-5",
+                "Dist": "0-0-2"
               }
             },
             {
               "tab": 10,
-              "form": "369x4",
+              "form": "31/10/2026 DOOMBEN 1110m (S), OPEN: 4/11, PDF margin 2.7L\n11/4/2026 DOOMBEN 1110m (G), BM80: 9/10, PDF margin 4.6L\n21/3/2026 EAGLE FARM 1200m (G), BM85: 6/7, PDF margin 2.6L\n28/2/2026 EAGLE FARM 1200m (S), OPEN: 3/10, PDF margin 1.9L\n20/2/2026 IPSWICH 1100m (G), OPEN: 2/8, PDF margin 0.2L\n14/11/2026 DOOMBEN 1200m (S), CL3: 4/9, PDF margin 2.7L\n24/10/2026 EAGLE FARM 1000m (H), CL6: 5/9, PDF margin 1.6L\n26/7/2025 DOOMBEN 1200m (S), CL3: 1/7, PDF margin 0.9L\n19/7/2025 EAGLE FARM 1200m (S), OPEN: 1/8, PDF margin 0.6L\n5/7/2025 SUNSHINE COAST 1000m (S), Qlty: 5/14, PDF margin 1.9L\n21/11/2026 SUNSHINE COAST 1000m (S), OPEN Group LR: 13/14, PDF margin 3.7L\n7/11/2026 GOLD COAST 1000m (G), OPEN: 2/7, PDF margin 0.1L\n24/10/2026 EAGLE FARM 1000m (H), CL6: 4/9, PDF margin 0.9L\n29/8/2026 EAGLE FARM 1000m (G), BM78: 8/9, PDF margin 6.3L\n12/8/2026 EAGLE FARM 1000m (G), CL6: 6/10, PDF margin 2.4L\n21/11/2026 SUNSHINE COAST 1200m (S), BM78: 4/11, PDF margin 2L\n18/7/2026 DOOMBEN 1200m (S), 1MW: 9/10, PDF margin 6.7L\n4/7/2026 SUNSHINE COAST 1000m (S), OPEN: 9/16, PDF margin 3.5L\n12/4/2026 SUNSHINE COAST 1000m (S), OPEN: 1/6, PDF margin 0.1L\n7/3/2026 EAGLE FARM 1000m (S), BM75: 3/7, PDF margin 2.1L",
               "horse": "BRERETON",
               "barrier": 9,
               "trainer": "T GOLLAN",
@@ -8769,6 +9448,14 @@
                 "average_early_speed": 16.8,
                 "average_finishing_speed": 18.2,
                 "jockey_rating": 2.1
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 20,
+              "statistics": "Career 3-9-36; Course 2-2-8; Distance 2-1-12",
+              "performance_stats": {
+                "Car": "3-9-36",
+                "Crs": "2-2-8",
+                "Dist": "2-1-12"
               }
             },
             {
@@ -8806,29 +9493,45 @@
             },
             {
               "tab": 14,
-              "form": "27315",
+              "form": "21/11/2026 SUNSHINE COAST 1200m (S), BM78: 5/11, PDF margin 3.5L\n7/11/2026 EAGLE FARM 1000m (G), BM78: 1/9, PDF margin 0.8L\n16/10/2026 SUNSHINE COAST 1000m (S), CL4: 3/8, PDF margin 0.5L\n5/9/2026 RANDWICK 1100m (G), BM78: 7/13, PDF margin 2.3L\n19/8/2026 WARWICK FARM 1100m (S), BM72: 2/9, PDF margin 0.7L",
               "horse": "TEQUILA BABY",
               "barrier": 6,
               "trainer": "S & B KENDRICK",
               "jockey": "M RODD",
               "weight_kg": 55,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "SCRATCHED",
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 5-5-20; Distance 1-2-6",
+              "performance_stats": {
+                "Car": "5-5-20",
+                "Crs": "-",
+                "Dist": "1-2-6"
+              }
             },
             {
               "tab": 15,
-              "form": "7x657",
+              "form": "10/10/2026 GOLD COAST 1000m (G), OPEN: 7/9, PDF margin 2.2L\n5/9/2026 EAGLE FARM 1000m (S), CL6: 5/7, PDF margin 3.6L\n22/8/2026 DOOMBEN 1110m (G), CL6: 6/8, PDF margin 3.2L\n16/8/2025 DOOMBEN 1110m (G), BM85: 7/10, PDF margin 5.1L\n26/7/2025 RANDWICK 1100m (S), BM88: 10/13, PDF margin 6.4L",
               "horse": "TERMAGANT",
               "barrier": 17,
               "trainer": "A CAMPTON",
               "jockey": "",
               "weight_kg": 55,
               "odds": "-",
-              "status": "SCRATCHED"
+              "status": "SCRATCHED",
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 5-3-16; Course 1-0-3; Distance 1-0-4",
+              "performance_stats": {
+                "Car": "5-3-16",
+                "Crs": "1-0-3",
+                "Dist": "1-0-4"
+              }
             },
             {
               "tab": 16,
-              "form": "90x21",
+              "form": "20/11/2026 GOLD COAST 1000m (G), CL4: 1/10, PDF margin 0.2L\n7/11/2026 EAGLE FARM 1000m (G), BM78: 2/9, PDF margin 0.8L\n16/5/2026 SCONE 1100m (G), BM78: 10/13, PDF margin 6.1L\n25/4/2026 RANDWICK 1000m (G), BM78: 9/9, PDF margin 11.7L\n27/3/2026 MUSWELLBROOK 1000m (S), OPEN: 2/10, PDF margin 0.2L",
               "horse": "STRAAND BEAUTY",
               "barrier": 7,
               "trainer": "L RUDDY",
@@ -8840,11 +9543,19 @@
                 "average_early_speed": 17.1,
                 "average_finishing_speed": 18.2,
                 "jockey_rating": 2.6
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 4-9-20; Distance 1-1-3",
+              "performance_stats": {
+                "Car": "4-9-20",
+                "Crs": "-",
+                "Dist": "1-1-3"
               }
             },
             {
               "tab": 17,
-              "form": "540x6",
+              "form": "7/11/2026 EAGLE FARM 1000m (G), BM78: 6/9, PDF margin 1.9L\n9/5/2026 GOLD COAST 1200m (G), OPEN Group G3: 10/14, PDF margin 5.3L\n25/4/2026 EAGLE FARM 1000m (H), OPEN Group LR: 4/12, PDF margin 1.5L\n28/3/2026 FLEMINGTON 1100m (H), OPEN Group LR: 5/9, PDF margin 3.2L\n7/3/2026 FLEMINGTON 1100m (G), Qlty: 4/7, PDF margin 1.7L",
               "horse": "MILITARY TYCOON",
               "barrier": 4,
               "trainer": "C MAHER",
@@ -8856,11 +9567,19 @@
                 "average_early_speed": 16.2,
                 "average_finishing_speed": 18.7,
                 "jockey_rating": 3.2
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 1-111; Distance 0-1-3",
+              "performance_stats": {
+                "Car": "1-111",
+                "Crs": "-",
+                "Dist": "0-1-3"
               }
             },
             {
               "tab": 18,
-              "form": "12113",
+              "form": "7/11/2026 EAGLE FARM 1000m (G), BM78: 3/9, PDF margin 1.3L\n9/10/2026 SUNSHINE COAST 1000m (G), BM68: 1/8, PDF margin 1.7L\n25/9/2026 SUNSHINE COAST 1000m (S), BM65: 1/9, PDF margin 0.1L\n6/9/2026 SUNSHINE COAST 1000m (G), CL4: 2/10, PDF margin 0.3L\n9/8/2026 SUNSHINE COAST 1000m (G), CL2: 1/5, PDF margin 0.1L",
               "horse": "OOHLALOUVRE",
               "barrier": 10,
               "trainer": "J BRUCE",
@@ -8872,6 +9591,14 @@
                 "average_early_speed": 16.4,
                 "average_finishing_speed": 18.5,
                 "jockey_rating": 3.4
+              },
+              "form_source": "Racing and Sports Enhanced PDF",
+              "form_start_count": 5,
+              "statistics": "Career 5-11-22; Distance 1-0-2",
+              "performance_stats": {
+                "Car": "5-11-22",
+                "Crs": "-",
+                "Dist": "1-0-2"
               }
             }
           ],
@@ -9004,5 +9731,33 @@
   "scratchings_source": "https://www.racingandsports.com.au/form-guide/thoroughbred/scratchings/2026-12-05",
   "scratchings_reconciled_at": "2026-12-05",
   "speed_map_status": "RACING_AND_SPORTS_PUBLISHED_SPEED_MAP_METRICS_ATTACHED",
-  "speed_map_source_type": "AES/AFS metres per second and published jockey rating; no proprietary/unknown running-position label inferred."
+  "speed_map_source_type": "AES/AFS metres per second and published jockey rating; no proprietary/unknown running-position label inferred.",
+  "historical_form_status": "ENHANCED_PDF_FORM_PARSED_FOR_ALL_AVAILABLE_RUNNERS",
+  "historical_form_source": "Racing and Sports Enhanced PDF; historical dated starts and performance summaries extracted. Parser coverage recorded per runner.",
+  "historical_form_meetings": {
+    "ASCOT": {
+      "raceBlocks": 0,
+      "runnerProfiles": 0,
+      "datedStarts": 0,
+      "statsProfiles": 0
+    },
+    "BALLARAT": {
+      "raceBlocks": 10,
+      "runnerProfiles": 30,
+      "datedStarts": 539,
+      "statsProfiles": 30
+    },
+    "ROSEHILL": {
+      "raceBlocks": 0,
+      "runnerProfiles": 0,
+      "datedStarts": 0,
+      "statsProfiles": 0
+    },
+    "DOOMBEN": {
+      "raceBlocks": 10,
+      "runnerProfiles": 60,
+      "datedStarts": 582,
+      "statsProfiles": 53
+    }
+  }
 }
